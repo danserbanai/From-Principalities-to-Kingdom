@@ -2,7 +2,7 @@
 
 *A Romanian Victoria 2 flavour mod* (formerly "Romanian Chronicle 1836-1936"). In the launcher it appears as **From Principalities to Kingdom (HPM)** or **(GFM)**.
 
-**Download:** the [latest release](https://github.com/danserbanai/HPM-RomanianFlavour/releases/latest). **Install:** see [INSTALL.md](INSTALL.md).
+**Download:** the [latest release](https://github.com/danserbanai/From-Principalities-to-Kingdom/releases/latest). **Install:** see [INSTALL.md](INSTALL.md).
 
 An event and decision expansion for Romania (Wallachia, Moldavia, United Principalities, Romania) covering 1836 to 1936, with 313 new events on top of the 207 shipped Chronicle events (521 in all, counting the load-check notice). It comes in two builds, one for each base mod, plus an optional research and population add-on.
 

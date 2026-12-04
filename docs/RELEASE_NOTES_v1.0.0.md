@@ -28,7 +28,7 @@ It covers Wallachia, Moldavia, the United Principalities and Romania from 1836 t
 - Victoria 2: Heart of Darkness 3.04
 - HPM 0.4.6 or GFM, installed in the game's `mod` folder
 
-## Install (full guide: [INSTALL.md](https://github.com/danserbanai/HPM-RomanianFlavour/blob/main/INSTALL.md))
+## Install (full guide: [INSTALL.md](https://github.com/danserbanai/From-Principalities-to-Kingdom/blob/main/INSTALL.md))
 1. Unzip into the game install folder's `mod\`, for example `...\steamapps\common\Victoria 2\mod\`. Do not use Documents.
 2. Tick the base mod **and** "From Principalities to Kingdom" in the launcher.
 3. Start a new game. A popup saying "From Principalities to Kingdom is loaded" confirms the mod is active.

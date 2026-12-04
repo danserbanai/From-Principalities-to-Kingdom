@@ -13,7 +13,7 @@
   The two builds are not interchangeable.
 - Optional: the **Research & Population** add-on for the same base mod.
 
-## Downloads (GitHub release)
+## Downloads ([GitHub release](https://github.com/danserbanai/From-Principalities-to-Kingdom/releases/latest))
 
 | File | What it is | Launcher name |
 |---|---|---|
