@@ -1,4 +1,4 @@
-Installing the Research & Population Pack (HPM build), step by step
+Installing the Research & Population Pack (HPM 0.4.6 build), step by step
 =========================================================================
 
 1. FIND THE RIGHT MOD FOLDER

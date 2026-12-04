@@ -214,7 +214,7 @@ Credits: arkhometha and the HPM team; HFM/GFM teams (chaotea/vic2-GFM).
 def install(b):
     base_folder = b["user_dir"]
     zipname = b["folder"] + ".zip"
-    return f"""Installing the Research & Population Pack ({b['label']} build), step by step
+    return f"""Installing the Research & Population Pack ({b.get('ver', b['label'])} build), step by step
 =========================================================================
 
 1. FIND THE RIGHT MOD FOLDER
@@ -276,7 +276,7 @@ def changed(b):
 
 New files: decisions/rtl_Cheats.txt, localisation/{b['loc']}, README.txt, INSTALL.txt, CHANGED_FILES.md.
 
-To rebase onto a newer {b['label']}: copy the new base file and re-append everything from the
+To rebase onto a newer {b.get('ver', b['label'])}: copy the new base file and re-append everything from the
 `# From Principalities to Kingdom - Research & Population` comment block down.
 """
 
