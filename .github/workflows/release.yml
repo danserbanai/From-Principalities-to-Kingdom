@@ -1,0 +1,76 @@
+name: Release
+
+on:
+  push:
+    branches: [main]
+    paths: [VERSION]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to release (without leading v). Empty = read from VERSION file."
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      INPUT_VERSION: ${{ inputs.version }}
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Resolve version and release notes
+        run: |
+          set -euo pipefail
+          version="$(printf '%s' "${INPUT_VERSION:-}" | tr -d '[:space:]')"
+          if [ -z "$version" ]; then
+            [ -f VERSION ] || { echo "::error::VERSION file not found"; exit 1; }
+            version="$(tr -d '[:space:]' < VERSION)"
+          fi
+          version="${version#v}"
+          [ -n "$version" ] || { echo "::error::Version is empty"; exit 1; }
+          notes="docs/RELEASE_NOTES_v${version}.md"
+          if [ ! -f "$notes" ]; then
+            echo "::error::Release notes missing: $notes (create it before releasing v${version})"
+            exit 1
+          fi
+          echo "VERSION_NUM=$version" >> "$GITHUB_ENV"
+          echo "TAG=v${version}" >> "$GITHUB_ENV"
+          echo "NOTES_FILE=$notes" >> "$GITHUB_ENV"
+
+      - name: Build zips
+        run: |
+          set -euo pipefail
+          out="$PWD/dist"
+          mkdir -p "$out"
+          build() { # <source dir> <mod name> <zip name>
+            [ -f "$1/$2.mod" ] && [ -d "$1/$2" ] || { echo "::error::Missing $1/$2(.mod)"; exit 1; }
+            (cd "$1" && zip -qr -X "$out/$3" "$2.mod" "$2")
+          }
+          build HPM HPM_RomanianChronicle FromPrincipalitiesToKingdom_HPM.zip
+          build GFM GFM_RomanianChronicle FromPrincipalitiesToKingdom_GFM.zip
+          build addons/research-population-pack/HPM RomanianChronicle_RP_HPM FromPrincipalitiesToKingdom_ResearchPopulation_HPM.zip
+          build addons/research-population-pack/GFM RomanianChronicle_RP_GFM FromPrincipalitiesToKingdom_ResearchPopulation_GFM.zip
+          for z in "$out"/*.zip; do echo "== $z"; unzip -l "$z" | tail -n +1 | head -8; done
+
+      - name: Create or update release
+        run: |
+          set -euo pipefail
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "Release $TAG exists: updating notes and re-uploading assets"
+            gh release edit "$TAG" --title "$TAG" --notes-file "$NOTES_FILE"
+          else
+            gh release create "$TAG" --title "$TAG" --notes-file "$NOTES_FILE" \
+              --target "$GITHUB_SHA" --latest
+          fi
+          gh release upload "$TAG" dist/*.zip --clobber
+          echo "Release: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/releases/tag/$TAG"
