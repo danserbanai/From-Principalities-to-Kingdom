@@ -8,7 +8,7 @@ player opts in, and it works with or without the Romanian Chronicle itself.
 Target base: Historical Project Mod 0.4.6 (https://github.com/arkhometha/Historical-Project-Mod, master as of Dec 2026).
 Use the other build for the other base. The two builds are NOT interchangeable.
 
-INSTALL
+INSTALL (step by step, with a load check: see INSTALL.txt)
 1. Extract RomanianChronicle_RP_HPM/ and RomanianChronicle_RP_HPM.mod into "Victoria 2/mod/".
 2. Launch Historical Project Mod 0.4.6 alone once (builds caches), then relaunch with both
    Historical Project Mod 0.4.6 and "Romanian Chronicle - Research & Population Pack (HPM 0.4.6)" ticked.

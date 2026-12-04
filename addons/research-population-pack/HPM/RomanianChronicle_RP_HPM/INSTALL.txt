@@ -1,0 +1,50 @@
+Installing the Research & Population Pack (HPM 0.4.6 build), step by step
+=========================================================================
+
+1. FIND THE RIGHT MOD FOLDER
+Victoria 2 reads mods from the GAME INSTALL folder, not from Documents.
+- Steam: right-click Victoria 2 > Manage > Browse local files, e.g.
+  C:\Program Files (x86)\Steam\steamapps\common\Victoria 2\  -> its mod\ folder.
+- GOG / other: the folder that holds v2game.exe, then mod\.
+- Documents\Paradox Interactive\Victoria II\ is only for saves, logs and caches.
+  Mods placed there are ignored.
+You are in the right place if mod\ already holds HPM.mod and the HPM folder.
+
+2. PUT THE FILES THERE
+RomanianChronicle_RP_HPM.zip (or the repo folder addons/research-population-pack/HPM/) holds two items:
+- RomanianChronicle_RP_HPM.mod
+- the folder RomanianChronicle_RP_HPM
+Drag BOTH items straight into mod\. Afterwards mod\ must contain:
+  mod\HPM.mod
+  mod\HPM\...
+  mod\RomanianChronicle_RP_HPM.mod
+  mod\RomanianChronicle_RP_HPM\common\triggered_modifiers.txt   (and decisions\, localisation\)
+Common mistakes:
+- Windows "Extract All" creates mod\RomanianChronicle_RP_HPM\RomanianChronicle_RP_HPM\..., one level too deep.
+- Copying the files into the base mod's own mod\HPM\ folder.
+- A .mod file saved as RomanianChronicle_RP_HPM.mod.txt (turn on "File name extensions" in
+  Explorer to see it).
+
+3. CHECK THE BASE MOD'S NAME
+Open mod\HPM.mod in Notepad. The first line must read
+  name = "Historical Project Mod 0.4.6"
+If it says anything else, open mod\RomanianChronicle_RP_HPM.mod and change the text inside
+dependencies = { "..." } to exactly the same name.
+
+4. LAUNCH
+Tick "Historical Project Mod 0.4.6" and "Romanian Chronicle - Research & Population Pack (HPM 0.4.6)"
+in the launcher (plus the Romanian Chronicle if you use it). If a tick doesn't stay,
+click it again (known launcher quirk). Start a NEW game (1 January 1836).
+
+5. LOAD CHECK (takes ten seconds)
+Open the Politics screen > Decisions, before 1 January 1837, as a human player.
+- Loaded: you see "Romania Boost: Light", "Romania Boost: Medium" and
+  "Romania Boost: Strong", in English.
+- Raw names such as rtl_ck_enable_t1_title: the decisions loaded but the
+  localisation did not; check that localisation\ was copied too.
+- Nothing at all: the pack is not loaded. Recheck steps 1 to 4.
+The pack adds no events, so there is no console event to fire for it.
+To check that the bonuses themselves apply, see "HOW TO CONFIRM IT WORKS" in README.txt
+(they show up at the next monthly check, not as an icon).
+If it still fails, send Documents\Paradox Interactive\Victoria II\logs\error.log and a
+screenshot of your mod\ folder.

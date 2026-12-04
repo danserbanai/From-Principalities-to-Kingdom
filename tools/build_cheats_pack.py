@@ -155,7 +155,7 @@ player opts in, and it works with or without the Romanian Chronicle itself.
 Target base: {b['basename']} ({b['repo']}, master as of Dec 2026).
 Use the other build for the other base. The two builds are NOT interchangeable.
 
-INSTALL
+INSTALL (step by step, with a load check: see INSTALL.txt)
 1. Extract {b['folder']}/ and {b['folder']}.mod into "Victoria 2/mod/".
 2. Launch {b['basename']} alone once (builds caches), then relaunch with both
    {b['basename']} and "Romanian Chronicle - Research & Population Pack ({b['label']})" ticked.
@@ -210,6 +210,62 @@ Credits: arkhometha and the HPM team; HFM/GFM teams (chaotea/vic2-GFM).
 """
 
 
+def install(b):
+    base_folder = b["user_dir"]
+    zipname = b["folder"] + ".zip"
+    return f"""Installing the Research & Population Pack ({b['label']} build), step by step
+=========================================================================
+
+1. FIND THE RIGHT MOD FOLDER
+Victoria 2 reads mods from the GAME INSTALL folder, not from Documents.
+- Steam: right-click Victoria 2 > Manage > Browse local files, e.g.
+  C:\\Program Files (x86)\\Steam\\steamapps\\common\\Victoria 2\\  -> its mod\\ folder.
+- GOG / other: the folder that holds v2game.exe, then mod\\.
+- Documents\\Paradox Interactive\\Victoria II\\ is only for saves, logs and caches.
+  Mods placed there are ignored.
+You are in the right place if mod\\ already holds {base_folder}.mod and the {base_folder} folder.
+
+2. PUT THE FILES THERE
+{zipname} (or the repo folder addons/research-population-pack/{b['user_dir']}/) holds two items:
+- {b['folder']}.mod
+- the folder {b['folder']}
+Drag BOTH items straight into mod\\. Afterwards mod\\ must contain:
+  mod\\{base_folder}.mod
+  mod\\{base_folder}\\...
+  mod\\{b['folder']}.mod
+  mod\\{b['folder']}\\common\\triggered_modifiers.txt   (and decisions\\, localisation\\)
+Common mistakes:
+- Windows "Extract All" creates mod\\{b['folder']}\\{b['folder']}\\..., one level too deep.
+- Copying the files into the base mod's own mod\\{base_folder}\\ folder.
+- A .mod file saved as {b['folder']}.mod.txt (turn on "File name extensions" in
+  Explorer to see it).
+
+3. CHECK THE BASE MOD'S NAME
+Open mod\\{base_folder}.mod in Notepad. The first line must read
+  name = "{b['basename']}"
+If it says anything else, open mod\\{b['folder']}.mod and change the text inside
+dependencies = {{ "..." }} to exactly the same name.
+
+4. LAUNCH
+Tick "{b['basename']}" and "Romanian Chronicle - Research & Population Pack ({b['label']})"
+in the launcher (plus the Romanian Chronicle if you use it). If a tick doesn't stay,
+click it again (known launcher quirk). Start a NEW game (1 January 1836).
+
+5. LOAD CHECK (takes ten seconds)
+Open the Politics screen > Decisions, before 1 January 1837, as a human player.
+- Loaded: you see "Romania Boost: Light", "Romania Boost: Medium" and
+  "Romania Boost: Strong", in English.
+- Raw names such as rtl_ck_enable_t1_title: the decisions loaded but the
+  localisation did not; check that localisation\\ was copied too.
+- Nothing at all: the pack is not loaded. Recheck steps 1 to 4.
+The pack adds no events, so there is no console event to fire for it.
+To check that the bonuses themselves apply, see "HOW TO CONFIRM IT WORKS" in README.txt
+(they show up at the next monthly check, not as an icon).
+If it still fails, send Documents\\Paradox Interactive\\Victoria II\\logs\\error.log and a
+screenshot of your mod\\ folder.
+"""
+
+
 def changed(b):
     return f"""# Changed base files
 
@@ -217,7 +273,7 @@ def changed(b):
 |---|---|---|
 | common/triggered_modifiers.txt | {b['label']}, {b['repo']} master (Dec 2026) | 9 `rtl_ck_*` blocks appended after the unchanged base content |
 
-New files: decisions/rtl_Cheats.txt, localisation/{b['loc']}, README.txt, CHANGED_FILES.md.
+New files: decisions/rtl_Cheats.txt, localisation/{b['loc']}, README.txt, INSTALL.txt, CHANGED_FILES.md.
 
 To rebase onto a newer {b['label']}: copy the new base file and re-append everything from the
 `# Romanian Chronicle - Research & Population Pack` comment block down.
@@ -238,6 +294,7 @@ def build(key, outroot):
         "decisions/rtl_Cheats.txt": decisions(),
         "localisation/" + b["loc"]: loc(b["tags"]),
         "README.txt": readme(b),
+        "INSTALL.txt": install(b),
         "CHANGED_FILES.md": changed(b),
     }
     for rel, txt in files.items():

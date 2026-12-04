@@ -8,7 +8,7 @@ player opts in, and it works with or without the Romanian Chronicle itself.
 Target base: Greater Flavor Mod (https://github.com/chaotea/vic2-GFM, master as of Dec 2026).
 Use the other build for the other base. The two builds are NOT interchangeable.
 
-INSTALL
+INSTALL (step by step, with a load check: see INSTALL.txt)
 1. Extract RomanianChronicle_RP_GFM/ and RomanianChronicle_RP_GFM.mod into "Victoria 2/mod/".
 2. Launch Greater Flavor Mod alone once (builds caches), then relaunch with both
    Greater Flavor Mod and "Romanian Chronicle - Research & Population Pack (GFM)" ticked.

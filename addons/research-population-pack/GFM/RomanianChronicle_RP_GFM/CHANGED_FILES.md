@@ -4,7 +4,7 @@
 |---|---|---|
 | common/triggered_modifiers.txt | GFM, https://github.com/chaotea/vic2-GFM master (Dec 2026) | 9 `rtl_ck_*` blocks appended after the unchanged base content |
 
-New files: decisions/rtl_Cheats.txt, localisation/00000_rtl_ck.csv, README.txt, CHANGED_FILES.md.
+New files: decisions/rtl_Cheats.txt, localisation/00000_rtl_ck.csv, README.txt, INSTALL.txt, CHANGED_FILES.md.
 
 To rebase onto a newer GFM: copy the new base file and re-append everything from the
 `# Romanian Chronicle - Research & Population Pack` comment block down.

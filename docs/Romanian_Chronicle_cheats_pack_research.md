@@ -1,6 +1,10 @@
 # Romanian Chronicle: optional research and population pack (research only)
 
-Status: research and design, 4 Dec 2026. No mod files were changed. Scope is what Dan asked for: research buffs and population buffs for Romania (WAL, MOL, ROM, plus URP in GFM), nothing military. Mobilisation was in the brief, but it is a military buff, so it is left out.
+Status: **built and pushed, 4 Dec 2026.** This file started as the research and design note; it is now updated to match what was shipped. The builds are `addons/research-population-pack/{HPM,GFM}/` in the HPM-RomanianFlavour repo (zips in `cheats-pack/` here). Both pass the quality gate with 0 blockers and 0 majors. Nothing has been tested in game.
+
+**What was built, in short:** nine `rtl_ck_*` triggered modifiers (research, population and assimilation, three tiers each) appended to a full copy of each base's `common/triggered_modifiers.txt`; the decisions "Romania Boost: Light / Medium / Strong", "Human Romania Only", "AI Romania Only", "Add Faster Assimilation" (off by default) and "Turn Off"; human players only, before 1837 (Turn Off at any time). No events. No literacy grant. Each build ships README.txt (with "How to confirm it works"), INSTALL.txt (with a load check), CHANGED_FILES.md and QUALITY_GATE.txt.
+
+Original research scope (4 Dec 2026): Scope is what Dan asked for: research buffs and population buffs for Romania (WAL, MOL, ROM, plus URP in GFM), nothing military. Mobilisation was in the brief, but it is a military buff, so it is left out.
 
 What was checked:
 
@@ -13,7 +17,7 @@ What was checked:
 
 ## 1. Recommendation in one paragraph
 
-Ship the buffs as a **separate optional overlay**, "Romanian Chronicle - Research & Population Pack", with one build for HPM and one for GFM. It overrides a single base file, `common/triggered_modifiers.txt`, and appends six to nine `rtl_ck_*` triggered modifiers to it. Each modifier switches itself on or off every month from global flags that a few **human-only decisions** set. There is a tier decision (Light, Standard, Strong), a scope decision (Romania whoever plays it, only when a human plays it, or only when the AI plays it), an optional assimilation toggle, and an off switch. Because the trigger is evaluated monthly and lists all four tags, union and tag changes (WAL+MOL becoming ROM, URP becoming ROM) need no extra script. The Chronicle itself stays unchanged, and a player who doesn't install the pack gets no change at all.
+Ship the buffs as a **separate optional overlay**, "Romanian Chronicle - Research & Population Pack", with one build for HPM and one for GFM. It overrides a single base file, `common/triggered_modifiers.txt`, and appends nine `rtl_ck_*` triggered modifiers to it. Each modifier switches itself on or off every month from global flags that a few **human-only decisions** set. There is a tier decision (Light, Medium, Strong), a scope decision (Romania whoever plays it, only when a human plays it, or only when the AI plays it), an optional assimilation toggle, and an off switch. Because the trigger is evaluated monthly and lists all four tags, union and tag changes (WAL+MOL becoming ROM, URP becoming ROM) need no extra script. The Chronicle itself stays unchanged, and a player who doesn't install the pack gets no change at all.
 
 ---
 
@@ -92,7 +96,7 @@ Vic2 replaces these registry files whole; it never merges them. Any new modifier
 
 - Base game options: HPM `decisions/Setup.txt` and GFM `decisions/000_options.txt`. Both gate options with `ai = no`, `has_country_flag = country_looking_through_options` and `NOT = { year = 1837 }`. GFM also hides some options when `has_global_flag = you_are_playing_mp` is set.
 - The Chronicle's opt-out `rtl_disable_chronicle` (in `decisions/rtl_Options.txt`) uses the same `ai = no` before-1837 pattern and sets the global `rtl_chronicle_disabled`.
-- **Free id block:** 880029000-880029999 has no hits in HPM or GFM `events/`. (GFM's nearest is 888880100.) The Chronicle uses 880020000-880024028, and the plan reserves 880025001-880028xxx. Use **880029001-880029099** for the pack.
+- **Free id block:** 880029000-880029999 has no hits in HPM or GFM `events/`. (GFM's nearest is 888880100.) The Chronicle uses 880020000-880024028, and the plan reserves 880025001-880028xxx. ~~Use **880029001-880029099** for the pack.~~ **Superseded:** the Chronicle's owner-side events now use 880029001-880029224, and the pack ships no events, so it needs no id block.
 - Side finding for the main plan (11.2, "still open"): GFM's `GreatWar_Events.txt` and `CBsAndCores.txt` also use the country flag `in_great_war`, so the HPM-style gate can be used in GFM too.
 
 ---
@@ -105,13 +109,12 @@ Vic2 replaces these registry files whole; it never merges them. Any new modifier
 mod/RomanianChronicle_RP/               (HPM build)
   common/triggered_modifiers.txt        full copy of HPM's file + rtl_ck_* blocks appended at the end
   decisions/rtl_Cheats.txt
-  events/rtl_Cheats.txt                 (optional, 880029001-...)
   localisation/000_rtl_ck.csv           (GFM build: 00000_rtl_ck.csv)
-  README.txt, CHANGED_FILES.md
+  README.txt, INSTALL.txt, CHANGED_FILES.md, QUALITY_GATE.txt
 RomanianChronicle_RP.mod
   name = "Romanian Chronicle - Research & Population Pack"
   path = "mod/RomanianChronicle_RP"
-  dependencies = { "<base name>" "<Chronicle's exact .mod name>" }
+  dependencies = { "<base name>" }        (as built: base only, the pack works with or without the Chronicle)
 ```
 
 - Two builds, because the overridden file differs (HPM 12.6 KB, GFM 31.7 KB, and 1,219 diff lines between them). Never port the override from one base to the other.
@@ -163,7 +166,7 @@ Leave `URP` out of the HPM file, because a tag that doesn't exist in the base is
 
 ### 4.4 Suggested tier values
 
-| | Light (t1) | Standard (t2) | Strong (t3) | What it compares to in the base |
+| | Light (t1) | Medium (t2) | Strong (t3) | What it compares to in the base |
 |---|---|---|---|---|
 | `research_points` (per day) | 0 | +0.5 | +1.5 | `civ_nation` +1, `great_power` +1.5 |
 | `research_points_modifier` | +10% | +25% | +50% | `easy_player` +25%, `very_easy_player` +50% |
@@ -172,7 +175,7 @@ Leave `URP` out of the HPM file, because a tag that doesn't exist in the base is
 | `global_immigrant_attract` | +25% | +50% | +100% | `small_immigration_boom` +100% |
 | `global_assimilation_rate` (opt-in) | +25% | +50% | +100% | `the_statue_of_liberty` +50% |
 
-Strong roughly doubles Romania's research in the 1830s-1850s, because the flat points matter most while literacy is 4%. Standard is the default that will feel like a "noticeable but fair" boost.
+Strong roughly doubles Romania's research in the 1830s-1850s, because the flat points matter most while literacy is 4%. Medium is the tier that will feel like a "noticeable but fair" boost.
 
 ### 4.5 Decisions (`decisions/rtl_Cheats.txt`)
 
@@ -181,15 +184,15 @@ Strong roughly doubles Romania's research in the 1830s-1850s, because the flat p
 - `rtl_ck_enable_assimilation`: same window.
 - `rtl_ck_disable`: available at any time to a human, while any tier flag is set. It clears all `rtl_ck_*` flags.
 - All of them use `ai_will_do = { factor = 0 }` and `picture = starting_options` (a picture that exists in both bases' option decisions; check it in phase 0).
-- Optional, matching HPM: also require `has_country_flag = country_looking_through_options`, so the decisions sit inside the base's own options screen rather than in the main decision list.
+- Optional, matching HPM: also require `has_country_flag = country_looking_through_options`. **Not done:** the built decisions appear in the normal decision list, like the Chronicle's own opt-out.
 
-### 4.6 Optional one-off event (880029001)
+### 4.6 Optional one-off event (not built)
 
-"Schools for the principalities" fires once when a tier is enabled. It gives Romanian pops of WAL, MOL or ROM `literacy = 0.02` / `0.04` / `0.08` (by tier), and nothing else. It gives the early game an immediate push, while the lasting effects stay with the triggered modifiers. It isn't needed if Dan prefers purely ongoing buffs.
+"Schools for the principalities" fires once when a tier is enabled. It gives Romanian pops of WAL, MOL or ROM `literacy = 0.02` / `0.04` / `0.08` (by tier), and nothing else. It gives the early game an immediate push, while the lasting effects stay with the triggered modifiers. It isn't needed if Dan prefers purely ongoing buffs. **Not built:** it would be permanent and "Turn Off" could not undo it, and the 880029xxx ids now belong to the Chronicle.
 
 ### 4.7 Localisation
 
-`000_rtl_ck.csv` (HPM) or `00000_rtl_ck.csv` (GFM). It holds the decision `_title` and `_desc` keys and one name and description per modifier, for example `rtl_ck_research_t2;Chronicle Boost: Research (Standard)`. HPM's triggered modifiers show their key as the label in the country modifiers list (`educational_spen;AI Educational Spending`), so a clear name tells the player where the bonus comes from. Encoding is cp1252 without BOM, in the same 14-column layout.
+`000_rtl_ck.csv` (HPM) or `00000_rtl_ck.csv` (GFM). It holds the decision `_title` and `_desc` keys and one name and description per modifier, for example `rtl_ck_research_t2;Romania Boost: Research (Medium)`. **Correction:** triggered modifiers are not shown as icons in the Politics screen or in any country modifier list (unlike event modifiers), so these names are rarely seen in game. The README therefore explains how to confirm the bonus from the research points in the Technology screen, at the next monthly check. Encoding is cp1252 without BOM, in the same 14-column layout.
 
 ### 4.8 Testing
 
@@ -225,14 +228,18 @@ Strong roughly doubles Romania's research in the 1830s-1850s, because the flat p
 
 ---
 
-## 7. Questions for Dan
+## 7. Questions for Dan (settled)
 
-1. ~~Is a separate overlay with one base-file override acceptable?~~ **Answered by Dan on 4 Dec 2026: yes.** The pack is a separate overlay that overrides `common/triggered_modifiers.txt` (section 4).
-2. Should the three tier values in 4.4 stand, or should they be different?
-3. Should scope (human, AI, or both) be a choice, or should it always be "Romania, whoever plays it"?
-4. Should assimilation be included as an opt-in, or left out?
-5. Should enabling be allowed only before 1837, or at any time?
-6. Should the one-off literacy event (4.6) be added?
+All settled on 4 Dec 2026, when Dan approved the build ("Go for cheats") with the recommended design:
+
+1. Separate overlay with one base-file override: **yes**.
+2. Tier values: **the values in 4.4**, with the middle tier named Medium.
+3. Scope: **a choice** (whoever plays Romania by default, human-only or AI-only by decision).
+4. Assimilation: **included, as a separate opt-in, off by default**.
+5. Enabling window: **before 1837 only**; "Turn Off" works at any time.
+6. One-off literacy event: **not added** (see 4.6).
+
+Still open: a visible icon in the Politics screen would need an `event_modifiers.txt` override as well; offered to Dan, not built.
 
 ---
 
