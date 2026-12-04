@@ -1,6 +1,6 @@
 # Romanian Chronicle 1836-1936 (Victoria 2 submod)
 
-An event and decision expansion for Romania (Wallachia, Moldavia, United Principalities, Romania) covering 1836 to 1936, with 313 new events on top of the shipped Chronicle events. It comes in two builds, one for each base mod, plus an optional research and population add-on.
+An event and decision expansion for Romania (Wallachia, Moldavia, United Principalities, Romania) covering 1836 to 1936, with 313 new events on top of the 207 shipped Chronicle events (521 in all, counting the load-check notice). It comes in two builds, one for each base mod, plus an optional research and population add-on.
 
 > **Warning: not tested in game.** Everything here passed a static quality gate (encoding, braces, localisation, event ids, flags, `.mod` files), but event timing, AI choices, on-screen text, the Bessarabia transfer and the Great War branches have not been played. Expect rough edges and please report what you find.
 

@@ -2,7 +2,7 @@ GFM - Romanian Chronicle 1836-1936 (overlay submod)
 ================================================================
 Target: Greater Flavor Mod (chaotea/vic2-GFM (master, Dec 2022)), Victoria 2: Heart of Darkness 3.04.
 
-What it adds (207 events, 12 decisions + 1 option decision; no base file is overridden)
+What it adds (521 events in all, of which 207 in the original release and the rest in the expansion below; 12 decisions + 1 option decision; no base file is overridden)
 1. Yearly chronicle - events/rtl_Chronicle.txt, 101 events, ids 880020001-880020101
    (id = 880020000 + year - 1835). One event per year 1836-1936 for Wallachia (WAL), Moldavia (MOL) or
    Romania (ROM or URP). Each fires once, within five years of its date, for whichever Romanian state exists.
