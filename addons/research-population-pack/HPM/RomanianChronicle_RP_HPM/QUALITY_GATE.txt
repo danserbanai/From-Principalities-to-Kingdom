@@ -1,4 +1,4 @@
-Victoria 2 quality gate: /tmp/rp6/HPM/RomanianChronicle_RP_HPM
+Victoria 2 quality gate: /tmp/rp7/HPM/RomanianChronicle_RP_HPM
 
 == MINOR (1) ==
   [OPT-NONE] -  no base game-option flag referenced; confirm nothing needs gating (bankruptcy_events_disabled, easter_eggs_enabled, fantasy_countries_enabled, localized_province_names, party_loyalty_eliminated, trade_policy_globally_disabled, unlock_crisis_in_1870, workplace_events_disabled)

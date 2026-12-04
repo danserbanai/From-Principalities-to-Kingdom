@@ -170,7 +170,7 @@ Leave `URP` out of the HPM file, because a tag that doesn't exist in the base is
 
 | | Light (t1) | Medium (t2) | Strong (t3) | What it compares to in the base |
 |---|---|---|---|---|
-| `research_points` (per day) | ~~0~~ **+8** | ~~+0.5~~ **+15** | ~~+1.5~~ **+19** | `civ_nation` +1, `great_power` +1.5. **Raised 4 Dec 2026 at Dan's request** after his test (old Strong gave Wallachia 3.83 a day in total); now about 10 / 20 / 30 a day in total for Wallachia in 1836. |
+| `research_points` (per day) | ~~0~~ **+0.5** | ~~+0.5~~ **+1** | ~~+1.5~~ **+2** | `civ_nation` +1, `great_power` +1.5. **Set 4 Dec 2026 by Dan** after his test (old Strong gave Wallachia 3.83 a day in total; a 10/20/30 trial was rejected as too strong). About 1.7 / 2.6 / 4.6 a day in total for Wallachia in 1836. |
 | `research_points_modifier` | +10% | +25% | +50% | `easy_player` +25%, `very_easy_player` +50% |
 | `education_efficiency_modifier` | +10% | +25% | +50% | `educational_spen` (AI) +30% |
 | `global_population_growth` | +0.001 | +0.002 | +0.004 | Funded health care: trinket +0.001, low +0.002, good +0.004 |

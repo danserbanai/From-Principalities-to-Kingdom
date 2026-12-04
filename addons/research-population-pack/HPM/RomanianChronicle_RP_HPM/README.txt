@@ -27,9 +27,9 @@ HOW TO USE (before 1 Jan 1837, human players only)
 
 TIER VALUES
                          Light    Medium   Strong
-research points/day      +8       +15      +19
-  (1836 Wallachia total   ~10      ~20      ~30 per day; it grows later as
-   your research % from techs and literacy rises)
+research points/day      +0.5     +1       +2
+  (1836 Wallachia total   ~1.7     ~2.6     ~4.6 per day; it grows later as
+   literacy and your research % from techs rise)
 research speed           +10%     +25%     +50%
 education efficiency     +10%     +25%     +50%
 population growth        +0.001   +0.002   +0.004
@@ -49,7 +49,7 @@ click the decision. To check:
 3. Take "Romania Boost: Strong". A popup "Romania Boost: Strong is on" confirms
    the choice.
 4. Unpause until the 2nd or 3rd of February 1836, then look again. The daily
-   research points should be about 30 (Medium about 20, Light about 10).
+   research points should be about 4.6 (Medium about 2.6, Light about 1.7).
 5. Playing another country? Use the console: "tag WAL", check, "tag" back.
 If nothing changes after a full month, check that this pack is ticked in the
 launcher and that the decision text appeared in English (raw keys like

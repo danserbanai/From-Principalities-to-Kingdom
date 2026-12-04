@@ -12,14 +12,14 @@ BASES = {
 
 # research_points calibrated on Dan's 1836 test (Wallachia, old Strong = +1.5/day
 # gave 3.83/day in total). Daily RP = (1 + research %) x flat points + pop research,
-# so in 1836 Wallachia lands near 10 / 20 / 30 points a day.
-TARGET = {1: 10, 2: 20, 3: 30}
+# so in 1836 Wallachia lands near 1.7 / 2.6 / 4.6 points a day (Dan chose +2 flat for Strong).
+TARGET = {1: "1.7", 2: "2.6", 3: "4.6"}
 EVENT_BASE = 880030000  # 880030001-880030003: confirmation popups (880029NNN is the Chronicle's)
 
 TIERS = {  # tier: (name, research_points, research_pct, edu, growth, immigration, assimilation)
-    1: ("Light", 8, 0.10, 0.10, 0.001, 0.25, 0.25),
-    2: ("Medium", 15, 0.25, 0.25, 0.002, 0.50, 0.50),
-    3: ("Strong", 19, 0.50, 0.50, 0.004, 1.00, 1.00),
+    1: ("Light", 0.5, 0.10, 0.10, 0.001, 0.25, 0.25),
+    2: ("Medium", 1, 0.25, 0.25, 0.002, 0.50, 0.50),
+    3: ("Strong", 2, 0.50, 0.50, 0.004, 1.00, 1.00),
 }
 
 SCOPE = """        OR = {
@@ -134,7 +134,7 @@ def loc(tags):
             ("EVTNAME%d" % i, "Romania Boost: %s is on" % name),
             ("EVTDESC%d" % i,
              "The Romania Boost (%s) is now switched on for %s. From Romania's next monthly check, "
-             "expect about %d research points a day in 1836 (%s+%d%% research speed), +%d%% education efficiency, "
+             "expect about %s research points a day in 1836 (%s+%d%% research speed), +%d%% education efficiency, "
              "+%s population growth and +%d%% immigrant attraction.\\n\\n"
              "The bonus does not show as an icon. To see it, compare the daily research points in the Technology screen "
              "now and after the first of next month. Use the decisions to limit it to a human or AI Romania, "
@@ -144,7 +144,7 @@ def loc(tags):
             ("rtl_ck_enable_t%d_title" % t, "Romania Boost: %s" % name),
             ("rtl_ck_enable_t%d_desc" % t,
              "An optional boost for role players who want an easier run with %s, from the Research & Population add-on of From Principalities to Kingdom. "
-             "Gives %s+%d%% research speed, +%d%% education efficiency, +%s population growth and +%d%% immigrant attraction. For Wallachia in 1836 that is about %d research points a day in total.%s "
+             "Gives %s+%d%% research speed, +%d%% education efficiency, +%s population growth and +%d%% immigrant attraction. For Wallachia in 1836 that is about %s research points a day in total.%s "
              "By default it applies whoever plays Romania, and you can narrow that next. Only one tier can be active.\\n\\n"
              "The bonus is a monthly triggered modifier: it switches on at Romania's next monthly check (up to one month), "
              "and the game does not show it as an icon in the Politics screen. To confirm it, compare Romania's daily research points "
@@ -205,9 +205,9 @@ HOW TO USE (before 1 Jan 1837, human players only)
 
 TIER VALUES
                          Light    Medium   Strong
-research points/day      +8       +15      +19
-  (1836 Wallachia total   ~10      ~20      ~30 per day; it grows later as
-   your research % from techs and literacy rises)
+research points/day      +0.5     +1       +2
+  (1836 Wallachia total   ~1.7     ~2.6     ~4.6 per day; it grows later as
+   literacy and your research % from techs rise)
 research speed           +10%     +25%     +50%
 education efficiency     +10%     +25%     +50%
 population growth        +0.001   +0.002   +0.004
@@ -227,7 +227,7 @@ click the decision. To check:
 3. Take "Romania Boost: Strong". A popup "Romania Boost: Strong is on" confirms
    the choice.
 4. Unpause until the 2nd or 3rd of February 1836, then look again. The daily
-   research points should be about 30 (Medium about 20, Light about 10).
+   research points should be about 4.6 (Medium about 2.6, Light about 1.7).
 5. Playing another country? Use the console: "tag WAL", check, "tag" back.
 If nothing changes after a full month, check that this pack is ticked in the
 launcher and that the decision text appeared in English (raw keys like
