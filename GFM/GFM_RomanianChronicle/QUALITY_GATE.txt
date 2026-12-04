@@ -4,5 +4,5 @@ GATE VERDICT: PASS  (BLOCKER 0, MAJOR 0, MINOR 0, INFO 0)
 
 
 Extra checks (pictures, modifiers, reforms, CB types, tags, flags, callers) against GFM:
-GFM: 75 semantic flags set, unread: none
+GFM: 76 semantic flags set, unread: none
 EXTRA CHECKS: PASS

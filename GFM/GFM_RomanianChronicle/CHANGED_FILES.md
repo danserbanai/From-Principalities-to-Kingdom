@@ -1,4 +1,20 @@
+# Overridden GFM files
 
+None. This submod only adds new files:
+- events/rtl_Chronicle.txt
+- events/rtl_Disunited.txt
+- events/rtl_Chains.txt
+- events/rtl_Consequences.txt
+- events/rtl_Extra.txt
+- decisions/rtl_Options.txt
+- decisions/rtl_Decisions.txt
+- localisation/00000_rtl.csv
+- localisation/00000_rtl_chains.csv
+- localisation/00000_rtl_consequences.csv
+- localisation/00000_rtl_decisions.csv
+- localisation/00000_rtl_extra.csv
+
+Counts: 207 events (rtl_Chronicle.txt 101, rtl_Disunited.txt 42, rtl_Chains.txt 21, rtl_Consequences.txt 15, rtl_Extra.txt 28), 12 decisions in rtl_Decisions.txt, 1 option decision in rtl_Options.txt.
 
 ## Event expansion: changed files of this submod (no base-mod file is overridden)
 - events/rtl_Chronicle.txt: 880020043 (1878 Congress of Berlin) - R2: needs is_vassal = no or the indep chain started; waits for 880025117 San Stefano until 1879.
@@ -10,4 +26,5 @@
 - events/rtl_Chronicle.txt: 880020085 (1920 Trianon) - R3: needs Romania to own Cluj (654).
 - decisions/rtl_Decisions.txt: rtl_dec_land_reform_1921 - R4: costs 12000 instead of 20000 if the King promised land (rtl_land_promise, row 880025218).
 - events/rtl_Extra.txt: 880024020-880024028 (borderland news extras) - R5: tags broadened from ROM to WAL/MOL/ROM.
+- events/rtl_LoadCheck.txt and localisation/00000_rtl_loadcheck.csv: new load-check notice (880028099)
 - New files: events/rtl_X_*.txt and localisation/*rtl_x_*.csv.

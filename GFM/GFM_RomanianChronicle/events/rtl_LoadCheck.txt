@@ -1,0 +1,21 @@
+# Romanian Chronicle - load check. Fires once, in the first days of a new game, for the human player.
+country_event = {
+	id = 880028099
+	title = "EVTNAME880028099"
+	desc = "EVTDESC880028099"
+	picture = "deliberation"
+
+	trigger = {
+		ai = no
+		NOT = { year = 1837 }
+		NOT = { has_global_flag = rtl_loadcheck_done }
+	}
+
+	mean_time_to_happen = { days = 1 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880028099"
+		set_global_flag = rtl_loadcheck_done
+	}
+}

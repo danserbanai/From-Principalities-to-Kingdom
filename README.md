@@ -27,6 +27,15 @@ The HPM and GFM builds are **not interchangeable**: use the one that matches you
 4. Optional: also copy the matching Research & Population Pack (`addons/research-population-pack/<BASE>/`) and tick it. Its decisions are only available before 1 January 1837, and it does nothing until a human player opts in.
 5. Start a **new game**. Old saves load, but events whose date has passed will not fire.
 
+## If no event appears
+
+1. In the first days of a new game a notice **"Romanian Chronicle is loaded"** pops up for the human player, whatever country you play. No notice means the submod is not loaded.
+2. Check the layout: `Victoria 2/mod/` must hold `HPM_RomanianChronicle.mod` (or `GFM_...`) and the folder `HPM_RomanianChronicle/` side by side, with `events/` directly inside that folder. Do not copy the repository's `HPM/` folder itself into `mod/`, because that would land inside the base mod's own `mod/HPM/` folder. Windows "Extract All" adds an extra folder named after the zip; move the two items up out of it.
+3. Tick both the base mod and the Chronicle in the launcher, and start a new game.
+4. The events fire for Wallachia, Moldavia or Romania. Do not take the decision "Disable the Romanian Chronicle" (offered before 1837).
+5. Console test (`~`): `event 880020001 WAL` or `event 880025002 MOL`. Nothing at all means the files are not loaded; raw keys such as `EVTNAME880020001` mean the `localisation` folder is missing.
+6. Logs: `Documents/Paradox Interactive/Victoria II/logs/error.log`.
+
 ## Compatibility notes
 
 - The Research & Population Pack overrides `common/triggered_modifiers.txt` of the base mod (a full copy with `rtl_ck_` blocks appended). Any other mod that overrides the same file conflicts with it.

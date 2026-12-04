@@ -1,4 +1,83 @@
+HPM - Romanian Chronicle 1836-1936 (overlay submod)
+================================================================
+Target: Historical Project Mod 0.4.6 (arkhometha/Historical-Project-Mod (master)), Victoria 2: Heart of Darkness 3.04.
 
+What it adds (207 events, 12 decisions + 1 option decision; no base file is overridden)
+1. Yearly chronicle - events/rtl_Chronicle.txt, 101 events, ids 880020001-880020101
+   (id = 880020000 + year - 1835). One event per year 1836-1936 for Wallachia (WAL), Moldavia (MOL) or
+   Romania (ROM). Each fires once, within five years of its date, for whichever Romanian state exists.
+   Option A is the historical choice (AI 75%), option B an alternative.
+2. Disunited events - events/rtl_Disunited.txt, 42 events, ids 880021056-880021189.
+   Wallachia/Moldavia versions of a year's event that fire only while no union (ROM) exists.
+3. Event chains - events/rtl_Chains.txt, 21 events in 7 chains, ids 880022000-880022602.
+   Step 1 of a chain fires (mean time 3 months) only after the yearly event of its anchor year has fired
+   (global flag rtl_<year>_done) and within five years of it; every later step is is_triggered_only and is
+   fired from the options of the step before, after a delay in days.
+  - 1848w: 4 steps, ids 880022000-880022003, tags WAL/ROM, starts after the yearly 1848 event (The Proclamation of Islaz; The Provisional Government; Ottoman and Russian Troops Enter Bucharest; The Exiles of 1848)
+  - 1848m: 3 steps, ids 880022100-880022102, tags MOL, starts after the yearly 1848 event (The Petition of Iasi; Sturdza Strikes First; Moldavian Exiles in the West)
+  - union: 2 steps, ids 880022200-880022201, tags WAL/MOL/ROM, starts after the yearly 1857 event (The Osborne Bargain; The Four Points)
+  - cuza: 3 steps, ids 880022300-880022302, tags ROM, starts after the yearly 1863 event (Deadlock with the Assembly; The Plebiscite; The Monstrous Coalition)
+  - indep: 3 steps, ids 880022400-880022402, tags ROM, starts after the yearly 1877 event (Guns on the Danube; Crossing the Danube; Plevna and Grivita)
+  - rev1907: 3 steps, ids 880022500-880022502, tags ROM, starts after the yearly 1907 event (The Revolt Spreads; The Army Is Called Out; Agrarian Laws)
+  - ww1: 3 steps, ids 880022600-880022602, tags ROM, starts after the yearly 1916 event (Disaster at Turtucaia; The Typhus Winter; The Treasure in Moscow)
+4. Decisions - decisions/rtl_Decisions.txt, 12 once-per-game reforms and projects for WAL/MOL/ROM,
+   each with a year window. Ten of them are the playable form of a yearly event's option: they disappear once
+   that option was chosen, and taking one first marks the yearly event as done (so the same bonus is never
+   paid twice and the same news is never told twice). The Constanta decisions need province 674 (Dobruja),
+   which both bases hand to Romania at the Congress of Berlin. Haret's school reform needs a school system
+   (school_reforms above no_schools), e.g. from the 1864 primary-schooling decision.
+  - rtl_dec_secularise_monasteries (1863-1874, cost 0); stands in for option A of the 1863 yearly event: Secularise the Dedicated Monasteries
+  - rtl_dec_rural_law_1864 (1864-1879, cost 10000); stands in for option A of the 1864 yearly event: The Rural Law of 1864
+  - rtl_dec_primary_schools_1864 (1864-1899, cost 8000): Free Compulsory Primary Schooling
+  - rtl_dec_universities (1860-1879, cost 6000); stands in for option B of the 1860 yearly event: Found the Universities of Iasi and Bucharest
+  - rtl_dec_romanian_academy (1866-1889, cost 3000): Found the Romanian Academy
+  - rtl_dec_adopt_leu (1867-1889, cost 4000); stands in for option A of the 1867 yearly event: Adopt the Leu
+  - rtl_dec_national_bank (1880-1899, cost 10000); stands in for option A of the 1880 yearly event: Found the National Bank
+  - rtl_dec_state_railways (1880-1899, cost 15000); stands in for option B of the 1880 yearly event: Create the State Railways (CFR)
+  - rtl_dec_cernavoda_bridge (1890-1904, cost 15000); stands in for option A of the 1895 yearly event: The King Carol I Bridge at Cernavoda
+  - rtl_dec_port_of_constanta (1896-1911, cost 20000); stands in for option A of the 1896 yearly event: Modernise the Port of Constanta
+  - rtl_dec_haret_school_reform (1897-1911, cost 12000); stands in for option A of the 1897 yearly event: Spiru Haret's School Reform
+  - rtl_dec_land_reform_1921 (1921-1934, cost 20000); stands in for option A of the 1921 yearly event: The Land Reform of 1921
+5. Consequence events - events/rtl_Consequences.txt, 15 events, ids 880023500-880023514.
+   Each needs the flag of an earlier yearly choice (rtl_<year>_a / rtl_<year>_b) and fires once in a short
+   window. Texts say "Historical consequence" or "Alternate history".
+6. Extra and borderlands events - events/rtl_Extra.txt, 28 events, ids 880024001-880024028.
+   Second events in busy years, and news of the Romanians of Transylvania, Bukovina and Bessarabia
+   (flavour effects only, no territory).
+
+Flags (all global, prefix rtl_)
+- rtl_<year>_done, rtl_<year>_a / rtl_<year>_b: yearly event answered (and with which option).
+- rtl_<year>_alt, rtl_<year>_alt_a / _alt_b: disunited event answered.
+- rtl_ch_<chain>_started, rtl_ch_<chain>_s<step><A|B|C>, rtl_ch_<chain>_done: chain progress and choices.
+- rtl_dec_<name>: decision taken. rtl_cq_<n>_done: consequence fired. rtl_ex_<slug>: extra event fired.
+- rtl_chronicle_disabled: the opt-out (below). Every event trigger and decision potential checks it.
+
+Opt-out
+- Decision 'Disable the Romanian Chronicle' (rtl_disable_chronicle; players only, WAL/MOL/ROM, before 1837)
+  sets rtl_chronicle_disabled and switches off every event and decision of this submod.
+
+Effects are flavour-scale: prestige, treasury, research points, plurality, Romanian pop consciousness/militancy,
+infamy, and timed modifiers that already exist in the base (customs_union, begin_revolution, military_reform,
+educational_reform, central_bank_established, economic_boom, drive_to_reunify, war_propaganda,
+national_instability, national_confusion, great_depression, reading). Nothing changes tags, borders or wars;
+union, independence and borders stay under the base mod's own decisions and events.
+
+HPM note: HPM turns Wallachia and Moldavia into Romania (ROM) at the Treaty of Paris (decisions/Crimean War.txt),
+so events from 1856 on go to ROM. HPM has no URP tag and this build never references one.
+
+Install
+1. Extract HPM_RomanianChronicle/ and HPM_RomanianChronicle.mod into Victoria 2/mod/.
+2. Launch HPM alone once, then tick both HPM and this submod in the launcher.
+3. Preview from the console: event <id> ROM (yearly ids 880020001-880020101; id = 880020000 + year - 1835).
+
+Multiplayer: every player needs the identical files (the checksum changes).
+
+Quality gate exceptions
+- OPT-NONE (MINOR): no base game-option flag is referenced. The chronicle is straight history with no joke,
+  fantasy, bankruptcy or workplace content, so none of the base options apply; it has its own opt-out decision.
+Not verifiable here: in-game behaviour (event timing, AI choices, rendering of text) was not tested in the game.
+Sources: see TIMELINE.md (reference works and per-item sources).
+Credits: arkhometha and the HPM contributors.
 
 === EVENT EXPANSION (built up to phase 6 of 6) ===
 - Phase 1: P1 spine (31 rows), chains tr1848 and u1918, WAL/MOL mirrors of the 1888 rising and 1889 land act, R2 gate on 1878.
@@ -29,3 +108,16 @@ prerequisite never happens in your game stays silent, and some events can fire a
 Changed shipped events (retrofits approved by the author) are listed in CHANGED_FILES.md.
 Savegames: start a new game. Old saves load, but rows whose date has passed will not fire.
 Not tested in game: event timing, AI choices and on-screen text were checked only by static validation (QUALITY_GATE.txt).
+
+=== IF NO EVENT APPEARS ===
+1. Folder layout: Victoria 2/mod/ must hold HPM_RomanianChronicle.mod and the folder HPM_RomanianChronicle/ side by side,
+   with events/ directly inside that folder. Windows "Extract All" adds an extra folder named after the zip; move the
+   two items up out of it.
+2. In the launcher tick both the base mod and this submod. Start a NEW game.
+3. In the first days of 1836 a notice "Romanian Chronicle is loaded" appears for the human player, whatever the tag.
+   No notice means the submod is not loaded (see 1 and 2).
+4. The yearly events fire for Wallachia, Moldavia or Romania only. Do not take the decision "Disable the Romanian
+   Chronicle" (available before 1837).
+5. Console test: press ~ and type  event 880020001 WAL  (or  event 880025002 MOL ). If nothing shows, the files are
+   not loaded; if raw keys like EVTNAME880020001 show, the localisation folder is missing.
+6. Logs: Documents/Paradox Interactive/Victoria II/logs/error.log (and the same under the base mod's user folder).
