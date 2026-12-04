@@ -56,7 +56,7 @@ The Rural Law of 1864 · Free Compulsory Primary Schooling · Secularise the Ded
 A start-of-game decision lets you switch the chronicle off.
 
 ### Optional: Research & Population add-on
-**A separate, opt-in cheat pack for players who want a stronger Romania.** It has three tiers of research and population bonuses, with nothing military. A human player switches it on by decision before 1837; until then it does nothing.
+**An optional boost for role players who want an easier run as Romania. It is not a cheat pack.** It has three tiers of research and population bonuses, with nothing military. A human player switches it on by decision before 1837; until then it does nothing.
 
 ---
 

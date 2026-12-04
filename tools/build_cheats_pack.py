@@ -4,7 +4,7 @@ import os, shutil, sys
 BASES = {
     "HPM": dict(src="/tmp/bases/Historical-Project-Mod/HPM", folder="RomanianChronicle_RP_HPM",
                 tags=["WAL", "MOL", "ROM"], loc="000_rtl_ck.csv", basename="Historical Project Mod 0.4.6",
-                label="HPM", user_dir="HPM", repo="https://github.com/arkhometha/Historical-Project-Mod"),
+                label="HPM", ver="HPM 0.4.6", user_dir="HPM", repo="https://github.com/arkhometha/Historical-Project-Mod"),
     "GFM": dict(src="/tmp/bases/vic2-GFM/GFM", folder="RomanianChronicle_RP_GFM",
                 tags=["WAL", "MOL", "ROM", "URP"], loc="00000_rtl_ck.csv", basename="Greater Flavor Mod",
                 label="GFM", user_dir="GFM", repo="https://github.com/chaotea/vic2-GFM"),
@@ -108,11 +108,11 @@ def loc(tags):
     rows = []
     for t, (name, rp, rpm, edu, gr, imm, asm) in TIERS.items():
         rp_txt = ("+%s research points per day, " % num(rp)) if rp else ""
-        cheat = " This is a strong cheat." if t == 3 else ""
+        cheat = " Strong makes for a much easier game." if t == 3 else ""
         rows += [
             ("rtl_ck_enable_t%d_title" % t, "Romania Boost: %s" % name),
             ("rtl_ck_enable_t%d_desc" % t,
-             "Optional cheat for %s, from the Research & Population add-on of From Principalities to Kingdom. "
+             "An optional boost for role players who want an easier run with %s, from the Research & Population add-on of From Principalities to Kingdom. "
              "Gives %s+%d%% research speed, +%d%% education efficiency, +%s population growth and +%d%% immigrant attraction.%s "
              "By default it applies whoever plays Romania, and you can narrow that next. Only one tier can be active.\\n\\n"
              "The bonus is a monthly triggered modifier: it switches on at Romania's next monthly check (up to one month), "
@@ -148,8 +148,9 @@ def readme(b):
     return f"""From Principalities to Kingdom - Research & Population ({b['label']} build)
 =====================================================================
 
-An optional cheat add-on. It gives Romania ({tags}) research and population
-bonuses, in three tiers. Nothing military. It does nothing until a human
+An optional boost for role players who want an easier, story-driven run as
+Romania. It is not a cheat pack: it gives Romania ({tags}) moderate research
+and population bonuses, in three tiers you choose, with nothing military. It does nothing until a human
 player opts in, and it works with or without From Principalities to Kingdom itself.
 
 Target base: {b['basename']} ({b['repo']}, master as of Dec 2026).
@@ -271,7 +272,7 @@ def changed(b):
 
 | File | Copied from | Change |
 |---|---|---|
-| common/triggered_modifiers.txt | {b['label']}, {b['repo']} master (Dec 2026) | 9 `rtl_ck_*` blocks appended after the unchanged base content |
+| common/triggered_modifiers.txt | {b.get('ver', b['label'])}, {b['repo']} master (Dec 2026) | 9 `rtl_ck_*` blocks appended after the unchanged base content |
 
 New files: decisions/rtl_Cheats.txt, localisation/{b['loc']}, README.txt, INSTALL.txt, CHANGED_FILES.md.
 

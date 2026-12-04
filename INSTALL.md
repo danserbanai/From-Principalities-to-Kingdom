@@ -11,7 +11,7 @@
   - **Greater Flavor Mod** (GFM). Use the GFM build.
 
   The two builds are not interchangeable.
-- Optional: the **Research & Population** add-on for the same base mod.
+- Optional: the **Research & Population** add-on for the same base mod. It is a boost for role players who want an easier run as Romania, not a cheat pack.
 
 ## Downloads ([GitHub release](https://github.com/danserbanai/From-Principalities-to-Kingdom/releases/latest))
 

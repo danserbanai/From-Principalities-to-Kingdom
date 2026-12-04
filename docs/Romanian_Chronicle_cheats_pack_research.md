@@ -1,4 +1,6 @@
-# Romanian Chronicle: optional research and population pack (research only)
+# From Principalities to Kingdom: Research & Population add-on, an optional role-play boost (design notes)
+
+Presentation (Dan, 4 Dec 2026): the add-on is an optional boost for role players who want an easier run, **not a cheat pack**. All player-facing text says so. Internal names (`rtl_ck_` flags, `rtl_Cheats.txt`, this file name) are unchanged.
 
 Status: **built and pushed, 4 Dec 2026.** This file started as the research and design note; it is now updated to match what was shipped. The builds are `addons/research-population-pack/{HPM,GFM}/` in the HPM-RomanianFlavour repo (zips in `cheats-pack/` here). Both pass the quality gate with 0 blockers and 0 majors. Nothing has been tested in game.
 
@@ -220,7 +222,7 @@ Strong roughly doubles Romania's research in the 1830s-1850s, because the flat p
 ## 6. Balance and conflict notes
 
 1. **Literacy is the real lever.** At 4% literacy, education efficiency and a one-off literacy grant do more for research than any percentage modifier. Watch for a very fast climb to 50%+ at Strong.
-2. **Population growth compounds.** At +0.004 (Strong), Romania gains roughly as much as from fully funded good health care for the whole game. In 100 years that's a large population difference. Strong should be described as a cheat in its own decision text.
+2. **Population growth compounds.** At +0.004 (Strong), Romania gains roughly as much as from fully funded good health care for the whole game. In 100 years that's a large population difference. Strong's decision text says plainly that it makes for a much easier game.
 3. **Immigration in the Balkans is weak anyway.** HPM's static `great_power` gives only +20%. The immigration line matters mostly after a union and in peacetime. The `great_war` modifier cuts immigration by -0.5 to -1.0 during the war.
 4. **Assimilation is sensitive.** In Transylvania, Bukovina and Bessarabia it converts Hungarian, German, Jewish, Ukrainian and Russian pops. Given the plan's neutral wording rules (4.4, 11.1), keep it a separate, off-by-default opt-in with plain wording ("faster assimilation of minorities").
 5. **Multiplayer:** the flags are global and the pack changes the checksum. Every player must load it, and any human can enable it. GFM hides some options in MP (`you_are_playing_mp`). Consider adding `NOT = { has_global_flag = you_are_playing_mp }` to the GFM enable decisions, or leaving that to the host.

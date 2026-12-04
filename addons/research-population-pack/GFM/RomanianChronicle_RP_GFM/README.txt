@@ -1,8 +1,9 @@
 From Principalities to Kingdom - Research & Population (GFM build)
 =====================================================================
 
-An optional cheat add-on. It gives Romania (WAL, MOL, ROM, URP) research and population
-bonuses, in three tiers. Nothing military. It does nothing until a human
+An optional boost for role players who want an easier, story-driven run as
+Romania. It is not a cheat pack: it gives Romania (WAL, MOL, ROM, URP) moderate research
+and population bonuses, in three tiers you choose, with nothing military. It does nothing until a human
 player opts in, and it works with or without From Principalities to Kingdom itself.
 
 Target base: Greater Flavor Mod (https://github.com/chaotea/vic2-GFM, master as of Dec 2026).

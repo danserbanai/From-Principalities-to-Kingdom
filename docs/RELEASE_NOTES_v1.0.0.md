@@ -13,7 +13,7 @@ It covers Wallachia, Moldavia, the United Principalities and Romania from 1836 t
 - **12 decisions**, for example the 1864 rural law, the National Bank, the port of Constanta and the 1921 land reform. There is also one option decision that switches the mod off.
 - **Effects that follow history.** These include reforms, cores, casus belli, the 1921 Polish alliance and the 1918 Bessarabia transfer.
 - **Events that depend on what happens in your game.** An event stays silent if the situation it needs never happens.
-- **Optional Research & Population add-on.** It gives research and population bonuses for Romania. A human player opts in before 1837.
+- **Optional Research & Population add-on.** A boost for role players who want an easier run as Romania, not a cheat pack. It gives research and population bonuses in three tiers, with nothing military. A human player opts in before 1837.
 
 ## Downloads
 

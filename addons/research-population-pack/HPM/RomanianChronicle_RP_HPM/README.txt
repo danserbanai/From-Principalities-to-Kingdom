@@ -1,8 +1,9 @@
 From Principalities to Kingdom - Research & Population (HPM build)
 =====================================================================
 
-An optional cheat add-on. It gives Romania (WAL, MOL, ROM) research and population
-bonuses, in three tiers. Nothing military. It does nothing until a human
+An optional boost for role players who want an easier, story-driven run as
+Romania. It is not a cheat pack: it gives Romania (WAL, MOL, ROM) moderate research
+and population bonuses, in three tiers you choose, with nothing military. It does nothing until a human
 player opts in, and it works with or without From Principalities to Kingdom itself.
 
 Target base: Historical Project Mod 0.4.6 (https://github.com/arkhometha/Historical-Project-Mod, master as of Dec 2026).
@@ -53,7 +54,7 @@ rtl_ck_enable_t3_title mean the pack's files did not load).
 
 COMPATIBILITY
 - Overrides one base file: common/triggered_modifiers.txt (full copy of
-  HPM 0.4.6's file with rtl_ck_ blocks appended at the end). Any other mod that
+  HPM's file with rtl_ck_ blocks appended at the end). Any other mod that
   overrides the same file conflicts; whichever loads last wins.
 - Multiplayer: the checksum changes, so every player must load the pack.
   Flags are global, so any human can switch it on.
