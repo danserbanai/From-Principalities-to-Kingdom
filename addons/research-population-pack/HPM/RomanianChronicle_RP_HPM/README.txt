@@ -41,6 +41,6 @@ COMPATIBILITY
   overrides the same file conflicts; whichever loads last wins.
 - Multiplayer: the checksum changes, so every player must load the pack.
   Flags are global, so any human can switch it on.
-- Event id block 880029001-880029099 is reserved for this pack (unused for now).
+- This pack adds no events. Ids 880029NNN belong to the Romanian Chronicle (owner-side events).
 
 Credits: arkhometha and the HPM team; HFM/GFM teams (chaotea/vic2-GFM).
