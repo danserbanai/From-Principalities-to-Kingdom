@@ -1,9 +1,10 @@
-Victoria 2 quality gate: /tmp/rp8/GFM/RomanianChronicle_RP_GFM
+Victoria 2 quality gate: /tmp/rp9/GFM/RomanianChronicle_RP_GFM
 
-== MINOR (1) ==
-  [OPT-HINT] common/triggered_modifiers.txt:649  mentions 'bankrupt' but no 'bankruptcy_events_disabled' gating anywhere in the mod
+== MINOR (2) ==
+  [OPT-NONE] -  no base game-option flag referenced; confirm nothing needs gating (bankruptcy_events_disabled, battle_royale_set, colonial_armies, country_looking_through_options, disable_microstates, dissolving_parliament, early_israel, easter_eggs_enabled, exempt_from_vassal_contribution, fantasy_countries_enabled, government_decisions_on, grants_shown, israel_has_her_cores, israel_in_palestine, israel_palestine, literally_cheating, localized_province_names, minorities_simplified, one_point_five_infamy_reduction, party_loyalty_eliminated, propaganda_program, revolution_n_counter_researched, spectator, trade_policy_globally_disabled, unlock_crisis_in_1870, vassals_dont_need_to_pay, viewing_disunited_kingdom, will_give_grants, workplace_events_disabled)
+  [OPT-HINT] common/triggered_modifiers.txt:685  mentions 'bankrupt' but no 'bankruptcy_events_disabled' gating anywhere in the mod
 
 == INFO (1) ==
   [OVR-FILE] common/triggered_modifiers.txt  overrides base file (whole-file replacement)
 
-GATE VERDICT: PASS  (BLOCKER 0, MAJOR 0, MINOR 1, INFO 1)
+GATE VERDICT: PASS  (BLOCKER 0, MAJOR 0, MINOR 2, INFO 1)

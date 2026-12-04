@@ -2,11 +2,11 @@ From Principalities to Kingdom - Research & Population (GFM build)
 =====================================================================
 
 An optional boost for role players who want an easier, story-driven run as
-Romania. It is not a cheat pack: it gives Romania (WAL, MOL, ROM, URP) moderate research
+Romania. It is not a cheat pack: it gives Romania (WAL, MOL, ROM) moderate research
 and population bonuses, in three tiers you choose, with nothing military. It does nothing until a human
 player opts in, and it works with or without From Principalities to Kingdom itself.
 
-Target base: Greater Flavor Mod (https://github.com/chaotea/vic2-GFM, master as of Dec 2026).
+Target base: Greater Flavor Mod (https://github.com/Historical-Expansion-Mod/Greater-Flavor-Mod, commit 9a35e18, 3 Dec 2026).
 Use the other build for the other base. The two builds are NOT interchangeable.
 
 INSTALL (step by step, with a load check: see INSTALL.txt)
@@ -23,7 +23,7 @@ HOW TO USE (before 1 Jan 1837, human players only)
 - Optional, off by default: "Add Faster Assimilation".
 - "Turn Off" is available at any time; re-enabling is only possible before 1837.
 - Bonuses appear (or drop) within a month, and follow the tag through
-  unification (WAL+MOL -> ROM, URP -> ROM).
+  unification (WAL+MOL -> ROM).
 
 TIER VALUES
                          Light    Medium   Strong
@@ -64,4 +64,4 @@ COMPATIBILITY
 - Event ids 880030001-880030003 (confirmation popups). Ids 880029NNN belong to
   From Principalities to Kingdom (owner-side events).
 
-Credits: arkhometha and the HPM team; HFM/GFM teams (chaotea/vic2-GFM).
+Credits: arkhometha and the HPM team; HFM/GFM teams (Historical-Expansion-Mod/Greater-Flavor-Mod).

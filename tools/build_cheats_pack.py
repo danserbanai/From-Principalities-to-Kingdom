@@ -4,10 +4,14 @@ import os, shutil, sys
 BASES = {
     "HPM": dict(src="/tmp/bases/Historical-Project-Mod/HPM", folder="RomanianChronicle_RP_HPM",
                 tags=["WAL", "MOL", "ROM"], loc="000_rtl_ck.csv", basename="Historical Project Mod 0.4.6",
-                label="HPM", ver="HPM 0.4.6", user_dir="HPM", repo="https://github.com/arkhometha/Historical-Project-Mod"),
-    "GFM": dict(src="/tmp/bases/vic2-GFM/GFM", folder="RomanianChronicle_RP_GFM",
-                tags=["WAL", "MOL", "ROM", "URP"], loc="00000_rtl_ck.csv", basename="Greater Flavor Mod",
-                label="GFM", user_dir="GFM", repo="https://github.com/chaotea/vic2-GFM"),
+                label="HPM", ver="HPM 0.4.6", user_dir="HPM", commit="09afcba, latest master", repo="https://github.com/arkhometha/Historical-Project-Mod"),
+    # Current GFM is Historical-Expansion-Mod/Greater-Flavor-Mod (checked at 9a35e18, 3 Dec 2026).
+    # It has no URP tag (Wallachia + Moldavia become ROM directly), and its lowest loc
+    # files are 000000_*, so this pack's loc file needs seven leading zeros to load first.
+    "GFM": dict(src="/tmp/bases2/hgfm/GFM", folder="RomanianChronicle_RP_GFM",
+                tags=["WAL", "MOL", "ROM"], loc="0000000_rtl_ck.csv", basename="Greater Flavor Mod",
+                label="GFM", ver="GFM", commit="9a35e18, 3 Dec 2026", user_dir="GFM",
+                repo="https://github.com/Historical-Expansion-Mod/Greater-Flavor-Mod"),
 }
 
 # research_points calibrated on Dan's 1836 test (Wallachia, old Strong = +1.5/day
@@ -184,7 +188,7 @@ Romania. It is not a cheat pack: it gives Romania ({tags}) moderate research
 and population bonuses, in three tiers you choose, with nothing military. It does nothing until a human
 player opts in, and it works with or without From Principalities to Kingdom itself.
 
-Target base: {b['basename']} ({b['repo']}, master as of Dec 2026).
+Target base: {b['basename']} ({b['repo']}, commit {b['commit']}).
 Use the other build for the other base. The two builds are NOT interchangeable.
 
 INSTALL (step by step, with a load check: see INSTALL.txt)
@@ -242,7 +246,7 @@ COMPATIBILITY
 - Event ids 880030001-880030003 (confirmation popups). Ids 880029NNN belong to
   From Principalities to Kingdom (owner-side events).
 
-Credits: arkhometha and the HPM team; HFM/GFM teams (chaotea/vic2-GFM).
+Credits: arkhometha and the HPM team; HFM/GFM teams (Historical-Expansion-Mod/Greater-Flavor-Mod).
 """
 
 
@@ -308,7 +312,7 @@ def changed(b):
 
 | File | Copied from | Change |
 |---|---|---|
-| common/triggered_modifiers.txt | {b.get('ver', b['label'])}, {b['repo']} master (Dec 2026) | 9 `rtl_ck_*` blocks appended after the unchanged base content |
+| common/triggered_modifiers.txt | {b.get('ver', b['label'])}, {b['repo']} at {b['commit']} | 9 `rtl_ck_*` blocks appended after the unchanged base content |
 
 New files: decisions/rtl_Cheats.txt, events/rtl_ck_Boost.txt, localisation/{b['loc']}, README.txt, INSTALL.txt, CHANGED_FILES.md.
 

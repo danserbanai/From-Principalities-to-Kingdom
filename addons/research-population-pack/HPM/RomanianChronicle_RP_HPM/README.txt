@@ -6,7 +6,7 @@ Romania. It is not a cheat pack: it gives Romania (WAL, MOL, ROM) moderate resea
 and population bonuses, in three tiers you choose, with nothing military. It does nothing until a human
 player opts in, and it works with or without From Principalities to Kingdom itself.
 
-Target base: Historical Project Mod 0.4.6 (https://github.com/arkhometha/Historical-Project-Mod, master as of Dec 2026).
+Target base: Historical Project Mod 0.4.6 (https://github.com/arkhometha/Historical-Project-Mod, commit 09afcba, latest master).
 Use the other build for the other base. The two builds are NOT interchangeable.
 
 INSTALL (step by step, with a load check: see INSTALL.txt)
@@ -64,4 +64,4 @@ COMPATIBILITY
 - Event ids 880030001-880030003 (confirmation popups). Ids 880029NNN belong to
   From Principalities to Kingdom (owner-side events).
 
-Credits: arkhometha and the HPM team; HFM/GFM teams (chaotea/vic2-GFM).
+Credits: arkhometha and the HPM team; HFM/GFM teams (Historical-Expansion-Mod/Greater-Flavor-Mod).
