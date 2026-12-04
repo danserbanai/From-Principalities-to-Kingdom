@@ -564,7 +564,6 @@ rtl_ck_research_t1 = {
             AND = { has_global_flag = rtl_ck_ai_only ai = yes }
         }
     }
-    research_points = 0.5
     research_points_modifier = 0.1
     education_efficiency_modifier = 0.1
     icon = 10
@@ -619,7 +618,7 @@ rtl_ck_research_t2 = {
             AND = { has_global_flag = rtl_ck_ai_only ai = yes }
         }
     }
-    research_points = 1
+    research_points = 0.5
     research_points_modifier = 0.25
     education_efficiency_modifier = 0.25
     icon = 10
@@ -674,7 +673,7 @@ rtl_ck_research_t3 = {
             AND = { has_global_flag = rtl_ck_ai_only ai = yes }
         }
     }
-    research_points = 2
+    research_points = 3.5
     research_points_modifier = 0.5
     education_efficiency_modifier = 0.5
     icon = 10

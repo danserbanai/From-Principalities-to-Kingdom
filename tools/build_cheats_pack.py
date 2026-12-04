@@ -12,14 +12,14 @@ BASES = {
 
 # research_points calibrated on Dan's 1836 test (Wallachia, old Strong = +1.5/day
 # gave 3.83/day in total). Daily RP = (1 + research %) x flat points + pop research,
-# so in 1836 Wallachia lands near 1.7 / 2.6 / 4.6 points a day (Dan chose +2 flat for Strong).
-TARGET = {1: "1.7", 2: "2.6", 3: "4.6"}
+# so in 1836 Wallachia lands near 1.2 / 1.9 / 6.8 points a day (Dan: Strong = original +1.5 plus 2).
+TARGET = {1: "1.2", 2: "1.9", 3: "6.8"}
 EVENT_BASE = 880030000  # 880030001-880030003: confirmation popups (880029NNN is the Chronicle's)
 
 TIERS = {  # tier: (name, research_points, research_pct, edu, growth, immigration, assimilation)
-    1: ("Light", 0.5, 0.10, 0.10, 0.001, 0.25, 0.25),
-    2: ("Medium", 1, 0.25, 0.25, 0.002, 0.50, 0.50),
-    3: ("Strong", 2, 0.50, 0.50, 0.004, 1.00, 1.00),
+    1: ("Light", 0, 0.10, 0.10, 0.001, 0.25, 0.25),
+    2: ("Medium", 0.5, 0.25, 0.25, 0.002, 0.50, 0.50),
+    3: ("Strong", 3.5, 0.50, 0.50, 0.004, 1.00, 1.00),
 }
 
 SCOPE = """        OR = {
@@ -205,8 +205,8 @@ HOW TO USE (before 1 Jan 1837, human players only)
 
 TIER VALUES
                          Light    Medium   Strong
-research points/day      +0.5     +1       +2
-  (1836 Wallachia total   ~1.7     ~2.6     ~4.6 per day; it grows later as
+research points/day      0        +0.5     +3.5
+  (1836 Wallachia total   ~1.2     ~1.9     ~6.8 per day; it grows later as
    literacy and your research % from techs rise)
 research speed           +10%     +25%     +50%
 education efficiency     +10%     +25%     +50%
@@ -227,7 +227,7 @@ click the decision. To check:
 3. Take "Romania Boost: Strong". A popup "Romania Boost: Strong is on" confirms
    the choice.
 4. Unpause until the 2nd or 3rd of February 1836, then look again. The daily
-   research points should be about 4.6 (Medium about 2.6, Light about 1.7).
+   research points should be about 6.8 (Medium about 1.9, Light about 1.2).
 5. Playing another country? Use the console: "tag WAL", check, "tag" back.
 If nothing changes after a full month, check that this pack is ticked in the
 launcher and that the decision text appeared in English (raw keys like
