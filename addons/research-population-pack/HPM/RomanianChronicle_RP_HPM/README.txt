@@ -35,6 +35,22 @@ assimilation (opt-in)    +25%     +50%     +100%
 For scale: fully funded good health care is +0.004 growth; the Very Easy
 difficulty already gives the player +50% research and stacks with this pack.
 
+HOW TO CONFIRM IT WORKS
+The bonuses are "triggered modifiers" (common/triggered_modifiers.txt). The
+game re-checks them once a month and, unlike event modifiers, does NOT show
+them as icons in the Politics screen. Nothing on screen changes the moment you
+click the decision. To check:
+1. New game (1 Jan 1836), play as Wallachia or Moldavia.
+2. Technology screen: note the research points per day (hover it for the
+   breakdown).
+3. Take "Romania Boost: Strong" (easiest to see: +1.5 points/day, +50%).
+4. Unpause until the 2nd or 3rd of February 1836, then look again. The daily
+   research points should be clearly higher (roughly +1.5 plus 50%).
+5. Playing another country? Use the console: "tag WAL", check, "tag" back.
+If nothing changes after a full month, check that this pack is ticked in the
+launcher and that the decision text appeared in English (raw keys like
+rtl_ck_enable_t3_title mean the pack's files did not load).
+
 COMPATIBILITY
 - Overrides one base file: common/triggered_modifiers.txt (full copy of
   HPM 0.4.6's file with rtl_ck_ blocks appended at the end). Any other mod that

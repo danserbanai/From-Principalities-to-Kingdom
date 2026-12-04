@@ -1,4 +1,4 @@
-Victoria 2 quality gate: /home/user/build/out/GFM/RomanianChronicle_RP_GFM
+Victoria 2 quality gate: /home/user/build/out2/GFM/RomanianChronicle_RP_GFM
 
 == MINOR (1) ==
   [OPT-HINT] common/triggered_modifiers.txt:649  mentions 'bankrupt' but no 'bankruptcy_events_disabled' gating anywhere in the mod

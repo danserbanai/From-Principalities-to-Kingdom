@@ -114,7 +114,10 @@ def loc(tags):
             ("rtl_ck_enable_t%d_desc" % t,
              "Optional cheat for %s, from the Romanian Chronicle Research & Population Pack. "
              "Gives %s+%d%% research speed, +%d%% education efficiency, +%s population growth and +%d%% immigrant attraction.%s "
-             "By default it applies whoever plays Romania, and you can narrow that next. Only one tier can be active."
+             "By default it applies whoever plays Romania, and you can narrow that next. Only one tier can be active.\\n\\n"
+             "The bonus is a monthly triggered modifier: it switches on at Romania's next monthly check (up to one month), "
+             "and the game does not show it as an icon in the Politics screen. To confirm it, compare Romania's daily research points "
+             "in the Technology screen before and after the next month starts."
              % (who, rp_txt, rpm * 100, edu * 100, num(gr), imm * 100, cheat)),
             ("rtl_ck_research_t%d" % t, "Romania Boost: Research (%s)" % name),
             ("rtl_ck_research_t%d_desc" % t, "Optional Research & Population Pack bonus to research and education."),
@@ -179,13 +182,29 @@ assimilation (opt-in)    +25%     +50%     +100%
 For scale: fully funded good health care is +0.004 growth; the Very Easy
 difficulty already gives the player +50% research and stacks with this pack.
 
+HOW TO CONFIRM IT WORKS
+The bonuses are "triggered modifiers" (common/triggered_modifiers.txt). The
+game re-checks them once a month and, unlike event modifiers, does NOT show
+them as icons in the Politics screen. Nothing on screen changes the moment you
+click the decision. To check:
+1. New game (1 Jan 1836), play as Wallachia or Moldavia.
+2. Technology screen: note the research points per day (hover it for the
+   breakdown).
+3. Take "Romania Boost: Strong" (easiest to see: +1.5 points/day, +50%).
+4. Unpause until the 2nd or 3rd of February 1836, then look again. The daily
+   research points should be clearly higher (roughly +1.5 plus 50%).
+5. Playing another country? Use the console: "tag WAL", check, "tag" back.
+If nothing changes after a full month, check that this pack is ticked in the
+launcher and that the decision text appeared in English (raw keys like
+rtl_ck_enable_t3_title mean the pack's files did not load).
+
 COMPATIBILITY
 - Overrides one base file: common/triggered_modifiers.txt (full copy of
   {b['label']}'s file with rtl_ck_ blocks appended at the end). Any other mod that
   overrides the same file conflicts; whichever loads last wins.
 - Multiplayer: the checksum changes, so every player must load the pack.
   Flags are global, so any human can switch it on.
-- Event id block 880029001-880029099 is reserved for this pack (unused for now).
+- This pack adds no events. Ids 880029NNN belong to the Romanian Chronicle (owner-side events).
 
 Credits: arkhometha and the HPM team; HFM/GFM teams (chaotea/vic2-GFM).
 """
