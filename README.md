@@ -21,6 +21,7 @@ The HPM and GFM builds are **not interchangeable**: use the one that matches you
 
 ## Install
 
+0. Step-by-step guide with the usual mistakes: [INSTALL.md](INSTALL.md). Mods go in the game install folder (`...\steamapps\common\Victoria 2\mod\`), not in Documents.
 1. Copy the package folder and its `.mod` file into `Victoria 2/mod/`. For example, for HPM copy `HPM/HPM_RomanianChronicle/` and `HPM/HPM_RomanianChronicle.mod`, so you end up with `mod/HPM_RomanianChronicle/` next to `mod/HPM_RomanianChronicle.mod`.
 2. Make sure the base mod (HPM 0.4.6 or GFM) is installed in `mod/` as well.
 3. In the launcher, tick the base mod **and** the Romanian Chronicle for that base.
