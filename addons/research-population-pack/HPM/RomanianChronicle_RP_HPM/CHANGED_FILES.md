@@ -1,0 +1,10 @@
+# Changed base files
+
+| File | Copied from | Change |
+|---|---|---|
+| common/triggered_modifiers.txt | HPM 0.4.6, https://github.com/arkhometha/Historical-Project-Mod master (Dec 2026) | 9 `rtl_ck_*` blocks appended after the unchanged base content |
+
+New files: decisions/rtl_Cheats.txt, localisation/000_rtl_ck.csv, README.txt, CHANGED_FILES.md.
+
+To rebase onto a newer HPM 0.4.6: copy the new base file and re-append everything from the
+`# Romanian Chronicle - Research & Population Pack` comment block down.

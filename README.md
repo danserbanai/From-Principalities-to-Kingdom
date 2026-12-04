@@ -1,0 +1,44 @@
+# Romanian Chronicle 1836-1936 (Victoria 2 submod)
+
+An event and decision expansion for Romania (Wallachia, Moldavia, United Principalities, Romania) covering 1836 to 1936, with 313 new events on top of the shipped Chronicle events. It comes in two builds, one for each base mod, plus an optional research and population add-on.
+
+> **Warning: not tested in game.** Everything here passed a static quality gate (encoding, braces, localisation, event ids, flags, `.mod` files), but event timing, AI choices, on-screen text, the Bessarabia transfer and the Great War branches have not been played. Expect rough edges and please report what you find.
+
+All packages need **Victoria 2: Heart of Darkness 3.04**.
+
+## What is in this repository
+
+| Folder | What it is | Base mod it needs |
+|---|---|---|
+| `HPM/` | Romanian Chronicle, HPM build (`HPM_RomanianChronicle/` + `HPM_RomanianChronicle.mod`) | Historical Project Mod 0.4.6 |
+| `GFM/` | Romanian Chronicle, GFM build (`GFM_RomanianChronicle/` + `GFM_RomanianChronicle.mod`) | Greater Flavor Mod (current master, Dec 2026) |
+| `addons/research-population-pack/HPM/` | Optional cheat add-on: research and population bonuses for Romania, opt-in by decision, nothing military | Historical Project Mod 0.4.6 |
+| `addons/research-population-pack/GFM/` | Same add-on, GFM build | Greater Flavor Mod (current master, Dec 2026) |
+| `docs/` | Build notes, the event logic plan, the event expansion table (xlsx) and the add-on research notes | n/a |
+| `tools/` | `build_cheats_pack.py`, the script used to generate the add-on (not needed to play) | n/a |
+
+The HPM and GFM builds are **not interchangeable**: use the one that matches your base mod. Each package folder has its own `README.txt`, `CHANGED_FILES.md` and `QUALITY_GATE.txt` with details.
+
+## Install
+
+1. Copy the package folder and its `.mod` file into `Victoria 2/mod/`. For example, for HPM copy `HPM/HPM_RomanianChronicle/` and `HPM/HPM_RomanianChronicle.mod`, so you end up with `mod/HPM_RomanianChronicle/` next to `mod/HPM_RomanianChronicle.mod`.
+2. Make sure the base mod (HPM 0.4.6 or GFM) is installed in `mod/` as well.
+3. In the launcher, tick the base mod **and** the Romanian Chronicle for that base.
+4. Optional: also copy the matching Research & Population Pack (`addons/research-population-pack/<BASE>/`) and tick it. Its decisions are only available before 1 January 1837, and it does nothing until a human player opts in.
+5. Start a **new game**. Old saves load, but events whose date has passed will not fire.
+
+## Compatibility notes
+
+- The Research & Population Pack overrides `common/triggered_modifiers.txt` of the base mod (a full copy with `rtl_ck_` blocks appended). Any other mod that overrides the same file conflicts with it.
+- In GFM, GFM's own Romania content (the 1848 revolution, Balta Liman, Cuza's reforms, Become Romania) is left untouched, and the Chronicle adds no event that repeats it.
+- Multiplayer: every player must load the same packages.
+
+## Further reading
+
+- `docs/BUILD_NOTES.md`: what the final build contains and where it deviates from the plan.
+- `docs/Romanian_Chronicle_event_logic_plan.md`: the full design, including suggested in-game tests (sections 8 and 10.5).
+- `docs/Romanian_Chronicle_event_expansion_table.xlsx`: one row per new event.
+
+## Credits
+
+Built on the Historical Project Mod (arkhometha and the HPM team) and the Greater Flavor Mod (the HFM/GFM teams). This repository contains only the submod files, not the base mods.

@@ -1,0 +1,401 @@
+# Romanian Chronicle - playable decisions (reforms and projects). Each can be taken once per game,
+# is hidden once the chronicle is disabled, and never changes tags or borders.
+political_decisions = {
+
+	rtl_dec_secularise_monasteries = {
+		picture = bulgarian_orthodox_church
+		potential = {
+			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			year = 1863
+			NOT = { year = 1875 }
+			NOT = { has_global_flag = rtl_dec_secularise_monasteries }
+			NOT = { has_global_flag = rtl_chronicle_disabled }
+			NOT = { has_global_flag = rtl_1863_a }
+			NOT = { has_global_flag = rtl_1863_alt_a }
+		}
+		allow = {
+			war = no
+			prestige = 5
+		}
+		effect = {
+			treasury = 8000
+			prestige = -2
+			any_pop = { limit = { has_pop_culture = romanian  } consciousness = 0.5 }
+			any_pop = { limit = { has_pop_culture = romanian has_pop_type = clergymen } militancy = 1 }
+			set_global_flag = rtl_1863_done
+			set_global_flag = rtl_1863_a
+			set_global_flag = rtl_dec_secularise_monasteries
+		}
+		ai_will_do = {
+			factor = 1
+		}
+	}
+
+	rtl_dec_rural_law_1864 = {
+		picture = alexander_emancipating
+		potential = {
+			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			year = 1864
+			NOT = { year = 1880 }
+			NOT = { has_global_flag = rtl_dec_rural_law_1864 }
+			NOT = { has_global_flag = rtl_chronicle_disabled }
+			NOT = { has_global_flag = rtl_1864_a }
+			NOT = { has_global_flag = rtl_1864_alt_a }
+		}
+		allow = {
+			war = no
+			money = 10000
+		}
+		effect = {
+			treasury = -10000
+			prestige = 1
+			plurality = 1
+			any_pop = { limit = { has_pop_culture = romanian has_pop_type = farmers } militancy = -2 }
+			any_pop = { limit = { has_pop_culture = romanian has_pop_type = serfs } militancy = -2 }
+			any_pop = { limit = { has_pop_culture = romanian has_pop_type = farmers } consciousness = -0.5 }
+			any_pop = { limit = { has_pop_culture = romanian has_pop_type = serfs } consciousness = -0.5 }
+			any_pop = { limit = { has_pop_culture = romanian has_pop_type = aristocrats } militancy = 1 }
+			set_global_flag = rtl_1864_done
+			set_global_flag = rtl_1864_a
+			set_global_flag = rtl_dec_rural_law_1864
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { money = 15000 }
+			}
+		}
+	}
+
+	rtl_dec_primary_schools_1864 = {
+		picture = indoctrinal_education
+		potential = {
+			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			year = 1864
+			NOT = { year = 1900 }
+			NOT = { has_global_flag = rtl_dec_primary_schools_1864 }
+			NOT = { has_global_flag = rtl_chronicle_disabled }
+		}
+		allow = {
+			war = no
+			money = 8000
+		}
+		effect = {
+			treasury = -8000
+			random_owned = { limit = { owner = { school_reforms = no_schools } } owner = { social_reform = low_schools } }
+			add_country_modifier = { name = reading duration = 7300 }
+			research_points = 200
+			any_pop = { limit = { has_pop_culture = romanian  } consciousness = 0.5 }
+			set_global_flag = rtl_dec_primary_schools_1864
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { money = 12000 }
+			}
+		}
+	}
+
+	rtl_dec_universities = {
+		picture = suezcanalcompany
+		potential = {
+			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			year = 1860
+			NOT = { year = 1880 }
+			NOT = { has_global_flag = rtl_dec_universities }
+			NOT = { has_global_flag = rtl_chronicle_disabled }
+			NOT = { has_global_flag = rtl_1860_b }
+		}
+		allow = {
+			war = no
+			money = 6000
+			prestige = 5
+		}
+		effect = {
+			treasury = -6000
+			research_points = 400
+			prestige = 2
+			any_pop = { limit = { has_pop_culture = romanian  } consciousness = 0.5 }
+			set_global_flag = rtl_1860_done
+			set_global_flag = rtl_1860_b
+			set_global_flag = rtl_dec_universities
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { money = 9000 }
+			}
+		}
+	}
+
+	rtl_dec_romanian_academy = {
+		picture = belgrade_view
+		potential = {
+			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			year = 1866
+			NOT = { year = 1890 }
+			NOT = { has_global_flag = rtl_dec_romanian_academy }
+			NOT = { has_global_flag = rtl_chronicle_disabled }
+		}
+		allow = {
+			war = no
+			money = 3000
+			romanticism = 1
+		}
+		effect = {
+			treasury = -3000
+			prestige = 3
+			research_points = 300
+			plurality = 1
+			any_pop = { limit = { has_pop_culture = romanian  } consciousness = 1 }
+			set_global_flag = rtl_dec_romanian_academy
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { money = 4500 }
+			}
+		}
+	}
+
+	rtl_dec_adopt_leu = {
+		picture = golden_law
+		potential = {
+			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			year = 1867
+			NOT = { year = 1890 }
+			NOT = { has_global_flag = rtl_dec_adopt_leu }
+			NOT = { has_global_flag = rtl_chronicle_disabled }
+			NOT = { has_global_flag = rtl_1867_a }
+		}
+		allow = {
+			war = no
+			money = 4000
+			private_bank_money_bill_printing = 1
+		}
+		effect = {
+			treasury = -4000
+			prestige = 2
+			add_country_modifier = { name = economic_boom duration = 1095 }
+			set_global_flag = rtl_1867_done
+			set_global_flag = rtl_1867_a
+			set_global_flag = rtl_dec_adopt_leu
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { money = 6000 }
+			}
+		}
+	}
+
+	rtl_dec_national_bank = {
+		picture = institute_central_bank
+		potential = {
+			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			year = 1880
+			NOT = { year = 1900 }
+			NOT = { has_global_flag = rtl_dec_national_bank }
+			NOT = { has_global_flag = rtl_chronicle_disabled }
+			NOT = { has_global_flag = rtl_1880_a }
+			NOT = { has_global_flag = rtl_1880_alt_a }
+		}
+		allow = {
+			war = no
+			money = 10000
+			central_bank_money_bill_printing = 1
+		}
+		effect = {
+			treasury = -10000
+			prestige = 2
+			add_country_modifier = { name = central_bank_established duration = 5475 }
+			set_global_flag = rtl_1880_done
+			set_global_flag = rtl_1880_a
+			set_global_flag = rtl_dec_national_bank
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { money = 15000 }
+			}
+		}
+	}
+
+	rtl_dec_state_railways = {
+		picture = whistlestop_tour
+		potential = {
+			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			year = 1880
+			NOT = { year = 1900 }
+			NOT = { has_global_flag = rtl_dec_state_railways }
+			NOT = { has_global_flag = rtl_chronicle_disabled }
+			NOT = { has_global_flag = rtl_1880_b }
+			NOT = { has_global_flag = rtl_1880_alt_b }
+		}
+		allow = {
+			war = no
+			money = 15000
+			experimental_railroad = 1
+		}
+		effect = {
+			treasury = -15000
+			prestige = 2
+			plurality = 1
+			add_country_modifier = { name = economic_boom duration = 1825 }
+			set_global_flag = rtl_1880_done
+			set_global_flag = rtl_1880_b
+			set_global_flag = rtl_dec_state_railways
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { money = 22500 }
+			}
+		}
+	}
+
+	rtl_dec_cernavoda_bridge = {
+		picture = build_gotthard_tunnel
+		potential = {
+			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			year = 1890
+			NOT = { year = 1905 }
+			NOT = { has_global_flag = rtl_dec_cernavoda_bridge }
+			NOT = { has_global_flag = rtl_chronicle_disabled }
+			NOT = { has_global_flag = rtl_1895_a }
+		}
+		allow = {
+			war = no
+			money = 15000
+			owns = 674
+			iron_railroad = 1
+		}
+		effect = {
+			treasury = -15000
+			prestige = 5
+			research_points = 300
+			any_pop = { limit = { has_pop_culture = romanian  } consciousness = 0.5 }
+			set_global_flag = rtl_1895_done
+			set_global_flag = rtl_1895_a
+			set_global_flag = rtl_dec_cernavoda_bridge
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { money = 22500 }
+			}
+		}
+	}
+
+	rtl_dec_port_of_constanta = {
+		picture = fiume_port
+		potential = {
+			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			year = 1896
+			NOT = { year = 1912 }
+			NOT = { has_global_flag = rtl_dec_port_of_constanta }
+			NOT = { has_global_flag = rtl_chronicle_disabled }
+			NOT = { has_global_flag = rtl_1896_a }
+			NOT = { has_global_flag = rtl_1896_alt_a }
+		}
+		allow = {
+			war = no
+			money = 20000
+			owns = 674
+		}
+		effect = {
+			treasury = -20000
+			prestige = 3
+			add_country_modifier = { name = economic_boom duration = 3650 }
+			set_global_flag = rtl_1896_done
+			set_global_flag = rtl_1896_a
+			set_global_flag = rtl_dec_port_of_constanta
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { money = 30000 }
+			}
+		}
+	}
+
+	rtl_dec_haret_school_reform = {
+		picture = preacher
+		potential = {
+			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			year = 1897
+			NOT = { year = 1912 }
+			NOT = { has_global_flag = rtl_dec_haret_school_reform }
+			NOT = { has_global_flag = rtl_chronicle_disabled }
+			NOT = { has_global_flag = rtl_1897_a }
+			NOT = { has_global_flag = rtl_1897_alt_a }
+		}
+		allow = {
+			war = no
+			money = 12000
+			NOT = { school_reforms = no_schools }
+		}
+		effect = {
+			treasury = -12000
+			prestige = 2
+			research_points = 400
+			add_country_modifier = { name = educational_reform duration = 3650 }
+			any_pop = { limit = { has_pop_culture = romanian  } consciousness = 0.5 }
+			set_global_flag = rtl_1897_done
+			set_global_flag = rtl_1897_a
+			set_global_flag = rtl_dec_haret_school_reform
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { money = 18000 }
+			}
+		}
+	}
+
+	rtl_dec_land_reform_1921 = {
+		picture = immigrants_arriving
+		potential = {
+			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			year = 1921
+			NOT = { year = 1935 }
+			NOT = { has_global_flag = rtl_dec_land_reform_1921 }
+			NOT = { has_global_flag = rtl_chronicle_disabled }
+			NOT = { has_global_flag = rtl_1921_a }
+		}
+		allow = {
+			war = no
+			OR = { money = 20000 AND = { has_global_flag = rtl_land_promise money = 12000 } }
+		}
+		effect = {
+			treasury = -12000
+			random_owned = { limit = { owner = { NOT = { has_global_flag = rtl_land_promise } } } owner = { treasury = -8000 } }
+			prestige = 2
+			plurality = 1
+			any_pop = { limit = { has_pop_culture = romanian has_pop_type = farmers } militancy = -2 }
+			any_pop = { limit = { has_pop_culture = romanian has_pop_type = serfs } militancy = -2 }
+			any_pop = { limit = { has_pop_culture = romanian has_pop_type = aristocrats } militancy = 2 }
+			set_global_flag = rtl_1921_done
+			set_global_flag = rtl_1921_a
+			set_global_flag = rtl_dec_land_reform_1921
+		}
+		ai_will_do = {
+			factor = 1
+			modifier = {
+				factor = 0
+				NOT = { money = 30000 }
+			}
+		}
+	}
+
+}

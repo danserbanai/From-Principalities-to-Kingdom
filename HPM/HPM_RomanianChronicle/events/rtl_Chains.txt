@@ -1,0 +1,772 @@
+# Romanian Chronicle - multi-step event chains. Ids 880022000-880022999. Each chain starts after the yearly Chronicle
+# event of its anchor year has fired; later steps are fired by the options of the previous step.
+
+# ---- chain 1848w: anchor rtl_1848_done, tags WAL ROM, 4 steps
+# 1848w step 1/4: The Proclamation of Islaz
+country_event = {
+	id = 880022000
+	title = "EVTNAME880022000"
+	desc = "EVTDESC880022000"
+	picture = "french_revolution_1848"
+
+	trigger = {
+		OR = { tag = WAL tag = ROM }
+		year = 1848
+		NOT = { year = 1853 }
+		has_global_flag = rtl_1848_done
+		NOT = { has_global_flag = rtl_ch_1848w_started }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 3 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022000"
+		set_global_flag = rtl_ch_1848w_s1A
+		set_global_flag = rtl_ch_1848w_started
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 2 }
+		plurality = 1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		country_event = { id = 880022001 days = 20 }
+		ai_chance = { factor = 60 }
+	}
+	option = {
+		name = "EVTOPTB880022000"
+		set_global_flag = rtl_ch_1848w_s1B
+		set_global_flag = rtl_ch_1848w_started
+		prestige = 1
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		country_event = { id = 880022001 days = 20 }
+		ai_chance = { factor = 40 }
+	}
+}
+
+# 1848w step 2/4: The Provisional Government
+country_event = {
+	id = 880022001
+	title = "EVTNAME880022001"
+	desc = "EVTDESC880022001"
+	picture = "deliberation"
+
+	trigger = {
+		OR = { tag = WAL tag = ROM }
+		has_global_flag = rtl_ch_1848w_started
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022001"
+		set_global_flag = rtl_ch_1848w_s2A
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1.5 }
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		treasury = -1000
+		country_event = { id = 880022002 days = 90 }
+		ai_chance = { factor = 55 }
+	}
+	option = {
+		name = "EVTOPTB880022001"
+		set_global_flag = rtl_ch_1848w_s2B
+		prestige = 1
+		plurality = 0.5
+		country_event = { id = 880022002 days = 90 }
+		ai_chance = { factor = 45 }
+	}
+}
+
+# 1848w step 3/4: Ottoman and Russian Troops Enter Bucharest
+country_event = {
+	id = 880022002
+	title = "EVTNAME880022002"
+	desc = "EVTDESC880022002"
+	picture = "crimean_war_defeat"
+
+	trigger = {
+		OR = { tag = WAL tag = ROM }
+		has_global_flag = rtl_ch_1848w_started
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022002"
+		set_global_flag = rtl_ch_1848w_s3A
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 2 }
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		prestige = -1
+		country_event = { id = 880022003 days = 400 }
+		ai_chance = { factor = 40 }
+	}
+	option = {
+		name = "EVTOPTB880022002"
+		set_global_flag = rtl_ch_1848w_s3B
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		prestige = 1
+		country_event = { id = 880022003 days = 400 }
+		ai_chance = { factor = 60 }
+	}
+}
+
+# 1848w step 4/4: The Exiles of 1848
+country_event = {
+	id = 880022003
+	title = "EVTNAME880022003"
+	desc = "EVTDESC880022003"
+	picture = "failed_revolution"
+
+	trigger = {
+		OR = { tag = WAL tag = ROM }
+		has_global_flag = rtl_ch_1848w_started
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022003"
+		set_global_flag = rtl_ch_1848w_s4A
+		set_global_flag = rtl_ch_1848w_done
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		research_points = 50
+		ai_chance = { factor = 60 }
+	}
+	option = {
+		name = "EVTOPTB880022003"
+		set_global_flag = rtl_ch_1848w_s4B
+		set_global_flag = rtl_ch_1848w_done
+		plurality = 1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		ai_chance = { factor = 40 }
+	}
+}
+
+# ---- chain 1848m: anchor rtl_1848_done, tags MOL, 3 steps
+# 1848m step 1/3: The Petition of Iasi
+country_event = {
+	id = 880022100
+	title = "EVTNAME880022100"
+	desc = "EVTDESC880022100"
+	picture = "french_revolution_1848"
+
+	trigger = {
+		tag = MOL
+		year = 1848
+		NOT = { year = 1853 }
+		has_global_flag = rtl_1848_done
+		NOT = { has_global_flag = rtl_ch_1848m_started }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 3 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022100"
+		set_global_flag = rtl_ch_1848m_s1A
+		set_global_flag = rtl_ch_1848m_started
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1.5 }
+		plurality = 0.5
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		country_event = { id = 880022101 days = 15 }
+		ai_chance = { factor = 55 }
+	}
+	option = {
+		name = "EVTOPTB880022100"
+		set_global_flag = rtl_ch_1848m_s1B
+		set_global_flag = rtl_ch_1848m_started
+		prestige = 1
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		country_event = { id = 880022101 days = 15 }
+		ai_chance = { factor = 45 }
+	}
+}
+
+# 1848m step 2/3: Sturdza Strikes First
+country_event = {
+	id = 880022101
+	title = "EVTNAME880022101"
+	desc = "EVTDESC880022101"
+	picture = "streetriot"
+
+	trigger = {
+		tag = MOL
+		has_global_flag = rtl_ch_1848m_started
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022101"
+		set_global_flag = rtl_ch_1848m_s2A
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		prestige = -1
+		country_event = { id = 880022102 days = 450 }
+		ai_chance = { factor = 60 }
+	}
+	option = {
+		name = "EVTOPTB880022101"
+		set_global_flag = rtl_ch_1848m_s2B
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1.5 }
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		country_event = { id = 880022102 days = 450 }
+		ai_chance = { factor = 40 }
+	}
+}
+
+# 1848m step 3/3: Moldavian Exiles in the West
+country_event = {
+	id = 880022102
+	title = "EVTNAME880022102"
+	desc = "EVTDESC880022102"
+	picture = "failed_revolution"
+
+	trigger = {
+		tag = MOL
+		has_global_flag = rtl_ch_1848m_started
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022102"
+		set_global_flag = rtl_ch_1848m_s3A
+		set_global_flag = rtl_ch_1848m_done
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		plurality = 0.5
+		research_points = 50
+		ai_chance = { factor = 60 }
+	}
+	option = {
+		name = "EVTOPTB880022102"
+		set_global_flag = rtl_ch_1848m_s3B
+		set_global_flag = rtl_ch_1848m_done
+		prestige = 1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		ai_chance = { factor = 40 }
+	}
+}
+
+# ---- chain union: anchor rtl_1857_done, tags WAL MOL ROM, 2 steps
+# union step 1/2: The Osborne Bargain
+country_event = {
+	id = 880022200
+	title = "EVTNAME880022200"
+	desc = "EVTDESC880022200"
+	picture = "election_polls"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1857
+		NOT = { year = 1862 }
+		has_global_flag = rtl_1857_done
+		NOT = { has_global_flag = rtl_ch_union_started }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 3 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022200"
+		set_global_flag = rtl_ch_union_s1A
+		set_global_flag = rtl_ch_union_started
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1.5 }
+		plurality = 0.5
+		country_event = { id = 880022201 days = 60 }
+		ai_chance = { factor = 60 }
+	}
+	option = {
+		name = "EVTOPTB880022200"
+		set_global_flag = rtl_ch_union_s1B
+		set_global_flag = rtl_ch_union_started
+		prestige = 1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		country_event = { id = 880022201 days = 60 }
+		ai_chance = { factor = 40 }
+	}
+}
+
+# union step 2/2: The Four Points
+country_event = {
+	id = 880022201
+	title = "EVTNAME880022201"
+	desc = "EVTDESC880022201"
+	picture = "national_congress"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		has_global_flag = rtl_ch_union_started
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022201"
+		set_global_flag = rtl_ch_union_s2A
+		set_global_flag = rtl_ch_union_done
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		prestige = 1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		ai_chance = { factor = 55 }
+	}
+	option = {
+		name = "EVTOPTB880022201"
+		set_global_flag = rtl_ch_union_s2B
+		set_global_flag = rtl_ch_union_done
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		plurality = 0.5
+		ai_chance = { factor = 45 }
+	}
+}
+
+# ---- chain cuza: anchor rtl_1863_done, tags ROM, 3 steps
+# cuza step 1/3: Deadlock with the Assembly
+country_event = {
+	id = 880022300
+	title = "EVTNAME880022300"
+	desc = "EVTDESC880022300"
+	picture = "senate_debate"
+
+	trigger = {
+		tag = ROM
+		year = 1863
+		NOT = { year = 1868 }
+		has_global_flag = rtl_1863_done
+		NOT = { has_global_flag = rtl_ch_cuza_started }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 3 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022300"
+		set_global_flag = rtl_ch_cuza_s1A
+		set_global_flag = rtl_ch_cuza_started
+		prestige = -1
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		plurality = -1
+		country_event = { id = 880022301 days = 300 }
+		ai_chance = { factor = 55 }
+	}
+	option = {
+		name = "EVTOPTB880022300"
+		set_global_flag = rtl_ch_cuza_s1B
+		set_global_flag = rtl_ch_cuza_started
+		plurality = 1
+		prestige = 1
+		country_event = { id = 880022301 days = 300 }
+		ai_chance = { factor = 45 }
+	}
+}
+
+# cuza step 2/3: The Plebiscite
+country_event = {
+	id = 880022301
+	title = "EVTNAME880022301"
+	desc = "EVTDESC880022301"
+	picture = "election_polls"
+
+	trigger = {
+		tag = ROM
+		has_global_flag = rtl_ch_cuza_started
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022301"
+		set_global_flag = rtl_ch_cuza_s2A
+		prestige = 1
+		plurality = -1
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		country_event = { id = 880022302 days = 330 }
+		ai_chance = { factor = 55 }
+	}
+	option = {
+		name = "EVTOPTB880022301"
+		set_global_flag = rtl_ch_cuza_s2B
+		plurality = 1
+		country_event = { id = 880022302 days = 330 }
+		ai_chance = { factor = 45 }
+	}
+}
+
+# cuza step 3/3: The Monstrous Coalition
+country_event = {
+	id = 880022302
+	title = "EVTNAME880022302"
+	desc = "EVTDESC880022302"
+	picture = "banquet"
+
+	trigger = {
+		tag = ROM
+		has_global_flag = rtl_ch_cuza_started
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022302"
+		set_global_flag = rtl_ch_cuza_s3A
+		set_global_flag = rtl_ch_cuza_done
+		prestige = 1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		ai_chance = { factor = 40 }
+	}
+	option = {
+		name = "EVTOPTB880022302"
+		set_global_flag = rtl_ch_cuza_s3B
+		set_global_flag = rtl_ch_cuza_done
+		plurality = 1
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 60 }
+	}
+}
+
+# ---- chain indep: anchor rtl_1877_done, tags ROM, 3 steps
+# indep step 1/3: Guns on the Danube
+country_event = {
+	id = 880022400
+	title = "EVTNAME880022400"
+	desc = "EVTDESC880022400"
+	picture = "assault_on_russian_lands"
+
+	trigger = {
+		tag = ROM
+		year = 1877
+		NOT = { year = 1882 }
+		has_global_flag = rtl_1877_done
+		NOT = { has_global_flag = rtl_ch_indep_started }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 3 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022400"
+		set_global_flag = rtl_ch_indep_s1A
+		set_global_flag = rtl_ch_indep_started
+		prestige = 1
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		country_event = { id = 880022401 days = 90 }
+		ai_chance = { factor = 60 }
+	}
+	option = {
+		name = "EVTOPTB880022400"
+		set_global_flag = rtl_ch_indep_s1B
+		set_global_flag = rtl_ch_indep_started
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		treasury = 500
+		country_event = { id = 880022401 days = 90 }
+		ai_chance = { factor = 40 }
+	}
+}
+
+# indep step 2/3: Crossing the Danube
+country_event = {
+	id = 880022401
+	title = "EVTNAME880022401"
+	desc = "EVTDESC880022401"
+	picture = "conscription_marching"
+
+	trigger = {
+		tag = ROM
+		has_global_flag = rtl_ch_indep_started
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022401"
+		set_global_flag = rtl_ch_indep_s2A
+		prestige = 3
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1.5 }
+		country_event = { id = 880022402 days = 45 }
+		ai_chance = { factor = 65 }
+	}
+	option = {
+		name = "EVTOPTB880022401"
+		set_global_flag = rtl_ch_indep_s2B
+		prestige = 1
+		treasury = 1000
+		country_event = { id = 880022402 days = 45 }
+		ai_chance = { factor = 35 }
+	}
+}
+
+# indep step 3/3: Plevna and Grivita
+country_event = {
+	id = 880022402
+	title = "EVTNAME880022402"
+	desc = "EVTDESC880022402"
+	picture = "war_ended"
+
+	trigger = {
+		tag = ROM
+		has_global_flag = rtl_ch_indep_started
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022402"
+		set_global_flag = rtl_ch_indep_s3A
+		set_global_flag = rtl_ch_indep_done
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 2 }
+		prestige = 2
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		ai_chance = { factor = 35 }
+	}
+	option = {
+		name = "EVTOPTB880022402"
+		set_global_flag = rtl_ch_indep_s3B
+		set_global_flag = rtl_ch_indep_done
+		prestige = 2
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		ai_chance = { factor = 65 }
+	}
+}
+
+# ---- chain rev1907: anchor rtl_1907_done, tags ROM, 3 steps
+# rev1907 step 1/3: The Revolt Spreads
+country_event = {
+	id = 880022500
+	title = "EVTNAME880022500"
+	desc = "EVTDESC880022500"
+	picture = "famine"
+
+	trigger = {
+		tag = ROM
+		year = 1907
+		NOT = { year = 1912 }
+		has_global_flag = rtl_1907_done
+		NOT = { has_global_flag = rtl_ch_rev1907_started }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 3 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022500"
+		set_global_flag = rtl_ch_rev1907_s1A
+		set_global_flag = rtl_ch_rev1907_started
+		plurality = 1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		country_event = { id = 880022501 days = 10 }
+		ai_chance = { factor = 60 }
+	}
+	option = {
+		name = "EVTOPTB880022500"
+		set_global_flag = rtl_ch_rev1907_s1B
+		set_global_flag = rtl_ch_rev1907_started
+		prestige = -1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		country_event = { id = 880022501 days = 10 }
+		ai_chance = { factor = 40 }
+	}
+}
+
+# rev1907 step 2/3: The Army Is Called Out
+country_event = {
+	id = 880022501
+	title = "EVTNAME880022501"
+	desc = "EVTDESC880022501"
+	picture = "storming_palace"
+
+	trigger = {
+		tag = ROM
+		has_global_flag = rtl_ch_rev1907_started
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022501"
+		set_global_flag = rtl_ch_rev1907_s2A
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -3 }
+		prestige = -3
+		badboy = 1
+		country_event = { id = 880022502 days = 150 }
+		ai_chance = { factor = 50 }
+	}
+	option = {
+		name = "EVTOPTB880022501"
+		set_global_flag = rtl_ch_rev1907_s2B
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		prestige = -1
+		plurality = 1
+		country_event = { id = 880022502 days = 150 }
+		ai_chance = { factor = 50 }
+	}
+}
+
+# rev1907 step 3/3: Agrarian Laws
+country_event = {
+	id = 880022502
+	title = "EVTNAME880022502"
+	desc = "EVTDESC880022502"
+	picture = "deliberation"
+
+	trigger = {
+		tag = ROM
+		has_global_flag = rtl_ch_rev1907_started
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022502"
+		set_global_flag = rtl_ch_rev1907_s3A
+		set_global_flag = rtl_ch_rev1907_done
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -2 }
+		plurality = 1
+		treasury = -2000
+		ai_chance = { factor = 60 }
+	}
+	option = {
+		name = "EVTOPTB880022502"
+		set_global_flag = rtl_ch_rev1907_s3B
+		set_global_flag = rtl_ch_rev1907_done
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		treasury = 500
+		ai_chance = { factor = 40 }
+	}
+}
+
+# ---- chain ww1: anchor rtl_1916_done, tags ROM, 3 steps
+# ww1 step 1/3: Disaster at Turtucaia
+country_event = {
+	id = 880022600
+	title = "EVTNAME880022600"
+	desc = "EVTDESC880022600"
+	picture = "greatwar"
+
+	trigger = {
+		tag = ROM
+		year = 1916
+		NOT = { year = 1921 }
+		has_global_flag = rtl_1916_done
+		NOT = { has_global_flag = rtl_ch_ww1_started }
+		war = yes
+		OR = { has_country_flag = in_great_war war_countries = { has_country_flag = in_great_war } }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 3 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022600"
+		set_global_flag = rtl_ch_ww1_s1A
+		set_global_flag = rtl_ch_ww1_started
+		prestige = -1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		country_event = { id = 880022601 days = 150 }
+		ai_chance = { factor = 60 }
+	}
+	option = {
+		name = "EVTOPTB880022600"
+		set_global_flag = rtl_ch_ww1_s1B
+		set_global_flag = rtl_ch_ww1_started
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		prestige = -2
+		country_event = { id = 880022601 days = 150 }
+		ai_chance = { factor = 40 }
+	}
+}
+
+# ww1 step 2/3: The Typhus Winter
+country_event = {
+	id = 880022601
+	title = "EVTNAME880022601"
+	desc = "EVTDESC880022601"
+	picture = "famine"
+
+	trigger = {
+		tag = ROM
+		has_global_flag = rtl_ch_ww1_started
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022601"
+		set_global_flag = rtl_ch_ww1_s2A
+		treasury = -1000
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		country_event = { id = 880022602 days = 400 }
+		ai_chance = { factor = 65 }
+	}
+	option = {
+		name = "EVTOPTB880022601"
+		set_global_flag = rtl_ch_ww1_s2B
+		prestige = -1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		country_event = { id = 880022602 days = 400 }
+		ai_chance = { factor = 35 }
+	}
+}
+
+# ww1 step 3/3: The Treasure in Moscow
+country_event = {
+	id = 880022602
+	title = "EVTNAME880022602"
+	desc = "EVTDESC880022602"
+	picture = "stock_crash"
+
+	trigger = {
+		tag = ROM
+		has_global_flag = rtl_ch_ww1_started
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	is_triggered_only = yes
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880022602"
+		set_global_flag = rtl_ch_ww1_s3A
+		set_global_flag = rtl_ch_ww1_done
+		prestige = 1
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		ai_chance = { factor = 60 }
+	}
+	option = {
+		name = "EVTOPTB880022602"
+		set_global_flag = rtl_ch_ww1_s3B
+		set_global_flag = rtl_ch_ww1_done
+		treasury = -1000
+		plurality = 0.5
+		ai_chance = { factor = 40 }
+	}
+}
+

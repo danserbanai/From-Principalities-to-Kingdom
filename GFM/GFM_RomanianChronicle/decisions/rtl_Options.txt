@@ -1,0 +1,19 @@
+political_decisions = {
+
+	rtl_disable_chronicle = {
+		picture = government_decisions
+		potential = {
+			ai = no
+			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			NOT = { year = 1837 }
+			NOT = { has_global_flag = rtl_chronicle_disabled }
+		}
+		allow = {
+			ai = no
+		}
+		effect = {
+			set_global_flag = rtl_chronicle_disabled
+		}
+		ai_will_do = { factor = 0 }
+	}
+}

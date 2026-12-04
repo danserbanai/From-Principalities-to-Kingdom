@@ -1,0 +1,3614 @@
+# Romanian Chronicle 1836-1936 - one event per year for Wallachia/Moldavia/Romania.
+# Event ids 880020001-880020101. Each fires once, within five years of its historical date,
+# unless the decision rtl_disable_chronicle was taken.
+
+# 1836: Assembly Against the Prince
+country_event = {
+	id = 880020001
+	title = "EVTNAME880020001"
+	desc = "EVTDESC880020001"
+	picture = "deliberation"
+
+	trigger = {
+		OR = { tag = WAL tag = ROM }
+		year = 1836
+		NOT = { year = 1841 }
+		NOT = { has_global_flag = rtl_1836_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020001"
+		set_global_flag = rtl_1836_done
+		set_global_flag = rtl_1836_a
+		plurality = 0.5
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020001"
+		set_global_flag = rtl_1836_done
+		set_global_flag = rtl_1836_b
+		prestige = 2
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1837: The National Party
+country_event = {
+	id = 880020002
+	title = "EVTNAME880020002"
+	desc = "EVTDESC880020002"
+	picture = "national_congress"
+
+	trigger = {
+		OR = { tag = WAL tag = ROM }
+		year = 1837
+		NOT = { year = 1842 }
+		NOT = { has_global_flag = rtl_1837_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020002"
+		set_global_flag = rtl_1837_done
+		set_global_flag = rtl_1837_a
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		plurality = 0.5
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020002"
+		set_global_flag = rtl_1837_done
+		set_global_flag = rtl_1837_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1838: The Great Vrancea Earthquake
+country_event = {
+	id = 880020003
+	title = "EVTNAME880020003"
+	desc = "EVTDESC880020003"
+	picture = "great_neapolitan_earthquake"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1838
+		NOT = { year = 1843 }
+		NOT = { has_global_flag = rtl_1838_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020003"
+		set_global_flag = rtl_1838_done
+		set_global_flag = rtl_1838_a
+		treasury = -2000
+		prestige = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020003"
+		set_global_flag = rtl_1838_done
+		set_global_flag = rtl_1838_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1839: Campineanu's Mission
+country_event = {
+	id = 880020004
+	title = "EVTNAME880020004"
+	desc = "EVTDESC880020004"
+	picture = "deputation_to_milos"
+
+	trigger = {
+		OR = { tag = WAL tag = ROM }
+		year = 1839
+		NOT = { year = 1844 }
+		NOT = { has_global_flag = rtl_1839_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020004"
+		set_global_flag = rtl_1839_done
+		set_global_flag = rtl_1839_a
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		badboy = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020004"
+		set_global_flag = rtl_1839_done
+		set_global_flag = rtl_1839_b
+		prestige = -1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1840: The Filipescu Conspiracy
+country_event = {
+	id = 880020005
+	title = "EVTNAME880020005"
+	desc = "EVTDESC880020005"
+	picture = "failed_revolution"
+
+	trigger = {
+		OR = { tag = WAL tag = ROM }
+		year = 1840
+		NOT = { year = 1845 }
+		NOT = { has_global_flag = rtl_1840_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020005"
+		set_global_flag = rtl_1840_done
+		set_global_flag = rtl_1840_a
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		prestige = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020005"
+		set_global_flag = rtl_1840_done
+		set_global_flag = rtl_1840_b
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		plurality = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1841: Unrest in Braila
+country_event = {
+	id = 880020006
+	title = "EVTNAME880020006"
+	desc = "EVTDESC880020006"
+	picture = "streetriot"
+
+	trigger = {
+		OR = { tag = WAL tag = ROM }
+		year = 1841
+		NOT = { year = 1846 }
+		NOT = { has_global_flag = rtl_1841_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020006"
+		set_global_flag = rtl_1841_done
+		set_global_flag = rtl_1841_a
+		prestige = 1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020006"
+		set_global_flag = rtl_1841_done
+		set_global_flag = rtl_1841_b
+		badboy = 1
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1842: Ghica Deposed
+country_event = {
+	id = 880020007
+	title = "EVTNAME880020007"
+	desc = "EVTDESC880020007"
+	picture = "regency"
+
+	trigger = {
+		OR = { tag = WAL tag = ROM }
+		year = 1842
+		NOT = { year = 1847 }
+		NOT = { has_global_flag = rtl_1842_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020007"
+		set_global_flag = rtl_1842_done
+		set_global_flag = rtl_1842_a
+		plurality = 1
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020007"
+		set_global_flag = rtl_1842_done
+		set_global_flag = rtl_1842_b
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1843: Prince Bibescu and the Brotherhood
+country_event = {
+	id = 880020008
+	title = "EVTNAME880020008"
+	desc = "EVTDESC880020008"
+	picture = "election"
+
+	trigger = {
+		OR = { tag = WAL tag = ROM }
+		year = 1843
+		NOT = { year = 1848 }
+		NOT = { has_global_flag = rtl_1843_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020008"
+		set_global_flag = rtl_1843_done
+		set_global_flag = rtl_1843_a
+		plurality = 1
+		prestige = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020008"
+		set_global_flag = rtl_1843_done
+		set_global_flag = rtl_1843_b
+		treasury = 1000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1844: Moldavia Frees Church Slaves
+country_event = {
+	id = 880020009
+	title = "EVTNAME880020009"
+	desc = "EVTDESC880020009"
+	picture = "anti_slavery_society"
+
+	trigger = {
+		OR = { tag = MOL tag = ROM }
+		year = 1844
+		NOT = { year = 1849 }
+		NOT = { has_global_flag = rtl_1844_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020009"
+		set_global_flag = rtl_1844_done
+		set_global_flag = rtl_1844_a
+		plurality = 1
+		prestige = 2
+		treasury = -1000
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020009"
+		set_global_flag = rtl_1844_done
+		set_global_flag = rtl_1844_b
+		treasury = -2000
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1845: Patriots and Periodicals
+country_event = {
+	id = 880020010
+	title = "EVTNAME880020010"
+	desc = "EVTDESC880020010"
+	picture = "abolitionist_pamphlets"
+
+	trigger = {
+		OR = { tag = WAL tag = ROM }
+		year = 1845
+		NOT = { year = 1850 }
+		NOT = { has_global_flag = rtl_1845_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020010"
+		set_global_flag = rtl_1845_done
+		set_global_flag = rtl_1845_a
+		research_points = 200
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020010"
+		set_global_flag = rtl_1845_done
+		set_global_flag = rtl_1845_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1846: A National Theatre in Iasi
+country_event = {
+	id = 880020011
+	title = "EVTNAME880020011"
+	desc = "EVTDESC880020011"
+	picture = "banquet"
+
+	trigger = {
+		OR = { tag = MOL tag = ROM }
+		year = 1846
+		NOT = { year = 1851 }
+		NOT = { has_global_flag = rtl_1846_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020011"
+		set_global_flag = rtl_1846_done
+		set_global_flag = rtl_1846_a
+		prestige = 2
+		treasury = -500
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020011"
+		set_global_flag = rtl_1846_done
+		set_global_flag = rtl_1846_b
+		research_points = 100
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1847: Customs Union and the Great Fire
+country_event = {
+	id = 880020012
+	title = "EVTNAME880020012"
+	desc = "EVTDESC880020012"
+	picture = "hamburg_great_fire"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1847
+		NOT = { year = 1852 }
+		NOT = { has_global_flag = rtl_1847_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020012"
+		set_global_flag = rtl_1847_done
+		set_global_flag = rtl_1847_a
+		add_country_modifier = { name = customs_union duration = 1825 }
+		prestige = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020012"
+		set_global_flag = rtl_1847_done
+		set_global_flag = rtl_1847_b
+		treasury = -2000
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1848: The Revolution of 1848
+country_event = {
+	id = 880020013
+	title = "EVTNAME880020013"
+	desc = "EVTDESC880020013"
+	picture = "french_revolution_1848"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1848
+		NOT = { year = 1853 }
+		NOT = { has_global_flag = rtl_1848_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020013"
+		set_global_flag = rtl_1848_done
+		set_global_flag = rtl_1848_a
+		add_country_modifier = { name = begin_revolution duration = 365 }
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 2 }
+		plurality = 3
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020013"
+		set_global_flag = rtl_1848_done
+		set_global_flag = rtl_1848_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 2 }
+		prestige = 2
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1849: The Convention of Balta Liman
+country_event = {
+	id = 880020014
+	title = "EVTNAME880020014"
+	desc = "EVTDESC880020014"
+	picture = "treaty_of_paris_1856"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1849
+		NOT = { year = 1854 }
+		NOT = { has_global_flag = rtl_1849_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020014"
+		set_global_flag = rtl_1849_done
+		set_global_flag = rtl_1849_a
+		prestige = 1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020014"
+		set_global_flag = rtl_1849_done
+		set_global_flag = rtl_1849_b
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1850: A Poet Is Born
+country_event = {
+	id = 880020015
+	title = "EVTNAME880020015"
+	desc = "EVTDESC880020015"
+	picture = "banquet"
+
+	trigger = {
+		OR = { tag = MOL tag = ROM }
+		year = 1850
+		NOT = { year = 1855 }
+		NOT = { has_global_flag = rtl_1850_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020015"
+		set_global_flag = rtl_1850_done
+		set_global_flag = rtl_1850_a
+		research_points = 300
+		treasury = -1000
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020015"
+		set_global_flag = rtl_1850_done
+		set_global_flag = rtl_1850_b
+		treasury = 1000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1851: The Occupation Ends
+country_event = {
+	id = 880020016
+	title = "EVTNAME880020016"
+	desc = "EVTDESC880020016"
+	picture = "big_parade"
+
+	trigger = {
+		OR = { tag = WAL tag = ROM }
+		year = 1851
+		NOT = { year = 1856 }
+		NOT = { has_global_flag = rtl_1851_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020016"
+		set_global_flag = rtl_1851_done
+		set_global_flag = rtl_1851_a
+		treasury = -1500
+		prestige = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020016"
+		set_global_flag = rtl_1851_done
+		set_global_flag = rtl_1851_b
+		plurality = 1
+		research_points = 150
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1852: The Grand Theatre of Bucharest
+country_event = {
+	id = 880020017
+	title = "EVTNAME880020017"
+	desc = "EVTDESC880020017"
+	picture = "banquet"
+
+	trigger = {
+		OR = { tag = WAL tag = ROM }
+		year = 1852
+		NOT = { year = 1857 }
+		NOT = { has_global_flag = rtl_1852_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020017"
+		set_global_flag = rtl_1852_done
+		set_global_flag = rtl_1852_a
+		prestige = 2
+		treasury = -500
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020017"
+		set_global_flag = rtl_1852_done
+		set_global_flag = rtl_1852_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1853: Russian Troops Cross the Prut
+country_event = {
+	id = 880020018
+	title = "EVTNAME880020018"
+	desc = "EVTDESC880020018"
+	picture = "crimean_war_ships"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1853
+		NOT = { year = 1858 }
+		NOT = { has_global_flag = rtl_1853_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020018"
+		set_global_flag = rtl_1853_done
+		set_global_flag = rtl_1853_a
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		treasury = -1000
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020018"
+		set_global_flag = rtl_1853_done
+		set_global_flag = rtl_1853_b
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		prestige = -1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1854: Austrians on the Danube
+country_event = {
+	id = 880020019
+	title = "EVTNAME880020019"
+	desc = "EVTDESC880020019"
+	picture = "french_on_crimean_war"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1854
+		NOT = { year = 1859 }
+		NOT = { has_global_flag = rtl_1854_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020019"
+		set_global_flag = rtl_1854_done
+		set_global_flag = rtl_1854_a
+		research_points = 300
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020019"
+		set_global_flag = rtl_1854_done
+		set_global_flag = rtl_1854_b
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1855: The End of Slavery in Moldavia
+country_event = {
+	id = 880020020
+	title = "EVTNAME880020020"
+	desc = "EVTDESC880020020"
+	picture = "anti_slavery_society"
+
+	trigger = {
+		OR = { tag = MOL tag = ROM }
+		year = 1855
+		NOT = { year = 1860 }
+		NOT = { has_global_flag = rtl_1855_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020020"
+		set_global_flag = rtl_1855_done
+		set_global_flag = rtl_1855_a
+		plurality = 2
+		prestige = 3
+		treasury = -1500
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020020"
+		set_global_flag = rtl_1855_done
+		set_global_flag = rtl_1855_b
+		plurality = 1
+		treasury = -500
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1856: The Treaty of Paris
+country_event = {
+	id = 880020021
+	title = "EVTNAME880020021"
+	desc = "EVTDESC880020021"
+	picture = "treaty_of_paris_1856"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1856
+		NOT = { year = 1861 }
+		NOT = { has_global_flag = rtl_1856_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020021"
+		set_global_flag = rtl_1856_done
+		set_global_flag = rtl_1856_a
+		prestige = 5
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020021"
+		set_global_flag = rtl_1856_done
+		set_global_flag = rtl_1856_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		prestige = 2
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1857: The Ad Hoc Divans
+country_event = {
+	id = 880020022
+	title = "EVTNAME880020022"
+	desc = "EVTDESC880020022"
+	picture = "election_polls"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1857
+		NOT = { year = 1862 }
+		NOT = { has_global_flag = rtl_1857_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020022"
+		set_global_flag = rtl_1857_done
+		set_global_flag = rtl_1857_a
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 2 }
+		prestige = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020022"
+		set_global_flag = rtl_1857_done
+		set_global_flag = rtl_1857_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		plurality = -1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1858: The Paris Convention
+country_event = {
+	id = 880020023
+	title = "EVTNAME880020023"
+	desc = "EVTDESC880020023"
+	picture = "treaty_of_paris_1856"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1858
+		NOT = { year = 1863 }
+		NOT = { has_global_flag = rtl_1858_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020023"
+		set_global_flag = rtl_1858_done
+		set_global_flag = rtl_1858_a
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		research_points = 100
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020023"
+		set_global_flag = rtl_1858_done
+		set_global_flag = rtl_1858_b
+		prestige = 2
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1859: Cuza Elected Twice
+country_event = {
+	id = 880020024
+	title = "EVTNAME880020024"
+	desc = "EVTDESC880020024"
+	picture = "election"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1859
+		NOT = { year = 1864 }
+		NOT = { has_global_flag = rtl_1859_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020024"
+		set_global_flag = rtl_1859_done
+		set_global_flag = rtl_1859_a
+		prestige = 5
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 2 }
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020024"
+		set_global_flag = rtl_1859_done
+		set_global_flag = rtl_1859_b
+		prestige = 2
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1860: University, Army and Alphabet
+country_event = {
+	id = 880020025
+	title = "EVTNAME880020025"
+	desc = "EVTDESC880020025"
+	picture = "conscription_marching"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1860
+		NOT = { year = 1865 }
+		NOT = { has_global_flag = rtl_1860_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020025"
+		set_global_flag = rtl_1860_done
+		set_global_flag = rtl_1860_a
+		add_country_modifier = { name = military_reform duration = 730 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020025"
+		set_global_flag = rtl_1860_done
+		set_global_flag = rtl_1860_b
+		research_points = 400
+		treasury = -1000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1861: The Union Recognised
+country_event = {
+	id = 880020026
+	title = "EVTNAME880020026"
+	desc = "EVTDESC880020026"
+	picture = "national_congress"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1861
+		NOT = { year = 1866 }
+		NOT = { has_global_flag = rtl_1861_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020026"
+		set_global_flag = rtl_1861_done
+		set_global_flag = rtl_1861_a
+		prestige = 3
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020026"
+		set_global_flag = rtl_1861_done
+		set_global_flag = rtl_1861_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		treasury = -1000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1862: Murder on Metropolis Hill
+country_event = {
+	id = 880020027
+	title = "EVTNAME880020027"
+	desc = "EVTDESC880020027"
+	picture = "assassination"
+
+	trigger = {
+		tag = ROM
+		year = 1862
+		NOT = { year = 1867 }
+		NOT = { has_global_flag = rtl_1862_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020027"
+		set_global_flag = rtl_1862_done
+		set_global_flag = rtl_1862_a
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		prestige = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020027"
+		set_global_flag = rtl_1862_done
+		set_global_flag = rtl_1862_b
+		plurality = 1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1863: Secularisation of Monastery Estates
+country_event = {
+	id = 880020028
+	title = "EVTNAME880020028"
+	desc = "EVTDESC880020028"
+	picture = "demolished_church"
+
+	trigger = {
+		tag = ROM
+		year = 1863
+		NOT = { year = 1868 }
+		NOT = { has_global_flag = rtl_1863_done }
+		NOT = { has_global_flag = rtl_1863_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020028"
+		set_global_flag = rtl_1863_done
+		set_global_flag = rtl_1863_a
+		treasury = 5000
+		prestige = 2
+		badboy = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020028"
+		set_global_flag = rtl_1863_done
+		set_global_flag = rtl_1863_b
+		treasury = 1000
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1864: The Rural Law
+country_event = {
+	id = 880020029
+	title = "EVTNAME880020029"
+	desc = "EVTDESC880020029"
+	picture = "deliberation"
+
+	trigger = {
+		tag = ROM
+		year = 1864
+		NOT = { year = 1869 }
+		NOT = { has_global_flag = rtl_1864_done }
+		NOT = { has_global_flag = rtl_1864_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020029"
+		set_global_flag = rtl_1864_done
+		set_global_flag = rtl_1864_a
+		add_country_modifier = { name = educational_reform duration = 1095 }
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -2 }
+		plurality = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020029"
+		set_global_flag = rtl_1864_done
+		set_global_flag = rtl_1864_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1865: Savings Bank and Abolition
+country_event = {
+	id = 880020030
+	title = "EVTNAME880020030"
+	desc = "EVTDESC880020030"
+	picture = "senate_debate"
+
+	trigger = {
+		tag = ROM
+		year = 1865
+		NOT = { year = 1870 }
+		NOT = { has_global_flag = rtl_1865_done }
+		NOT = { has_global_flag = rtl_1865_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020030"
+		set_global_flag = rtl_1865_done
+		set_global_flag = rtl_1865_a
+		treasury = 1500
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020030"
+		set_global_flag = rtl_1865_done
+		set_global_flag = rtl_1865_b
+		treasury = -1000
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1866: A Foreign Prince
+country_event = {
+	id = 880020031
+	title = "EVTNAME880020031"
+	desc = "EVTDESC880020031"
+	picture = "regency"
+
+	trigger = {
+		tag = ROM
+		year = 1866
+		NOT = { year = 1871 }
+		NOT = { has_global_flag = rtl_1866_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020031"
+		set_global_flag = rtl_1866_done
+		set_global_flag = rtl_1866_a
+		prestige = 5
+		plurality = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020031"
+		set_global_flag = rtl_1866_done
+		set_global_flag = rtl_1866_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1867: The Leu and the Dual Monarchy
+country_event = {
+	id = 880020032
+	title = "EVTNAME880020032"
+	desc = "EVTDESC880020032"
+	picture = "deliberation"
+
+	trigger = {
+		tag = ROM
+		year = 1867
+		NOT = { year = 1872 }
+		NOT = { has_global_flag = rtl_1867_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020032"
+		set_global_flag = rtl_1867_done
+		set_global_flag = rtl_1867_a
+		add_country_modifier = { name = central_bank_established duration = 730 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020032"
+		set_global_flag = rtl_1867_done
+		set_global_flag = rtl_1867_b
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		badboy = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1868: The Strousberg Concession
+country_event = {
+	id = 880020033
+	title = "EVTNAME880020033"
+	desc = "EVTDESC880020033"
+	picture = "glasgow_bridge"
+
+	trigger = {
+		tag = ROM
+		year = 1868
+		NOT = { year = 1873 }
+		NOT = { has_global_flag = rtl_1868_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020033"
+		set_global_flag = rtl_1868_done
+		set_global_flag = rtl_1868_a
+		treasury = -3000
+		research_points = 300
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020033"
+		set_global_flag = rtl_1868_done
+		set_global_flag = rtl_1868_b
+		prestige = 1
+		treasury = -1000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1869: The First Train to Giurgiu
+country_event = {
+	id = 880020034
+	title = "EVTNAME880020034"
+	desc = "EVTDESC880020034"
+	picture = "glasgow_bridge"
+
+	trigger = {
+		tag = ROM
+		year = 1869
+		NOT = { year = 1874 }
+		NOT = { has_global_flag = rtl_1869_done }
+		NOT = { has_global_flag = rtl_1869_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020034"
+		set_global_flag = rtl_1869_done
+		set_global_flag = rtl_1869_a
+		prestige = 2
+		add_country_modifier = { name = economic_boom duration = 365 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020034"
+		set_global_flag = rtl_1869_done
+		set_global_flag = rtl_1869_b
+		treasury = -2000
+		research_points = 200
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1870: The Republic of Ploiesti
+country_event = {
+	id = 880020035
+	title = "EVTNAME880020035"
+	desc = "EVTDESC880020035"
+	picture = "storming_palace"
+
+	trigger = {
+		tag = ROM
+		year = 1870
+		NOT = { year = 1875 }
+		NOT = { has_global_flag = rtl_1870_done }
+		NOT = { has_global_flag = rtl_1870_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020035"
+		set_global_flag = rtl_1870_done
+		set_global_flag = rtl_1870_a
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		prestige = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020035"
+		set_global_flag = rtl_1870_done
+		set_global_flag = rtl_1870_b
+		plurality = 1
+		prestige = -1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1871: The Night at Slatineanu Hall
+country_event = {
+	id = 880020036
+	title = "EVTNAME880020036"
+	desc = "EVTDESC880020036"
+	picture = "streetriot"
+
+	trigger = {
+		tag = ROM
+		year = 1871
+		NOT = { year = 1876 }
+		NOT = { has_global_flag = rtl_1871_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020036"
+		set_global_flag = rtl_1871_done
+		set_global_flag = rtl_1871_a
+		prestige = 3
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020036"
+		set_global_flag = rtl_1871_done
+		set_global_flag = rtl_1871_b
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1872: A Station for Bucharest
+country_event = {
+	id = 880020037
+	title = "EVTNAME880020037"
+	desc = "EVTDESC880020037"
+	picture = "glasgow_bridge"
+
+	trigger = {
+		tag = ROM
+		year = 1872
+		NOT = { year = 1877 }
+		NOT = { has_global_flag = rtl_1872_done }
+		NOT = { has_global_flag = rtl_1872_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020037"
+		set_global_flag = rtl_1872_done
+		set_global_flag = rtl_1872_a
+		treasury = -1500
+		add_country_modifier = { name = economic_boom duration = 365 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020037"
+		set_global_flag = rtl_1872_done
+		set_global_flag = rtl_1872_b
+		plurality = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1873: Stable Government
+country_event = {
+	id = 880020038
+	title = "EVTNAME880020038"
+	desc = "EVTDESC880020038"
+	picture = "emperor_funeral"
+
+	trigger = {
+		tag = ROM
+		year = 1873
+		NOT = { year = 1878 }
+		NOT = { has_global_flag = rtl_1873_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020038"
+		set_global_flag = rtl_1873_done
+		set_global_flag = rtl_1873_a
+		treasury = 2000
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020038"
+		set_global_flag = rtl_1873_done
+		set_global_flag = rtl_1873_b
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1874: The Customs Law
+country_event = {
+	id = 880020039
+	title = "EVTNAME880020039"
+	desc = "EVTDESC880020039"
+	picture = "senate_debate"
+
+	trigger = {
+		tag = ROM
+		year = 1874
+		NOT = { year = 1879 }
+		NOT = { has_global_flag = rtl_1874_done }
+		NOT = { has_global_flag = rtl_1874_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020039"
+		set_global_flag = rtl_1874_done
+		set_global_flag = rtl_1874_a
+		treasury = 2000
+		badboy = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020039"
+		set_global_flag = rtl_1874_done
+		set_global_flag = rtl_1874_b
+		add_country_modifier = { name = economic_boom duration = 365 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1875: Liberals Unite
+country_event = {
+	id = 880020040
+	title = "EVTNAME880020040"
+	desc = "EVTDESC880020040"
+	picture = "national_congress"
+
+	trigger = {
+		tag = ROM
+		year = 1875
+		NOT = { year = 1880 }
+		NOT = { has_global_flag = rtl_1875_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020040"
+		set_global_flag = rtl_1875_done
+		set_global_flag = rtl_1875_a
+		prestige = 3
+		badboy = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020040"
+		set_global_flag = rtl_1875_done
+		set_global_flag = rtl_1875_b
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1876: Bratianu in Power
+country_event = {
+	id = 880020041
+	title = "EVTNAME880020041"
+	desc = "EVTDESC880020041"
+	picture = "election"
+
+	trigger = {
+		tag = ROM
+		year = 1876
+		NOT = { year = 1881 }
+		NOT = { has_global_flag = rtl_1876_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020041"
+		set_global_flag = rtl_1876_done
+		set_global_flag = rtl_1876_a
+		add_country_modifier = { name = military_reform duration = 730 }
+		badboy = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020041"
+		set_global_flag = rtl_1876_done
+		set_global_flag = rtl_1876_b
+		prestige = 2
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1877: Independence!
+country_event = {
+	id = 880020042
+	title = "EVTNAME880020042"
+	desc = "EVTDESC880020042"
+	picture = "romanian_indepence"
+
+	trigger = {
+		tag = ROM
+		year = 1877
+		NOT = { year = 1882 }
+		NOT = { has_global_flag = rtl_1877_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020042"
+		set_global_flag = rtl_1877_done
+		set_global_flag = rtl_1877_a
+		prestige = 10
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 2 }
+		add_country_modifier = { name = drive_to_reunify duration = 365 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020042"
+		set_global_flag = rtl_1877_done
+		set_global_flag = rtl_1877_b
+		prestige = 3
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1878: The Congress of Berlin
+country_event = {
+	id = 880020043
+	title = "EVTNAME880020043"
+	desc = "EVTDESC880020043"
+	picture = "berlin_congress_htm"
+
+	trigger = {
+		tag = ROM
+		year = 1878
+		NOT = { year = 1883 }
+		NOT = { has_global_flag = rtl_1878_done }
+		OR = { is_vassal = no has_global_flag = rtl_ch_indep_started }
+		OR = { has_global_flag = rtl_nx_117_done year = 1879 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020043"
+		set_global_flag = rtl_1878_done
+		set_global_flag = rtl_1878_a
+		prestige = 3
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020043"
+		set_global_flag = rtl_1878_done
+		set_global_flag = rtl_1878_b
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 2 }
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1879: Article Seven
+country_event = {
+	id = 880020044
+	title = "EVTNAME880020044"
+	desc = "EVTDESC880020044"
+	picture = "senate_debate"
+
+	trigger = {
+		tag = ROM
+		year = 1879
+		NOT = { year = 1884 }
+		NOT = { has_global_flag = rtl_1879_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020044"
+		set_global_flag = rtl_1879_done
+		set_global_flag = rtl_1879_a
+		prestige = 2
+		plurality = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020044"
+		set_global_flag = rtl_1879_done
+		set_global_flag = rtl_1879_b
+		badboy = 1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1880: The National Bank
+country_event = {
+	id = 880020045
+	title = "EVTNAME880020045"
+	desc = "EVTDESC880020045"
+	picture = "deliberation"
+
+	trigger = {
+		tag = ROM
+		year = 1880
+		NOT = { year = 1885 }
+		NOT = { has_global_flag = rtl_1880_done }
+		NOT = { has_global_flag = rtl_1880_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020045"
+		set_global_flag = rtl_1880_done
+		set_global_flag = rtl_1880_a
+		add_country_modifier = { name = central_bank_established duration = 1825 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020045"
+		set_global_flag = rtl_1880_done
+		set_global_flag = rtl_1880_b
+		treasury = -2000
+		add_country_modifier = { name = economic_boom duration = 365 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1881: The Kingdom of Romania
+country_event = {
+	id = 880020046
+	title = "EVTNAME880020046"
+	desc = "EVTDESC880020046"
+	picture = "brz_pedro_coronation"
+
+	trigger = {
+		tag = ROM
+		year = 1881
+		NOT = { year = 1886 }
+		NOT = { has_global_flag = rtl_1881_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020046"
+		set_global_flag = rtl_1881_done
+		set_global_flag = rtl_1881_a
+		prestige = 10
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020046"
+		set_global_flag = rtl_1881_done
+		set_global_flag = rtl_1881_b
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		prestige = 3
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1882: The Bucharest Exchange
+country_event = {
+	id = 880020047
+	title = "EVTNAME880020047"
+	desc = "EVTDESC880020047"
+	picture = "stock_crash"
+
+	trigger = {
+		tag = ROM
+		year = 1882
+		NOT = { year = 1887 }
+		NOT = { has_global_flag = rtl_1882_done }
+		NOT = { has_global_flag = rtl_1882_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020047"
+		set_global_flag = rtl_1882_done
+		set_global_flag = rtl_1882_a
+		add_country_modifier = { name = economic_boom duration = 365 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020047"
+		set_global_flag = rtl_1882_done
+		set_global_flag = rtl_1882_b
+		treasury = 1000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1883: The Secret Alliance
+country_event = {
+	id = 880020048
+	title = "EVTNAME880020048"
+	desc = "EVTDESC880020048"
+	picture = "league_of_three_emperors"
+
+	trigger = {
+		tag = ROM
+		year = 1883
+		NOT = { year = 1888 }
+		NOT = { has_global_flag = rtl_1883_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020048"
+		set_global_flag = rtl_1883_done
+		set_global_flag = rtl_1883_a
+		prestige = 3
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020048"
+		set_global_flag = rtl_1883_done
+		set_global_flag = rtl_1883_b
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		prestige = -1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1884: The First Telephone
+country_event = {
+	id = 880020049
+	title = "EVTNAME880020049"
+	desc = "EVTDESC880020049"
+	picture = "wireless_telegraphy"
+
+	trigger = {
+		tag = ROM
+		year = 1884
+		NOT = { year = 1889 }
+		NOT = { has_global_flag = rtl_1884_done }
+		NOT = { has_global_flag = rtl_1884_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020049"
+		set_global_flag = rtl_1884_done
+		set_global_flag = rtl_1884_a
+		research_points = 200
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020049"
+		set_global_flag = rtl_1884_done
+		set_global_flag = rtl_1884_b
+		treasury = 1000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1885: An Autocephalous Church
+country_event = {
+	id = 880020050
+	title = "EVTNAME880020050"
+	desc = "EVTDESC880020050"
+	picture = "orthodox_priests"
+
+	trigger = {
+		tag = ROM
+		year = 1885
+		NOT = { year = 1890 }
+		NOT = { has_global_flag = rtl_1885_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020050"
+		set_global_flag = rtl_1885_done
+		set_global_flag = rtl_1885_a
+		prestige = 3
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020050"
+		set_global_flag = rtl_1885_done
+		set_global_flag = rtl_1885_b
+		plurality = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1886: Music for the Capital
+country_event = {
+	id = 880020051
+	title = "EVTNAME880020051"
+	desc = "EVTDESC880020051"
+	picture = "banquet"
+
+	trigger = {
+		tag = ROM
+		year = 1886
+		NOT = { year = 1891 }
+		NOT = { has_global_flag = rtl_1886_done }
+		NOT = { has_global_flag = rtl_1886_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020051"
+		set_global_flag = rtl_1886_done
+		set_global_flag = rtl_1886_a
+		prestige = 2
+		treasury = -1000
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020051"
+		set_global_flag = rtl_1886_done
+		set_global_flag = rtl_1886_b
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1887: A Cathedral and a Code
+country_event = {
+	id = 880020052
+	title = "EVTNAME880020052"
+	desc = "EVTDESC880020052"
+	picture = "orthodox_priests"
+
+	trigger = {
+		tag = ROM
+		year = 1887
+		NOT = { year = 1892 }
+		NOT = { has_global_flag = rtl_1887_done }
+		NOT = { has_global_flag = rtl_1887_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020052"
+		set_global_flag = rtl_1887_done
+		set_global_flag = rtl_1887_a
+		prestige = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020052"
+		set_global_flag = rtl_1887_done
+		set_global_flag = rtl_1887_b
+		treasury = 1500
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1888: The End of the Long Ministry
+country_event = {
+	id = 880020053
+	title = "EVTNAME880020053"
+	desc = "EVTDESC880020053"
+	picture = "senate_debate"
+
+	trigger = {
+		tag = ROM
+		year = 1888
+		NOT = { year = 1893 }
+		NOT = { has_global_flag = rtl_1888_done }
+		NOT = { has_global_flag = rtl_1888_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020053"
+		set_global_flag = rtl_1888_done
+		set_global_flag = rtl_1888_a
+		plurality = -1
+		prestige = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020053"
+		set_global_flag = rtl_1888_done
+		set_global_flag = rtl_1888_b
+		plurality = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1889: Eminescu Dies
+country_event = {
+	id = 880020054
+	title = "EVTNAME880020054"
+	desc = "EVTDESC880020054"
+	picture = "emperor_funeral"
+
+	trigger = {
+		tag = ROM
+		year = 1889
+		NOT = { year = 1894 }
+		NOT = { has_global_flag = rtl_1889_done }
+		NOT = { has_global_flag = rtl_1889_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020054"
+		set_global_flag = rtl_1889_done
+		set_global_flag = rtl_1889_a
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		prestige = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020054"
+		set_global_flag = rtl_1889_done
+		set_global_flag = rtl_1889_b
+		research_points = 200
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1890: The Cultural League
+country_event = {
+	id = 880020055
+	title = "EVTNAME880020055"
+	desc = "EVTDESC880020055"
+	picture = "national_congress"
+
+	trigger = {
+		tag = ROM
+		year = 1890
+		NOT = { year = 1895 }
+		NOT = { has_global_flag = rtl_1890_done }
+		NOT = { has_global_flag = rtl_1890_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020055"
+		set_global_flag = rtl_1890_done
+		set_global_flag = rtl_1890_a
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		add_country_modifier = { name = drive_to_reunify duration = 365 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020055"
+		set_global_flag = rtl_1890_done
+		set_global_flag = rtl_1890_b
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1891: Death of Ion C. Bratianu
+country_event = {
+	id = 880020056
+	title = "EVTNAME880020056"
+	desc = "EVTDESC880020056"
+	picture = "emperor_funeral"
+
+	trigger = {
+		tag = ROM
+		year = 1891
+		NOT = { year = 1896 }
+		NOT = { has_global_flag = rtl_1891_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020056"
+		set_global_flag = rtl_1891_done
+		set_global_flag = rtl_1891_a
+		prestige = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020056"
+		set_global_flag = rtl_1891_done
+		set_global_flag = rtl_1891_b
+		plurality = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1892: The Transylvanian Memorandum
+country_event = {
+	id = 880020057
+	title = "EVTNAME880020057"
+	desc = "EVTDESC880020057"
+	picture = "chartists"
+
+	trigger = {
+		tag = ROM
+		year = 1892
+		NOT = { year = 1897 }
+		NOT = { has_global_flag = rtl_1892_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020057"
+		set_global_flag = rtl_1892_done
+		set_global_flag = rtl_1892_a
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 2 }
+		badboy = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020057"
+		set_global_flag = rtl_1892_done
+		set_global_flag = rtl_1892_b
+		prestige = 1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1893: The First Socialist Party
+country_event = {
+	id = 880020058
+	title = "EVTNAME880020058"
+	desc = "EVTDESC880020058"
+	picture = "communist_congress"
+
+	trigger = {
+		tag = ROM
+		year = 1893
+		NOT = { year = 1898 }
+		NOT = { has_global_flag = rtl_1893_done }
+		NOT = { has_global_flag = rtl_1893_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020058"
+		set_global_flag = rtl_1893_done
+		set_global_flag = rtl_1893_a
+		plurality = 1
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020058"
+		set_global_flag = rtl_1893_done
+		set_global_flag = rtl_1893_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1894: The Memorandum Trial
+country_event = {
+	id = 880020059
+	title = "EVTNAME880020059"
+	desc = "EVTDESC880020059"
+	picture = "deliberation"
+
+	trigger = {
+		tag = ROM
+		year = 1894
+		NOT = { year = 1899 }
+		NOT = { has_global_flag = rtl_1894_done }
+		NOT = { has_global_flag = rtl_1894_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020059"
+		set_global_flag = rtl_1894_done
+		set_global_flag = rtl_1894_a
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 2 }
+		badboy = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020059"
+		set_global_flag = rtl_1894_done
+		set_global_flag = rtl_1894_b
+		research_points = 200
+		treasury = -1000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1895: The King Carol I Bridge
+country_event = {
+	id = 880020060
+	title = "EVTNAME880020060"
+	desc = "EVTDESC880020060"
+	picture = "glasgow_bridge"
+
+	trigger = {
+		tag = ROM
+		year = 1895
+		NOT = { year = 1900 }
+		NOT = { has_global_flag = rtl_1895_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020060"
+		set_global_flag = rtl_1895_done
+		set_global_flag = rtl_1895_a
+		prestige = 5
+		add_country_modifier = { name = economic_boom duration = 730 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020060"
+		set_global_flag = rtl_1895_done
+		set_global_flag = rtl_1895_b
+		treasury = 2000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1896: The Port of Constanta
+country_event = {
+	id = 880020061
+	title = "EVTNAME880020061"
+	desc = "EVTDESC880020061"
+	picture = "suez_canal_built"
+
+	trigger = {
+		tag = ROM
+		year = 1896
+		NOT = { year = 1901 }
+		NOT = { has_global_flag = rtl_1896_done }
+		NOT = { has_global_flag = rtl_1896_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020061"
+		set_global_flag = rtl_1896_done
+		set_global_flag = rtl_1896_a
+		treasury = -3000
+		add_country_modifier = { name = economic_boom duration = 730 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020061"
+		set_global_flag = rtl_1896_done
+		set_global_flag = rtl_1896_b
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1897: Haret at the Ministry
+country_event = {
+	id = 880020062
+	title = "EVTNAME880020062"
+	desc = "EVTDESC880020062"
+	picture = "abolitionist_pamphlets"
+
+	trigger = {
+		tag = ROM
+		year = 1897
+		NOT = { year = 1902 }
+		NOT = { has_global_flag = rtl_1897_done }
+		NOT = { has_global_flag = rtl_1897_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020062"
+		set_global_flag = rtl_1897_done
+		set_global_flag = rtl_1897_a
+		add_country_modifier = { name = educational_reform duration = 1095 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020062"
+		set_global_flag = rtl_1897_done
+		set_global_flag = rtl_1897_b
+		add_country_modifier = { name = military_reform duration = 365 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1898: The Secondary Education Law
+country_event = {
+	id = 880020063
+	title = "EVTNAME880020063"
+	desc = "EVTDESC880020063"
+	picture = "senate_debate"
+
+	trigger = {
+		tag = ROM
+		year = 1898
+		NOT = { year = 1903 }
+		NOT = { has_global_flag = rtl_1898_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020063"
+		set_global_flag = rtl_1898_done
+		set_global_flag = rtl_1898_a
+		research_points = 400
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020063"
+		set_global_flag = rtl_1898_done
+		set_global_flag = rtl_1898_b
+		treasury = 1000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1899: Hard Times in the Countryside
+country_event = {
+	id = 880020064
+	title = "EVTNAME880020064"
+	desc = "EVTDESC880020064"
+	picture = "famine"
+
+	trigger = {
+		tag = ROM
+		year = 1899
+		NOT = { year = 1904 }
+		NOT = { has_global_flag = rtl_1899_done }
+		NOT = { has_global_flag = rtl_1899_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020064"
+		set_global_flag = rtl_1899_done
+		set_global_flag = rtl_1899_a
+		treasury = -3000
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020064"
+		set_global_flag = rtl_1899_done
+		set_global_flag = rtl_1899_b
+		treasury = 2000
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1900: The Post Palace
+country_event = {
+	id = 880020065
+	title = "EVTNAME880020065"
+	desc = "EVTDESC880020065"
+	picture = "big_ben_finished"
+
+	trigger = {
+		tag = ROM
+		year = 1900
+		NOT = { year = 1905 }
+		NOT = { has_global_flag = rtl_1900_done }
+		NOT = { has_global_flag = rtl_1900_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020065"
+		set_global_flag = rtl_1900_done
+		set_global_flag = rtl_1900_a
+		prestige = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020065"
+		set_global_flag = rtl_1900_done
+		set_global_flag = rtl_1900_b
+		plurality = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1901: Haret Returns
+country_event = {
+	id = 880020066
+	title = "EVTNAME880020066"
+	desc = "EVTDESC880020066"
+	picture = "abolitionist_pamphlets"
+
+	trigger = {
+		tag = ROM
+		year = 1901
+		NOT = { year = 1906 }
+		NOT = { has_global_flag = rtl_1901_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020066"
+		set_global_flag = rtl_1901_done
+		set_global_flag = rtl_1901_a
+		research_points = 300
+		treasury = -1500
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020066"
+		set_global_flag = rtl_1901_done
+		set_global_flag = rtl_1901_b
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		research_points = 150
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1902: The Hay Note
+country_event = {
+	id = 880020067
+	title = "EVTNAME880020067"
+	desc = "EVTDESC880020067"
+	picture = "1843_greatmigration"
+
+	trigger = {
+		tag = ROM
+		year = 1902
+		NOT = { year = 1907 }
+		NOT = { has_global_flag = rtl_1902_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020067"
+		set_global_flag = rtl_1902_done
+		set_global_flag = rtl_1902_a
+		badboy = 2
+		prestige = -2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020067"
+		set_global_flag = rtl_1902_done
+		set_global_flag = rtl_1902_b
+		prestige = 1
+		plurality = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1903: People's Banks
+country_event = {
+	id = 880020068
+	title = "EVTNAME880020068"
+	desc = "EVTDESC880020068"
+	picture = "bazaar"
+
+	trigger = {
+		tag = ROM
+		year = 1903
+		NOT = { year = 1908 }
+		NOT = { has_global_flag = rtl_1903_done }
+		NOT = { has_global_flag = rtl_1903_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020068"
+		set_global_flag = rtl_1903_done
+		set_global_flag = rtl_1903_a
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		treasury = -1000
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020068"
+		set_global_flag = rtl_1903_done
+		set_global_flag = rtl_1903_b
+		treasury = 1000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1904: Oil in Prahova
+country_event = {
+	id = 880020069
+	title = "EVTNAME880020069"
+	desc = "EVTDESC880020069"
+	picture = "oil_drop_experiment"
+
+	trigger = {
+		tag = ROM
+		year = 1904
+		NOT = { year = 1909 }
+		NOT = { has_global_flag = rtl_1904_done }
+		NOT = { has_global_flag = rtl_1904_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020069"
+		set_global_flag = rtl_1904_done
+		set_global_flag = rtl_1904_a
+		add_country_modifier = { name = economic_boom duration = 730 }
+		treasury = 2000
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020069"
+		set_global_flag = rtl_1904_done
+		set_global_flag = rtl_1904_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1905: The Potemkin at Constanta
+country_event = {
+	id = 880020070
+	title = "EVTNAME880020070"
+	desc = "EVTDESC880020070"
+	picture = "usa_ship"
+
+	trigger = {
+		tag = ROM
+		year = 1905
+		NOT = { year = 1910 }
+		NOT = { has_global_flag = rtl_1905_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020070"
+		set_global_flag = rtl_1905_done
+		set_global_flag = rtl_1905_a
+		prestige = 2
+		badboy = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020070"
+		set_global_flag = rtl_1905_done
+		set_global_flag = rtl_1905_b
+		prestige = -1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1906: The Jubilee Exhibition
+country_event = {
+	id = 880020071
+	title = "EVTNAME880020071"
+	desc = "EVTDESC880020071"
+	picture = "big_parade"
+
+	trigger = {
+		tag = ROM
+		year = 1906
+		NOT = { year = 1911 }
+		NOT = { has_global_flag = rtl_1906_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020071"
+		set_global_flag = rtl_1906_done
+		set_global_flag = rtl_1906_a
+		prestige = 5
+		treasury = -2000
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020071"
+		set_global_flag = rtl_1906_done
+		set_global_flag = rtl_1906_b
+		research_points = 300
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1907: The Great Peasant Revolt
+country_event = {
+	id = 880020072
+	title = "EVTNAME880020072"
+	desc = "EVTDESC880020072"
+	picture = "storming_palace"
+
+	trigger = {
+		tag = ROM
+		year = 1907
+		NOT = { year = 1912 }
+		NOT = { has_global_flag = rtl_1907_done }
+		NOT = { has_global_flag = rtl_1907_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020072"
+		set_global_flag = rtl_1907_done
+		set_global_flag = rtl_1907_a
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -3 }
+		prestige = -3
+		add_country_modifier = { name = national_instability duration = 365 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020072"
+		set_global_flag = rtl_1907_done
+		set_global_flag = rtl_1907_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		plurality = 2
+		treasury = -2000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1908: Tremors from Vrancea
+country_event = {
+	id = 880020073
+	title = "EVTNAME880020073"
+	desc = "EVTDESC880020073"
+	picture = "messina_earthquake"
+
+	trigger = {
+		tag = ROM
+		year = 1908
+		NOT = { year = 1913 }
+		NOT = { has_global_flag = rtl_1908_done }
+		NOT = { has_global_flag = rtl_1908_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020073"
+		set_global_flag = rtl_1908_done
+		set_global_flag = rtl_1908_a
+		treasury = -1500
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020073"
+		set_global_flag = rtl_1908_done
+		set_global_flag = rtl_1908_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		plurality = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1909: New Churches in the Capital
+country_event = {
+	id = 880020074
+	title = "EVTNAME880020074"
+	desc = "EVTDESC880020074"
+	picture = "orthodox_priests"
+
+	trigger = {
+		tag = ROM
+		year = 1909
+		NOT = { year = 1914 }
+		NOT = { has_global_flag = rtl_1909_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020074"
+		set_global_flag = rtl_1909_done
+		set_global_flag = rtl_1909_a
+		prestige = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020074"
+		set_global_flag = rtl_1909_done
+		set_global_flag = rtl_1909_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		treasury = -500
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1910: Coanda's Jet and New Parties
+country_event = {
+	id = 880020075
+	title = "EVTNAME880020075"
+	desc = "EVTDESC880020075"
+	picture = "explorers"
+
+	trigger = {
+		tag = ROM
+		year = 1910
+		NOT = { year = 1915 }
+		NOT = { has_global_flag = rtl_1910_done }
+		NOT = { has_global_flag = rtl_1910_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020075"
+		set_global_flag = rtl_1910_done
+		set_global_flag = rtl_1910_a
+		research_points = 400
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020075"
+		set_global_flag = rtl_1910_done
+		set_global_flag = rtl_1910_b
+		plurality = 1
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1911: The Carp Elections
+country_event = {
+	id = 880020076
+	title = "EVTNAME880020076"
+	desc = "EVTDESC880020076"
+	picture = "election_polls"
+
+	trigger = {
+		tag = ROM
+		year = 1911
+		NOT = { year = 1916 }
+		NOT = { has_global_flag = rtl_1911_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020076"
+		set_global_flag = rtl_1911_done
+		set_global_flag = rtl_1911_a
+		prestige = 1
+		plurality = -1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020076"
+		set_global_flag = rtl_1911_done
+		set_global_flag = rtl_1911_b
+		plurality = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1912: War in the Balkans
+country_event = {
+	id = 880020077
+	title = "EVTNAME880020077"
+	desc = "EVTDESC880020077"
+	picture = "big_parade"
+
+	trigger = {
+		tag = ROM
+		year = 1912
+		NOT = { year = 1917 }
+		NOT = { has_global_flag = rtl_1912_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020077"
+		set_global_flag = rtl_1912_done
+		set_global_flag = rtl_1912_a
+		badboy = 2
+		add_country_modifier = { name = military_reform duration = 365 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020077"
+		set_global_flag = rtl_1912_done
+		set_global_flag = rtl_1912_b
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1913: The Peace of Bucharest
+country_event = {
+	id = 880020078
+	title = "EVTNAME880020078"
+	desc = "EVTDESC880020078"
+	picture = "berlin_congress_htm"
+
+	trigger = {
+		tag = ROM
+		year = 1913
+		NOT = { year = 1918 }
+		NOT = { has_global_flag = rtl_1913_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020078"
+		set_global_flag = rtl_1913_done
+		set_global_flag = rtl_1913_a
+		prestige = 8
+		badboy = 3
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020078"
+		set_global_flag = rtl_1913_done
+		set_global_flag = rtl_1913_b
+		add_country_modifier = { name = military_reform duration = 730 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1914: Neutrality and a New King
+country_event = {
+	id = 880020079
+	title = "EVTNAME880020079"
+	desc = "EVTDESC880020079"
+	picture = "emperor_funeral"
+
+	trigger = {
+		tag = ROM
+		year = 1914
+		NOT = { year = 1919 }
+		NOT = { has_global_flag = rtl_1914_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020079"
+		set_global_flag = rtl_1914_done
+		set_global_flag = rtl_1914_a
+		prestige = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020079"
+		set_global_flag = rtl_1914_done
+		set_global_flag = rtl_1914_b
+		add_country_modifier = { name = military_reform duration = 730 }
+		treasury = -2000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1915: Armed Neutrality
+country_event = {
+	id = 880020080
+	title = "EVTNAME880020080"
+	desc = "EVTDESC880020080"
+	picture = "deliberation"
+
+	trigger = {
+		tag = ROM
+		year = 1915
+		NOT = { year = 1920 }
+		NOT = { has_global_flag = rtl_1915_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020080"
+		set_global_flag = rtl_1915_done
+		set_global_flag = rtl_1915_a
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		add_country_modifier = { name = drive_to_reunify duration = 365 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020080"
+		set_global_flag = rtl_1915_done
+		set_global_flag = rtl_1915_b
+		treasury = 4000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1916: War for Transylvania
+country_event = {
+	id = 880020081
+	title = "EVTNAME880020081"
+	desc = "EVTDESC880020081"
+	picture = "greatwar"
+
+	trigger = {
+		tag = ROM
+		year = 1916
+		NOT = { year = 1921 }
+		NOT = { has_global_flag = rtl_1916_done }
+		war = yes
+		OR = { has_country_flag = in_great_war war_countries = { has_country_flag = in_great_war } }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020081"
+		set_global_flag = rtl_1916_done
+		set_global_flag = rtl_1916_a
+		add_country_modifier = { name = war_propaganda duration = 365 }
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 2 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020081"
+		set_global_flag = rtl_1916_done
+		set_global_flag = rtl_1916_b
+		add_country_modifier = { name = military_reform duration = 365 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1917: Marasesti
+country_event = {
+	id = 880020082
+	title = "EVTNAME880020082"
+	desc = "EVTDESC880020082"
+	picture = "conscription_marching"
+
+	trigger = {
+		tag = ROM
+		year = 1917
+		NOT = { year = 1922 }
+		NOT = { has_global_flag = rtl_1917_done }
+		war = yes
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020082"
+		set_global_flag = rtl_1917_done
+		set_global_flag = rtl_1917_a
+		prestige = 5
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020082"
+		set_global_flag = rtl_1917_done
+		set_global_flag = rtl_1917_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -2 }
+		plurality = 2
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1918: The Great Union
+country_event = {
+	id = 880020083
+	title = "EVTNAME880020083"
+	desc = "EVTDESC880020083"
+	picture = "national_congress"
+
+	trigger = {
+		tag = ROM
+		year = 1918
+		NOT = { year = 1923 }
+		NOT = { has_global_flag = rtl_1918_done }
+		OR = { owns = 654 owns = 662 owns = 676 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020083"
+		set_global_flag = rtl_1918_done
+		set_global_flag = rtl_1918_a
+		prestige = 15
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 3 }
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -2 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020083"
+		set_global_flag = rtl_1918_done
+		set_global_flag = rtl_1918_b
+		treasury = -3000
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1919: Into Budapest
+country_event = {
+	id = 880020084
+	title = "EVTNAME880020084"
+	desc = "EVTDESC880020084"
+	picture = "big_parade"
+
+	trigger = {
+		tag = ROM
+		year = 1919
+		NOT = { year = 1924 }
+		NOT = { has_global_flag = rtl_1919_done }
+		war_countries = { owns = 641 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020084"
+		set_global_flag = rtl_1919_done
+		set_global_flag = rtl_1919_a
+		prestige = 5
+		badboy = 3
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020084"
+		set_global_flag = rtl_1919_done
+		set_global_flag = rtl_1919_b
+		prestige = 2
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1920: Trianon and the League
+country_event = {
+	id = 880020085
+	title = "EVTNAME880020085"
+	desc = "EVTDESC880020085"
+	picture = "treaty_of_versailles"
+
+	trigger = {
+		tag = ROM
+		year = 1920
+		NOT = { year = 1925 }
+		NOT = { has_global_flag = rtl_1920_done }
+		owns = 654
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020085"
+		set_global_flag = rtl_1920_done
+		set_global_flag = rtl_1920_a
+		prestige = 5
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020085"
+		set_global_flag = rtl_1920_done
+		set_global_flag = rtl_1920_b
+		research_points = 300
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1921: Land Reform and the Little Entente
+country_event = {
+	id = 880020086
+	title = "EVTNAME880020086"
+	desc = "EVTDESC880020086"
+	picture = "deliberation"
+
+	trigger = {
+		tag = ROM
+		year = 1921
+		NOT = { year = 1926 }
+		NOT = { has_global_flag = rtl_1921_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020086"
+		set_global_flag = rtl_1921_done
+		set_global_flag = rtl_1921_a
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -2 }
+		plurality = 1
+		treasury = -2000
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020086"
+		set_global_flag = rtl_1921_done
+		set_global_flag = rtl_1921_b
+		prestige = 3
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1922: Coronation at Alba Iulia
+country_event = {
+	id = 880020087
+	title = "EVTNAME880020087"
+	desc = "EVTDESC880020087"
+	picture = "brz_pedro_coronation"
+
+	trigger = {
+		tag = ROM
+		year = 1922
+		NOT = { year = 1927 }
+		NOT = { has_global_flag = rtl_1922_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020087"
+		set_global_flag = rtl_1922_done
+		set_global_flag = rtl_1922_a
+		prestige = 5
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020087"
+		set_global_flag = rtl_1922_done
+		set_global_flag = rtl_1922_b
+		treasury = 1500
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1923: The Constitution of the Union
+country_event = {
+	id = 880020088
+	title = "EVTNAME880020088"
+	desc = "EVTDESC880020088"
+	picture = "per_pcr_constitution"
+
+	trigger = {
+		tag = ROM
+		year = 1923
+		NOT = { year = 1928 }
+		NOT = { has_global_flag = rtl_1923_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020088"
+		set_global_flag = rtl_1923_done
+		set_global_flag = rtl_1923_a
+		plurality = 2
+		prestige = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020088"
+		set_global_flag = rtl_1923_done
+		set_global_flag = rtl_1923_b
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1924: Tatarbunary and the Mining Law
+country_event = {
+	id = 880020089
+	title = "EVTNAME880020089"
+	desc = "EVTDESC880020089"
+	picture = "communist_riot"
+
+	trigger = {
+		tag = ROM
+		year = 1924
+		NOT = { year = 1929 }
+		NOT = { has_global_flag = rtl_1924_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020089"
+		set_global_flag = rtl_1924_done
+		set_global_flag = rtl_1924_a
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		prestige = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020089"
+		set_global_flag = rtl_1924_done
+		set_global_flag = rtl_1924_b
+		treasury = 3000
+		add_country_modifier = { name = economic_boom duration = 365 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1925: A Patriarchate
+country_event = {
+	id = 880020090
+	title = "EVTNAME880020090"
+	desc = "EVTDESC880020090"
+	picture = "orthodox_priests"
+
+	trigger = {
+		tag = ROM
+		year = 1925
+		NOT = { year = 1930 }
+		NOT = { has_global_flag = rtl_1925_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020090"
+		set_global_flag = rtl_1925_done
+		set_global_flag = rtl_1925_a
+		prestige = 3
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020090"
+		set_global_flag = rtl_1925_done
+		set_global_flag = rtl_1925_b
+		add_country_modifier = { name = national_confusion duration = 365 }
+		treasury = 2000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1926: A Strange Electoral Law
+country_event = {
+	id = 880020091
+	title = "EVTNAME880020091"
+	desc = "EVTDESC880020091"
+	picture = "election_polls"
+
+	trigger = {
+		tag = ROM
+		year = 1926
+		NOT = { year = 1931 }
+		NOT = { has_global_flag = rtl_1926_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020091"
+		set_global_flag = rtl_1926_done
+		set_global_flag = rtl_1926_a
+		prestige = 1
+		plurality = -1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020091"
+		set_global_flag = rtl_1926_done
+		set_global_flag = rtl_1926_b
+		plurality = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1927: A Child King
+country_event = {
+	id = 880020092
+	title = "EVTNAME880020092"
+	desc = "EVTDESC880020092"
+	picture = "emperor_funeral"
+
+	trigger = {
+		tag = ROM
+		year = 1927
+		NOT = { year = 1932 }
+		NOT = { has_global_flag = rtl_1927_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020092"
+		set_global_flag = rtl_1927_done
+		set_global_flag = rtl_1927_a
+		prestige = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020092"
+		set_global_flag = rtl_1927_done
+		set_global_flag = rtl_1927_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		plurality = -1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1928: The Peasants Come to Power
+country_event = {
+	id = 880020093
+	title = "EVTNAME880020093"
+	desc = "EVTDESC880020093"
+	picture = "election"
+
+	trigger = {
+		tag = ROM
+		year = 1928
+		NOT = { year = 1933 }
+		NOT = { has_global_flag = rtl_1928_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020093"
+		set_global_flag = rtl_1928_done
+		set_global_flag = rtl_1928_a
+		plurality = 3
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020093"
+		set_global_flag = rtl_1928_done
+		set_global_flag = rtl_1928_b
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1929: The Great Depression
+country_event = {
+	id = 880020094
+	title = "EVTNAME880020094"
+	desc = "EVTDESC880020094"
+	picture = "stock_crash"
+
+	trigger = {
+		tag = ROM
+		year = 1929
+		NOT = { year = 1934 }
+		NOT = { has_global_flag = rtl_1929_done }
+		NOT = { has_global_flag = rtl_1929_alt }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020094"
+		set_global_flag = rtl_1929_done
+		set_global_flag = rtl_1929_a
+		add_country_modifier = { name = great_depression duration = 730 }
+		treasury = 3000
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020094"
+		set_global_flag = rtl_1929_done
+		set_global_flag = rtl_1929_b
+		add_country_modifier = { name = great_depression duration = 365 }
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		treasury = -2000
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1930: Carol II Returns
+country_event = {
+	id = 880020095
+	title = "EVTNAME880020095"
+	desc = "EVTDESC880020095"
+	picture = "brz_pedro_coronation"
+
+	trigger = {
+		tag = ROM
+		year = 1930
+		NOT = { year = 1935 }
+		NOT = { has_global_flag = rtl_1930_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020095"
+		set_global_flag = rtl_1930_done
+		set_global_flag = rtl_1930_a
+		prestige = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020095"
+		set_global_flag = rtl_1930_done
+		set_global_flag = rtl_1930_b
+		plurality = 1
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1931: A Government of Experts
+country_event = {
+	id = 880020096
+	title = "EVTNAME880020096"
+	desc = "EVTDESC880020096"
+	picture = "deliberation"
+
+	trigger = {
+		tag = ROM
+		year = 1931
+		NOT = { year = 1936 }
+		NOT = { has_global_flag = rtl_1931_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020096"
+		set_global_flag = rtl_1931_done
+		set_global_flag = rtl_1931_a
+		research_points = 300
+		prestige = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020096"
+		set_global_flag = rtl_1931_done
+		set_global_flag = rtl_1931_b
+		plurality = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1932: Merry-Go-Round of Cabinets
+country_event = {
+	id = 880020097
+	title = "EVTNAME880020097"
+	desc = "EVTDESC880020097"
+	picture = "election_polls"
+
+	trigger = {
+		tag = ROM
+		year = 1932
+		NOT = { year = 1937 }
+		NOT = { has_global_flag = rtl_1932_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020097"
+		set_global_flag = rtl_1932_done
+		set_global_flag = rtl_1932_a
+		treasury = 3000
+		prestige = -3
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020097"
+		set_global_flag = rtl_1932_done
+		set_global_flag = rtl_1932_b
+		treasury = -3000
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1933: Grivita and Duca
+country_event = {
+	id = 880020098
+	title = "EVTNAME880020098"
+	desc = "EVTDESC880020098"
+	picture = "communist_rally"
+
+	trigger = {
+		tag = ROM
+		year = 1933
+		NOT = { year = 1938 }
+		NOT = { has_global_flag = rtl_1933_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020098"
+		set_global_flag = rtl_1933_done
+		set_global_flag = rtl_1933_a
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		prestige = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020098"
+		set_global_flag = rtl_1933_done
+		set_global_flag = rtl_1933_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		plurality = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1934: The Balkan Entente
+country_event = {
+	id = 880020099
+	title = "EVTNAME880020099"
+	desc = "EVTDESC880020099"
+	picture = "treaty_of_versailles"
+
+	trigger = {
+		tag = ROM
+		year = 1934
+		NOT = { year = 1939 }
+		NOT = { has_global_flag = rtl_1934_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020099"
+		set_global_flag = rtl_1934_done
+		set_global_flag = rtl_1934_a
+		prestige = 3
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020099"
+		set_global_flag = rtl_1934_done
+		set_global_flag = rtl_1934_b
+		add_country_modifier = { name = military_reform duration = 730 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1935: The Far Right Organises
+country_event = {
+	id = 880020100
+	title = "EVTNAME880020100"
+	desc = "EVTDESC880020100"
+	picture = "fascist_march"
+
+	trigger = {
+		tag = ROM
+		year = 1935
+		NOT = { year = 1940 }
+		NOT = { has_global_flag = rtl_1935_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020100"
+		set_global_flag = rtl_1935_done
+		set_global_flag = rtl_1935_a
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		plurality = -1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020100"
+		set_global_flag = rtl_1935_done
+		set_global_flag = rtl_1935_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 2 }
+		plurality = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1936: Titulescu Dismissed
+country_event = {
+	id = 880020101
+	title = "EVTNAME880020101"
+	desc = "EVTDESC880020101"
+	picture = "senate_debate"
+
+	trigger = {
+		tag = ROM
+		year = 1936
+		NOT = { year = 1941 }
+		NOT = { has_global_flag = rtl_1936_done }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880020101"
+		set_global_flag = rtl_1936_done
+		set_global_flag = rtl_1936_a
+		prestige = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880020101"
+		set_global_flag = rtl_1936_done
+		set_global_flag = rtl_1936_b
+		badboy = 2
+		add_country_modifier = { name = military_reform duration = 365 }
+		ai_chance = { factor = 25 }
+	}
+}
+

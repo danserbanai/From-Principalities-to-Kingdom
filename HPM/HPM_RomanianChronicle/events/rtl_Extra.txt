@@ -1,0 +1,930 @@
+# Romanian Chronicle - extra events in busy years and news from Romanians beyond the border.
+# Ids 880024001-880024028. Each fires once within five years of its date, unless rtl_chronicle_disabled is set.
+# Borderland entries have flavour effects only (no territory).
+
+# 1840: Dacia Literara
+country_event = {
+	id = 880024001
+	title = "EVTNAME880024001"
+	desc = "EVTDESC880024001"
+	picture = "banquet"
+
+	trigger = {
+		OR = { tag = MOL tag = ROM }
+		year = 1840
+		NOT = { year = 1845 }
+		NOT = { has_global_flag = rtl_ex_dacia }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024001"
+		set_global_flag = rtl_ex_dacia
+		research_points = 150
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024001"
+		set_global_flag = rtl_ex_dacia
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1871: The Strousberg Enterprise Falters
+country_event = {
+	id = 880024002
+	title = "EVTNAME880024002"
+	desc = "EVTDESC880024002"
+	picture = "glasgow_bridge"
+
+	trigger = {
+		tag = ROM
+		year = 1871
+		NOT = { year = 1876 }
+		NOT = { has_global_flag = rtl_ex_strousberg }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024002"
+		set_global_flag = rtl_ex_strousberg
+		treasury = -2000
+		research_points = 200
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024002"
+		set_global_flag = rtl_ex_strousberg
+		treasury = 1000
+		prestige = -1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1888: The First Strikes
+country_event = {
+	id = 880024003
+	title = "EVTNAME880024003"
+	desc = "EVTDESC880024003"
+	picture = "streetriot"
+
+	trigger = {
+		tag = ROM
+		year = 1888
+		NOT = { year = 1893 }
+		NOT = { has_global_flag = rtl_ex_strikes88 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024003"
+		set_global_flag = rtl_ex_strikes88
+		plurality = 0.5
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024003"
+		set_global_flag = rtl_ex_strikes88
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1913: Cholera in the Army
+country_event = {
+	id = 880024004
+	title = "EVTNAME880024004"
+	desc = "EVTDESC880024004"
+	picture = "conscription_marching"
+
+	trigger = {
+		tag = ROM
+		year = 1913
+		NOT = { year = 1918 }
+		NOT = { has_global_flag = rtl_ex_cholera13 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024004"
+		set_global_flag = rtl_ex_cholera13
+		research_points = 200
+		treasury = -1000
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024004"
+		set_global_flag = rtl_ex_cholera13
+		prestige = 2
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1919: The Minorities Treaty
+country_event = {
+	id = 880024005
+	title = "EVTNAME880024005"
+	desc = "EVTDESC880024005"
+	picture = "treaty_of_versailles"
+
+	trigger = {
+		tag = ROM
+		year = 1919
+		NOT = { year = 1924 }
+		NOT = { has_global_flag = rtl_ex_minorities19 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024005"
+		set_global_flag = rtl_ex_minorities19
+		prestige = 2
+		plurality = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024005"
+		set_global_flag = rtl_ex_minorities19
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		prestige = -1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1919: A Romanian University in Cluj
+country_event = {
+	id = 880024006
+	title = "EVTNAME880024006"
+	desc = "EVTDESC880024006"
+	picture = "deliberation"
+
+	trigger = {
+		tag = ROM
+		year = 1919
+		NOT = { year = 1924 }
+		NOT = { has_global_flag = rtl_ex_cluj19 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024006"
+		set_global_flag = rtl_ex_cluj19
+		research_points = 400
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024006"
+		set_global_flag = rtl_ex_cluj19
+		plurality = 1
+		treasury = -500
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1920: The General Strike of 1920
+country_event = {
+	id = 880024007
+	title = "EVTNAME880024007"
+	desc = "EVTDESC880024007"
+	picture = "communist_riot"
+
+	trigger = {
+		tag = ROM
+		year = 1920
+		NOT = { year = 1925 }
+		NOT = { has_global_flag = rtl_ex_strike20 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024007"
+		set_global_flag = rtl_ex_strike20
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		prestige = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024007"
+		set_global_flag = rtl_ex_strike20
+		plurality = 1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1921: The Communist Party Is Born
+country_event = {
+	id = 880024008
+	title = "EVTNAME880024008"
+	desc = "EVTDESC880024008"
+	picture = "communist_rally"
+
+	trigger = {
+		tag = ROM
+		year = 1921
+		NOT = { year = 1926 }
+		NOT = { has_global_flag = rtl_ex_pcr21 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024008"
+		set_global_flag = rtl_ex_pcr21
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		prestige = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024008"
+		set_global_flag = rtl_ex_pcr21
+		plurality = 0.5
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1925: Carol Gives Up the Throne
+country_event = {
+	id = 880024009
+	title = "EVTNAME880024009"
+	desc = "EVTDESC880024009"
+	picture = "regency"
+
+	trigger = {
+		tag = ROM
+		year = 1925
+		NOT = { year = 1930 }
+		NOT = { has_global_flag = rtl_ex_carolrenounce }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024009"
+		set_global_flag = rtl_ex_carolrenounce
+		prestige = 1
+		plurality = 0.5
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024009"
+		set_global_flag = rtl_ex_carolrenounce
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1928: The Peasants' Rally at Alba Iulia
+country_event = {
+	id = 880024010
+	title = "EVTNAME880024010"
+	desc = "EVTDESC880024010"
+	picture = "election"
+
+	trigger = {
+		tag = ROM
+		year = 1928
+		NOT = { year = 1933 }
+		NOT = { has_global_flag = rtl_ex_albaiulia28 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024010"
+		set_global_flag = rtl_ex_albaiulia28
+		plurality = 2
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024010"
+		set_global_flag = rtl_ex_albaiulia28
+		prestige = 1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1930: Maniu Resigns
+country_event = {
+	id = 880024011
+	title = "EVTNAME880024011"
+	desc = "EVTDESC880024011"
+	picture = "senate_debate"
+
+	trigger = {
+		tag = ROM
+		year = 1930
+		NOT = { year = 1935 }
+		NOT = { has_global_flag = rtl_ex_maniuquits }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024011"
+		set_global_flag = rtl_ex_maniuquits
+		plurality = 1
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024011"
+		set_global_flag = rtl_ex_maniuquits
+		prestige = 1
+		plurality = -1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1932: The Legion Enters Parliament
+country_event = {
+	id = 880024012
+	title = "EVTNAME880024012"
+	desc = "EVTDESC880024012"
+	picture = "fascist_march"
+
+	trigger = {
+		tag = ROM
+		year = 1932
+		NOT = { year = 1937 }
+		NOT = { has_global_flag = rtl_ex_guard32 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024012"
+		set_global_flag = rtl_ex_guard32
+		prestige = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024012"
+		set_global_flag = rtl_ex_guard32
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 0.5 }
+		plurality = -0.5
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1936: The Montreux Convention
+country_event = {
+	id = 880024013
+	title = "EVTNAME880024013"
+	desc = "EVTDESC880024013"
+	picture = "treaty_of_versailles"
+
+	trigger = {
+		tag = ROM
+		year = 1936
+		NOT = { year = 1941 }
+		NOT = { has_global_flag = rtl_ex_montreux36 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024013"
+		set_global_flag = rtl_ex_montreux36
+		prestige = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024013"
+		set_global_flag = rtl_ex_montreux36
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1836: News from the Lost Northwest
+country_event = {
+	id = 880024014
+	title = "EVTNAME880024014"
+	desc = "EVTDESC880024014"
+	picture = "deliberation"
+
+	trigger = {
+		OR = { tag = MOL tag = ROM }
+		year = 1836
+		NOT = { year = 1841 }
+		NOT = { has_global_flag = rtl_ex_bukovina1775 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024014"
+		set_global_flag = rtl_ex_bukovina1775
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024014"
+		set_global_flag = rtl_ex_bukovina1775
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1836: Echoes of the Prut
+country_event = {
+	id = 880024015
+	title = "EVTNAME880024015"
+	desc = "EVTDESC880024015"
+	picture = "banquet"
+
+	trigger = {
+		OR = { tag = MOL tag = ROM }
+		year = 1836
+		NOT = { year = 1841 }
+		NOT = { has_global_flag = rtl_ex_bessarabia1812 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024015"
+		set_global_flag = rtl_ex_bessarabia1812
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024015"
+		set_global_flag = rtl_ex_bessarabia1812
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1849: Bukovina Becomes a Duchy
+country_event = {
+	id = 880024016
+	title = "EVTNAME880024016"
+	desc = "EVTDESC880024016"
+	picture = "national_congress"
+
+	trigger = {
+		OR = { tag = MOL tag = ROM }
+		year = 1849
+		NOT = { year = 1854 }
+		NOT = { has_global_flag = rtl_ex_bukovina49 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024016"
+		set_global_flag = rtl_ex_bukovina49
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		prestige = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024016"
+		set_global_flag = rtl_ex_bukovina49
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1861: Bukovina Gets Its Own Diet
+country_event = {
+	id = 880024017
+	title = "EVTNAME880024017"
+	desc = "EVTDESC880024017"
+	picture = "election_polls"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1861
+		NOT = { year = 1866 }
+		NOT = { has_global_flag = rtl_ex_bukdiet61 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024017"
+		set_global_flag = rtl_ex_bukdiet61
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024017"
+		set_global_flag = rtl_ex_bukdiet61
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1863: The Diet of Sibiu
+country_event = {
+	id = 880024018
+	title = "EVTNAME880024018"
+	desc = "EVTDESC880024018"
+	picture = "senate_debate"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1863
+		NOT = { year = 1868 }
+		NOT = { has_global_flag = rtl_ex_sibiudiet63 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024018"
+		set_global_flag = rtl_ex_sibiudiet63
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1.5 }
+		prestige = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024018"
+		set_global_flag = rtl_ex_sibiudiet63
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1866: Pumnul Dies in Cernauti
+country_event = {
+	id = 880024019
+	title = "EVTNAME880024019"
+	desc = "EVTDESC880024019"
+	picture = "banquet"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1866
+		NOT = { year = 1871 }
+		NOT = { has_global_flag = rtl_ex_pumnul66 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024019"
+		set_global_flag = rtl_ex_pumnul66
+		research_points = 100
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024019"
+		set_global_flag = rtl_ex_pumnul66
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1868: The Hungarian Nationalities Law
+country_event = {
+	id = 880024020
+	title = "EVTNAME880024020"
+	desc = "EVTDESC880024020"
+	picture = "senate_debate"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1868
+		NOT = { year = 1873 }
+		NOT = { has_global_flag = rtl_ex_natlaw68 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024020"
+		set_global_flag = rtl_ex_natlaw68
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		badboy = 0.5
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024020"
+		set_global_flag = rtl_ex_natlaw68
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1869: Passive Resistance in Transylvania
+country_event = {
+	id = 880024021
+	title = "EVTNAME880024021"
+	desc = "EVTDESC880024021"
+	picture = "deliberation"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1869
+		NOT = { year = 1874 }
+		NOT = { has_global_flag = rtl_ex_miercurea69 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024021"
+		set_global_flag = rtl_ex_miercurea69
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024021"
+		set_global_flag = rtl_ex_miercurea69
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1875: A University in Cernauti
+country_event = {
+	id = 880024022
+	title = "EVTNAME880024022"
+	desc = "EVTDESC880024022"
+	picture = "orthodox_priests"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1875
+		NOT = { year = 1880 }
+		NOT = { has_global_flag = rtl_ex_czernowitz75 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024022"
+		set_global_flag = rtl_ex_czernowitz75
+		research_points = 150
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024022"
+		set_global_flag = rtl_ex_czernowitz75
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1895: The Memorandists Are Freed
+country_event = {
+	id = 880024023
+	title = "EVTNAME880024023"
+	desc = "EVTDESC880024023"
+	picture = "abolitionist_pamphlets"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1895
+		NOT = { year = 1900 }
+		NOT = { has_global_flag = rtl_ex_pardon95 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024023"
+		set_global_flag = rtl_ex_pardon95
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1.5 }
+		prestige = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024023"
+		set_global_flag = rtl_ex_pardon95
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1905: The National Party Contests the Elections
+country_event = {
+	id = 880024024
+	title = "EVTNAME880024024"
+	desc = "EVTDESC880024024"
+	picture = "election_polls"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1905
+		NOT = { year = 1910 }
+		NOT = { has_global_flag = rtl_ex_pnr05 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024024"
+		set_global_flag = rtl_ex_pnr05
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024024"
+		set_global_flag = rtl_ex_pnr05
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1905: Stirrings in Bessarabia
+country_event = {
+	id = 880024025
+	title = "EVTNAME880024025"
+	desc = "EVTDESC880024025"
+	picture = "streetriot"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1905
+		NOT = { year = 1910 }
+		NOT = { has_global_flag = rtl_ex_bessmove05 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024025"
+		set_global_flag = rtl_ex_bessmove05
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		research_points = 100
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024025"
+		set_global_flag = rtl_ex_bessmove05
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1909: The Apponyi Laws Take Effect
+country_event = {
+	id = 880024026
+	title = "EVTNAME880024026"
+	desc = "EVTDESC880024026"
+	picture = "senate_debate"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1909
+		NOT = { year = 1914 }
+		NOT = { has_global_flag = rtl_ex_apponyi07 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024026"
+		set_global_flag = rtl_ex_apponyi07
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		treasury = -500
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024026"
+		set_global_flag = rtl_ex_apponyi07
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1910: Tisza Seeks a Deal
+country_event = {
+	id = 880024027
+	title = "EVTNAME880024027"
+	desc = "EVTDESC880024027"
+	picture = "deliberation"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1910
+		NOT = { year = 1915 }
+		NOT = { has_global_flag = rtl_ex_tisza10 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024027"
+		set_global_flag = rtl_ex_tisza10
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024027"
+		set_global_flag = rtl_ex_tisza10
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+# 1917: The Moldavian Democratic Republic
+country_event = {
+	id = 880024028
+	title = "EVTNAME880024028"
+	desc = "EVTDESC880024028"
+	picture = "national_congress"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1917
+		NOT = { year = 1922 }
+		NOT = { has_global_flag = rtl_ex_sfatul17 }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 6 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880024028"
+		set_global_flag = rtl_ex_sfatul17
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 2 }
+		prestige = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880024028"
+		set_global_flag = rtl_ex_sfatul17
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+

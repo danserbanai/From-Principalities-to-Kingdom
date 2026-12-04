@@ -1,0 +1,237 @@
+"""Generate the Romanian Chronicle Research & Population Pack for HPM and GFM."""
+import os, shutil, sys
+
+BASES = {
+    "HPM": dict(src="/tmp/bases/Historical-Project-Mod/HPM", folder="RomanianChronicle_RP_HPM",
+                tags=["WAL", "MOL", "ROM"], loc="000_rtl_ck.csv", basename="Historical Project Mod 0.4.6",
+                label="HPM 0.4.6", user_dir="HPM", repo="https://github.com/arkhometha/Historical-Project-Mod"),
+    "GFM": dict(src="/tmp/bases/vic2-GFM/GFM", folder="RomanianChronicle_RP_GFM",
+                tags=["WAL", "MOL", "ROM", "URP"], loc="00000_rtl_ck.csv", basename="Greater Flavor Mod",
+                label="GFM", user_dir="GFM", repo="https://github.com/chaotea/vic2-GFM"),
+}
+
+TIERS = {  # tier: (name, research_points, research_pct, edu, growth, immigration, assimilation)
+    1: ("Light", 0, 0.10, 0.10, 0.001, 0.25, 0.25),
+    2: ("Medium", 0.5, 0.25, 0.25, 0.002, 0.50, 0.50),
+    3: ("Strong", 1.5, 0.50, 0.50, 0.004, 1.00, 1.00),
+}
+
+SCOPE = """        OR = {
+            AND = {
+                NOT = { has_global_flag = rtl_ck_human_only }
+                NOT = { has_global_flag = rtl_ck_ai_only }
+            }
+            AND = { has_global_flag = rtl_ck_human_only ai = no }
+            AND = { has_global_flag = rtl_ck_ai_only ai = yes }
+        }"""
+
+
+def num(v):
+    s = ("%.3f" % v).rstrip("0").rstrip(".")
+    return s
+
+
+def modifiers(tags):
+    tagline = "        OR = { " + " ".join("tag = %s" % t for t in tags) + " }"
+    out = ["", "", "# ---------------------------------------------------------------",
+           "# Romanian Chronicle - Research & Population Pack (rtl_ck_)",
+           "# Appended to the base file unchanged above. Off unless a human",
+           "# player enables a tier with the rtl_ck_ decisions before 1837.",
+           "# ---------------------------------------------------------------", ""]
+    for t, (name, rp, rpm, edu, gr, imm, asm) in TIERS.items():
+        body = []
+        if rp:
+            body.append("    research_points = %s" % num(rp))
+        body += ["    research_points_modifier = %s" % num(rpm),
+                 "    education_efficiency_modifier = %s" % num(edu)]
+        blocks = [("rtl_ck_research_t%d" % t, [], body, 10),
+                  ("rtl_ck_population_t%d" % t, [],
+                   ["    global_population_growth = %s" % num(gr),
+                    "    global_immigrant_attract = %s" % num(imm)], 19),
+                  ("rtl_ck_assim_t%d" % t, ["        has_global_flag = rtl_ck_assim"],
+                   ["    global_assimilation_rate = %s" % num(asm)], 19)]
+        for key, extra, lines, icon in blocks:
+            out += ["%s = {" % key, "    trigger = {",
+                    "        has_global_flag = rtl_ck_t%d" % t] + extra + [tagline, SCOPE, "    }"] \
+                + lines + ["    icon = %d" % icon, "}", ""]
+    return "\n".join(out)
+
+
+def decision(name, potential, effect, extra_alert="no"):
+    return """    %s = {
+        picture = starting_options
+        alert = %s
+        potential = {
+%s
+        }
+        allow = {
+        }
+        effect = {
+%s
+        }
+        ai_will_do = { factor = 0 }
+    }
+""" % (name, extra_alert, "\n".join("            " + p for p in potential),
+       "\n".join("            " + e for e in effect))
+
+
+NO_TIER = ["NOT = { has_global_flag = rtl_ck_t1 }", "NOT = { has_global_flag = rtl_ck_t2 }",
+           "NOT = { has_global_flag = rtl_ck_t3 }"]
+ANY_TIER = ["OR = {", "    has_global_flag = rtl_ck_t1", "    has_global_flag = rtl_ck_t2",
+            "    has_global_flag = rtl_ck_t3", "}"]
+EARLY = ["ai = no", "NOT = { year = 1837 }"]
+NO_SCOPE = ["NOT = { has_global_flag = rtl_ck_human_only }", "NOT = { has_global_flag = rtl_ck_ai_only }"]
+
+
+def decisions():
+    d = ["# Romanian Chronicle - Research & Population Pack: opt-in decisions.",
+         "# Human players only, before 1837. All flags are global, so any human",
+         "# player (whatever tag) can switch the pack on for Romania.",
+         "political_decisions = {", ""]
+    for t in TIERS:
+        d.append(decision("rtl_ck_enable_t%d" % t, EARLY + NO_TIER, ["set_global_flag = rtl_ck_t%d" % t]))
+    d.append(decision("rtl_ck_scope_human", EARLY + ANY_TIER + NO_SCOPE, ["set_global_flag = rtl_ck_human_only"]))
+    d.append(decision("rtl_ck_scope_ai", EARLY + ANY_TIER + NO_SCOPE, ["set_global_flag = rtl_ck_ai_only"]))
+    d.append(decision("rtl_ck_enable_assimilation",
+                      EARLY + ANY_TIER + ["NOT = { has_global_flag = rtl_ck_assim }"],
+                      ["set_global_flag = rtl_ck_assim"]))
+    d.append(decision("rtl_ck_disable", ["ai = no"] + ANY_TIER,
+                      ["clr_global_flag = rtl_ck_t1", "clr_global_flag = rtl_ck_t2",
+                       "clr_global_flag = rtl_ck_t3", "clr_global_flag = rtl_ck_human_only",
+                       "clr_global_flag = rtl_ck_ai_only", "clr_global_flag = rtl_ck_assim"]))
+    d.append("}")
+    return "\n".join(d) + "\n"
+
+
+def loc(tags):
+    who = "Wallachia, Moldavia and Romania" + (" (and the United Principalities)" if "URP" in tags else "")
+    rows = []
+    for t, (name, rp, rpm, edu, gr, imm, asm) in TIERS.items():
+        rp_txt = ("+%s research points per day, " % num(rp)) if rp else ""
+        cheat = " This is a strong cheat." if t == 3 else ""
+        rows += [
+            ("rtl_ck_enable_t%d_title" % t, "Romania Boost: %s" % name),
+            ("rtl_ck_enable_t%d_desc" % t,
+             "Optional cheat for %s, from the Romanian Chronicle Research & Population Pack. "
+             "Gives %s+%d%% research speed, +%d%% education efficiency, +%s population growth and +%d%% immigrant attraction.%s "
+             "By default it applies whoever plays Romania, and you can narrow that next. Only one tier can be active."
+             % (who, rp_txt, rpm * 100, edu * 100, num(gr), imm * 100, cheat)),
+            ("rtl_ck_research_t%d" % t, "Romania Boost: Research (%s)" % name),
+            ("rtl_ck_research_t%d_desc" % t, "Optional Research & Population Pack bonus to research and education."),
+            ("rtl_ck_population_t%d" % t, "Romania Boost: Population (%s)" % name),
+            ("rtl_ck_population_t%d_desc" % t, "Optional Research & Population Pack bonus to population growth and immigration."),
+            ("rtl_ck_assim_t%d" % t, "Romania Boost: Assimilation (%s)" % name),
+            ("rtl_ck_assim_t%d_desc" % t, "Optional Research & Population Pack bonus: faster assimilation of minorities."),
+        ]
+    rows += [
+        ("rtl_ck_scope_human_title", "Romania Boost: Human Romania Only"),
+        ("rtl_ck_scope_human_desc", "The Romania Boost applies only while a human plays Wallachia, Moldavia or Romania. If the AI holds the tag, it gets nothing."),
+        ("rtl_ck_scope_ai_title", "Romania Boost: AI Romania Only"),
+        ("rtl_ck_scope_ai_desc", "The Romania Boost applies only while the AI plays Wallachia, Moldavia or Romania. Use this to make AI Romania stronger while you play another country."),
+        ("rtl_ck_enable_assimilation_title", "Romania Boost: Add Faster Assimilation"),
+        ("rtl_ck_enable_assimilation_desc", "Optional extra, off by default. Minorities in Romanian provinces assimilate into the Romanian culture faster, at the strength of the chosen tier."),
+        ("rtl_ck_disable_title", "Romania Boost: Turn Off"),
+        ("rtl_ck_disable_desc", "Removes every Romania Boost bonus within a month. It can only be switched back on before 1837."),
+    ]
+    out = []
+    for k, v in rows:
+        assert ";" not in v
+        out.append("%s;%s;;;;;;;;;;;;;" % (k, v))
+    return "\n".join(out) + "\n"
+
+
+def readme(b):
+    tags = ", ".join(b["tags"])
+    return f"""Romanian Chronicle - Research & Population Pack ({b['label']} build)
+=====================================================================
+
+An optional cheat add-on. It gives Romania ({tags}) research and population
+bonuses, in three tiers. Nothing military. It does nothing until a human
+player opts in, and it works with or without the Romanian Chronicle itself.
+
+Target base: {b['basename']} ({b['repo']}, master as of Dec 2026).
+Use the other build for the other base. The two builds are NOT interchangeable.
+
+INSTALL
+1. Extract {b['folder']}/ and {b['folder']}.mod into "Victoria 2/mod/".
+2. Launch {b['basename']} alone once (builds caches), then relaunch with both
+   {b['basename']} and "Romanian Chronicle - Research & Population Pack ({b['label']})" ticked.
+3. Saves are shared with the base (no own user_dir: Documents/Paradox Interactive/Victoria II/{b['user_dir']}).
+
+HOW TO USE (before 1 Jan 1837, human players only)
+- Decisions "Romania Boost: Light / Medium / Strong" pick one tier.
+- Then optionally: "Human Romania Only" or "AI Romania Only".
+  Neither = Romania whoever plays it. Any human (any country) sees these, so
+  playing Austria you can still buff AI Romania.
+- Optional, off by default: "Add Faster Assimilation".
+- "Turn Off" is available at any time; re-enabling is only possible before 1837.
+- Bonuses appear (or drop) within a month, and follow the tag through
+  unification (WAL+MOL -> ROM{', URP -> ROM' if 'URP' in b['tags'] else ''}).
+
+TIER VALUES
+                         Light    Medium   Strong
+research points/day      0        +0.5     +1.5
+research speed           +10%     +25%     +50%
+education efficiency     +10%     +25%     +50%
+population growth        +0.001   +0.002   +0.004
+immigrant attraction     +25%     +50%     +100%
+assimilation (opt-in)    +25%     +50%     +100%
+For scale: fully funded good health care is +0.004 growth; the Very Easy
+difficulty already gives the player +50% research and stacks with this pack.
+
+COMPATIBILITY
+- Overrides one base file: common/triggered_modifiers.txt (full copy of
+  {b['label']}'s file with rtl_ck_ blocks appended at the end). Any other mod that
+  overrides the same file conflicts; whichever loads last wins.
+- Multiplayer: the checksum changes, so every player must load the pack.
+  Flags are global, so any human can switch it on.
+- Event id block 880029001-880029099 is reserved for this pack (unused for now).
+
+Credits: arkhometha and the HPM team; HFM/GFM teams (chaotea/vic2-GFM).
+"""
+
+
+def changed(b):
+    return f"""# Changed base files
+
+| File | Copied from | Change |
+|---|---|---|
+| common/triggered_modifiers.txt | {b['label']}, {b['repo']} master (Dec 2026) | 9 `rtl_ck_*` blocks appended after the unchanged base content |
+
+New files: decisions/rtl_Cheats.txt, localisation/{b['loc']}, README.txt, CHANGED_FILES.md.
+
+To rebase onto a newer {b['label']}: copy the new base file and re-append everything from the
+`# Romanian Chronicle - Research & Population Pack` comment block down.
+"""
+
+
+def build(key, outroot):
+    b = BASES[key]
+    root = os.path.join(outroot, b["folder"])
+    shutil.rmtree(root, ignore_errors=True)
+    for sub in ("common", "decisions", "localisation"):
+        os.makedirs(os.path.join(root, sub))
+    base_tm = open(os.path.join(b["src"], "common/triggered_modifiers.txt"), "rb").read().decode("cp1252")
+    if not base_tm.endswith("\n"):
+        base_tm += "\n"
+    files = {
+        "common/triggered_modifiers.txt": base_tm + modifiers(b["tags"]),
+        "decisions/rtl_Cheats.txt": decisions(),
+        "localisation/" + b["loc"]: loc(b["tags"]),
+        "README.txt": readme(b),
+        "CHANGED_FILES.md": changed(b),
+    }
+    for rel, txt in files.items():
+        with open(os.path.join(root, rel), "wb") as f:
+            f.write(txt.encode("cp1252"))
+    mod = ('name = "Romanian Chronicle - Research & Population Pack (%s)"\n'
+           'path = "mod/%s"\n'
+           'dependencies = { "%s" }\n') % (b["label"], b["folder"], b["basename"])
+    with open(os.path.join(outroot, b["folder"] + ".mod"), "wb") as f:
+        f.write(mod.encode("cp1252"))
+
+
+if __name__ == "__main__":
+    out = sys.argv[1]
+    for k in BASES:
+        build(k, os.path.join(out, k))

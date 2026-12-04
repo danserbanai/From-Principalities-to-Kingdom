@@ -1,0 +1,149 @@
+# Romanian Chronicle - Research & Population Pack: opt-in decisions.
+# Human players only, before 1837. All flags are global, so any human
+# player (whatever tag) can switch the pack on for Romania.
+political_decisions = {
+
+    rtl_ck_enable_t1 = {
+        picture = starting_options
+        alert = no
+        potential = {
+            ai = no
+            NOT = { year = 1837 }
+            NOT = { has_global_flag = rtl_ck_t1 }
+            NOT = { has_global_flag = rtl_ck_t2 }
+            NOT = { has_global_flag = rtl_ck_t3 }
+        }
+        allow = {
+        }
+        effect = {
+            set_global_flag = rtl_ck_t1
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    rtl_ck_enable_t2 = {
+        picture = starting_options
+        alert = no
+        potential = {
+            ai = no
+            NOT = { year = 1837 }
+            NOT = { has_global_flag = rtl_ck_t1 }
+            NOT = { has_global_flag = rtl_ck_t2 }
+            NOT = { has_global_flag = rtl_ck_t3 }
+        }
+        allow = {
+        }
+        effect = {
+            set_global_flag = rtl_ck_t2
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    rtl_ck_enable_t3 = {
+        picture = starting_options
+        alert = no
+        potential = {
+            ai = no
+            NOT = { year = 1837 }
+            NOT = { has_global_flag = rtl_ck_t1 }
+            NOT = { has_global_flag = rtl_ck_t2 }
+            NOT = { has_global_flag = rtl_ck_t3 }
+        }
+        allow = {
+        }
+        effect = {
+            set_global_flag = rtl_ck_t3
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    rtl_ck_scope_human = {
+        picture = starting_options
+        alert = no
+        potential = {
+            ai = no
+            NOT = { year = 1837 }
+            OR = {
+                has_global_flag = rtl_ck_t1
+                has_global_flag = rtl_ck_t2
+                has_global_flag = rtl_ck_t3
+            }
+            NOT = { has_global_flag = rtl_ck_human_only }
+            NOT = { has_global_flag = rtl_ck_ai_only }
+        }
+        allow = {
+        }
+        effect = {
+            set_global_flag = rtl_ck_human_only
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    rtl_ck_scope_ai = {
+        picture = starting_options
+        alert = no
+        potential = {
+            ai = no
+            NOT = { year = 1837 }
+            OR = {
+                has_global_flag = rtl_ck_t1
+                has_global_flag = rtl_ck_t2
+                has_global_flag = rtl_ck_t3
+            }
+            NOT = { has_global_flag = rtl_ck_human_only }
+            NOT = { has_global_flag = rtl_ck_ai_only }
+        }
+        allow = {
+        }
+        effect = {
+            set_global_flag = rtl_ck_ai_only
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    rtl_ck_enable_assimilation = {
+        picture = starting_options
+        alert = no
+        potential = {
+            ai = no
+            NOT = { year = 1837 }
+            OR = {
+                has_global_flag = rtl_ck_t1
+                has_global_flag = rtl_ck_t2
+                has_global_flag = rtl_ck_t3
+            }
+            NOT = { has_global_flag = rtl_ck_assim }
+        }
+        allow = {
+        }
+        effect = {
+            set_global_flag = rtl_ck_assim
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+    rtl_ck_disable = {
+        picture = starting_options
+        alert = no
+        potential = {
+            ai = no
+            OR = {
+                has_global_flag = rtl_ck_t1
+                has_global_flag = rtl_ck_t2
+                has_global_flag = rtl_ck_t3
+            }
+        }
+        allow = {
+        }
+        effect = {
+            clr_global_flag = rtl_ck_t1
+            clr_global_flag = rtl_ck_t2
+            clr_global_flag = rtl_ck_t3
+            clr_global_flag = rtl_ck_human_only
+            clr_global_flag = rtl_ck_ai_only
+            clr_global_flag = rtl_ck_assim
+        }
+        ai_will_do = { factor = 0 }
+    }
+
+}

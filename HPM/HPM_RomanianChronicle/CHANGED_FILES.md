@@ -1,0 +1,13 @@
+
+
+## Event expansion: changed files of this submod (no base-mod file is overridden)
+- events/rtl_Chronicle.txt: 880020043 (1878 Congress of Berlin) - R2: needs is_vassal = no or the indep chain started; waits for 880025117 San Stefano until 1879.
+- events/rtl_Chronicle.txt: 880020081 (1916 war for Transylvania) - R1: needs war = yes and the Great War (in_great_war on us or an enemy).
+- events/rtl_Chronicle.txt: 880020082 (1917 Marasesti) - R1: needs war = yes.
+- events/rtl_Chains.txt: 880022600 (ww1 chain step 1, Turtucaia) - R1: needs war = yes and the Great War.
+- events/rtl_Chronicle.txt: 880020083 (1918 Great Union) - R3: needs Romania to own Cluj (654), Cernauti (662) or Chisinau (676).
+- events/rtl_Chronicle.txt: 880020084 (1919 Into Budapest, +3 infamy) - R3: needs war with the owner of Budapest (641); otherwise the new 880028004 "Neighbours in Turmoil" fires instead, without infamy.
+- events/rtl_Chronicle.txt: 880020085 (1920 Trianon) - R3: needs Romania to own Cluj (654).
+- decisions/rtl_Decisions.txt: rtl_dec_land_reform_1921 - R4: costs 12000 instead of 20000 if the King promised land (rtl_land_promise, row 880025218).
+- events/rtl_Extra.txt: 880024020-880024028 (borderland news extras) - R5: tags broadened from ROM to WAL/MOL/ROM.
+- New files: events/rtl_X_*.txt and localisation/*rtl_x_*.csv.

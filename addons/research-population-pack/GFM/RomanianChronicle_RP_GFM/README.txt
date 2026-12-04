@@ -1,0 +1,46 @@
+Romanian Chronicle - Research & Population Pack (GFM build)
+=====================================================================
+
+An optional cheat add-on. It gives Romania (WAL, MOL, ROM, URP) research and population
+bonuses, in three tiers. Nothing military. It does nothing until a human
+player opts in, and it works with or without the Romanian Chronicle itself.
+
+Target base: Greater Flavor Mod (https://github.com/chaotea/vic2-GFM, master as of Dec 2026).
+Use the other build for the other base. The two builds are NOT interchangeable.
+
+INSTALL
+1. Extract RomanianChronicle_RP_GFM/ and RomanianChronicle_RP_GFM.mod into "Victoria 2/mod/".
+2. Launch Greater Flavor Mod alone once (builds caches), then relaunch with both
+   Greater Flavor Mod and "Romanian Chronicle - Research & Population Pack (GFM)" ticked.
+3. Saves are shared with the base (no own user_dir: Documents/Paradox Interactive/Victoria II/GFM).
+
+HOW TO USE (before 1 Jan 1837, human players only)
+- Decisions "Romania Boost: Light / Medium / Strong" pick one tier.
+- Then optionally: "Human Romania Only" or "AI Romania Only".
+  Neither = Romania whoever plays it. Any human (any country) sees these, so
+  playing Austria you can still buff AI Romania.
+- Optional, off by default: "Add Faster Assimilation".
+- "Turn Off" is available at any time; re-enabling is only possible before 1837.
+- Bonuses appear (or drop) within a month, and follow the tag through
+  unification (WAL+MOL -> ROM, URP -> ROM).
+
+TIER VALUES
+                         Light    Medium   Strong
+research points/day      0        +0.5     +1.5
+research speed           +10%     +25%     +50%
+education efficiency     +10%     +25%     +50%
+population growth        +0.001   +0.002   +0.004
+immigrant attraction     +25%     +50%     +100%
+assimilation (opt-in)    +25%     +50%     +100%
+For scale: fully funded good health care is +0.004 growth; the Very Easy
+difficulty already gives the player +50% research and stacks with this pack.
+
+COMPATIBILITY
+- Overrides one base file: common/triggered_modifiers.txt (full copy of
+  GFM's file with rtl_ck_ blocks appended at the end). Any other mod that
+  overrides the same file conflicts; whichever loads last wins.
+- Multiplayer: the checksum changes, so every player must load the pack.
+  Flags are global, so any human can switch it on.
+- Event id block 880029001-880029099 is reserved for this pack (unused for now).
+
+Credits: arkhometha and the HPM team; HFM/GFM teams (chaotea/vic2-GFM).
