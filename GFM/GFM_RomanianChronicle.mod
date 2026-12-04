@@ -1,3 +1,3 @@
-name = "GFM - Romanian Chronicle 1836-1936"
+name = "From Principalities to Kingdom (GFM)"
 path = "mod/GFM_RomanianChronicle"
 dependencies = { "Greater Flavor Mod" }

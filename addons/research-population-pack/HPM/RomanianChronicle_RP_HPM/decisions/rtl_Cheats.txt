@@ -1,4 +1,4 @@
-# Romanian Chronicle - Research & Population Pack: opt-in decisions.
+# From Principalities to Kingdom - Research & Population: opt-in decisions.
 # Human players only, before 1837. All flags are global, so any human
 # player (whatever tag) can switch the pack on for Romania.
 political_decisions = {

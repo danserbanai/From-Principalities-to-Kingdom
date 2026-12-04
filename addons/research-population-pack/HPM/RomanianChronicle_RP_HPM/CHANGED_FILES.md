@@ -7,4 +7,4 @@
 New files: decisions/rtl_Cheats.txt, localisation/000_rtl_ck.csv, README.txt, INSTALL.txt, CHANGED_FILES.md.
 
 To rebase onto a newer HPM 0.4.6: copy the new base file and re-append everything from the
-`# Romanian Chronicle - Research & Population Pack` comment block down.
+`# From Principalities to Kingdom - Research & Population` comment block down.

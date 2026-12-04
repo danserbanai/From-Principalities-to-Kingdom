@@ -1,9 +1,9 @@
-Romanian Chronicle - Research & Population Pack (HPM 0.4.6 build)
+From Principalities to Kingdom - Research & Population (HPM build)
 =====================================================================
 
 An optional cheat add-on. It gives Romania (WAL, MOL, ROM) research and population
 bonuses, in three tiers. Nothing military. It does nothing until a human
-player opts in, and it works with or without the Romanian Chronicle itself.
+player opts in, and it works with or without From Principalities to Kingdom itself.
 
 Target base: Historical Project Mod 0.4.6 (https://github.com/arkhometha/Historical-Project-Mod, master as of Dec 2026).
 Use the other build for the other base. The two builds are NOT interchangeable.
@@ -11,7 +11,7 @@ Use the other build for the other base. The two builds are NOT interchangeable.
 INSTALL (step by step, with a load check: see INSTALL.txt)
 1. Extract RomanianChronicle_RP_HPM/ and RomanianChronicle_RP_HPM.mod into "Victoria 2/mod/".
 2. Launch Historical Project Mod 0.4.6 alone once (builds caches), then relaunch with both
-   Historical Project Mod 0.4.6 and "Romanian Chronicle - Research & Population Pack (HPM 0.4.6)" ticked.
+   Historical Project Mod 0.4.6 and "From Principalities to Kingdom - Research & Population (HPM)" ticked.
 3. Saves are shared with the base (no own user_dir: Documents/Paradox Interactive/Victoria II/HPM).
 
 HOW TO USE (before 1 Jan 1837, human players only)
@@ -57,6 +57,6 @@ COMPATIBILITY
   overrides the same file conflicts; whichever loads last wins.
 - Multiplayer: the checksum changes, so every player must load the pack.
   Flags are global, so any human can switch it on.
-- This pack adds no events. Ids 880029NNN belong to the Romanian Chronicle (owner-side events).
+- This pack adds no events. Ids 880029NNN belong to From Principalities to Kingdom (owner-side events).
 
 Credits: arkhometha and the HPM team; HFM/GFM teams (chaotea/vic2-GFM).

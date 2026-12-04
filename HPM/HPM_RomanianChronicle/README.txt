@@ -1,5 +1,6 @@
-HPM - Romanian Chronicle 1836-1936 (overlay submod)
-================================================================
+From Principalities to Kingdom - a Romanian Victoria 2 flavour mod (HPM build, overlay submod)
+Launcher name: "From Principalities to Kingdom (HPM)" (formerly "HPM - Romanian Chronicle 1836-1936")
+========================================================================
 Target: Historical Project Mod 0.4.6 (arkhometha/Historical-Project-Mod (master)), Victoria 2: Heart of Darkness 3.04.
 
 What it adds (521 events in all, of which 207 in the original release and the rest in the expansion below; 12 decisions + 1 option decision; no base file is overridden)
@@ -114,10 +115,10 @@ Not tested in game: event timing, AI choices and on-screen text were checked onl
    with events/ directly inside that folder. Windows "Extract All" adds an extra folder named after the zip; move the
    two items up out of it.
 2. In the launcher tick both the base mod and this submod. Start a NEW game.
-3. In the first days of 1836 a notice "Romanian Chronicle is loaded" appears for the human player, whatever the tag.
+3. In the first days of 1836 a notice "From Principalities to Kingdom is loaded" appears for the human player, whatever the tag.
    No notice means the submod is not loaded (see 1 and 2).
-4. The yearly events fire for Wallachia, Moldavia or Romania only. Do not take the decision "Disable the Romanian
-   Chronicle" (available before 1837).
+4. The yearly events fire for Wallachia, Moldavia or Romania only. Do not take the decision "Disable From
+   Principalities to Kingdom" (available before 1837).
 5. Console test: press ~ and type  event 880020001 WAL  (or  event 880025002 MOL ). If nothing shows, the files are
    not loaded; if raw keys like EVTNAME880020001 show, the localisation folder is missing.
 6. Logs: Documents/Paradox Interactive/Victoria II/logs/error.log (and the same under the base mod's user folder).

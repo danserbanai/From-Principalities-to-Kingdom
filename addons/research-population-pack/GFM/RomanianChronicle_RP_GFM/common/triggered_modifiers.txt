@@ -1426,7 +1426,7 @@ DVG_badboy_2 = {
 
 
 # ---------------------------------------------------------------
-# Romanian Chronicle - Research & Population Pack (rtl_ck_)
+# From Principalities to Kingdom - Research & Population (rtl_ck_)
 # Appended to the base file unchanged above. Off unless a human
 # player enables a tier with the rtl_ck_ decisions before 1837.
 # ---------------------------------------------------------------

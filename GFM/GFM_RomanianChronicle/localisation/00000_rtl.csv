@@ -570,5 +570,5 @@ EVTNAME880021189;The Great Depression (1929);;;;;;;;;;;;;x
 EVTDESC880021189;Grain prices collapse in 1929 and the world crisis reaches the Danube.;;;;;;;;;;;;;x
 EVTOPTA880021189;Austerity budgets;;;;;;;;;;;;;x
 EVTOPTB880021189;Protect the workers;;;;;;;;;;;;;x
-rtl_disable_chronicle_title;Disable the Romanian Chronicle;;;;;;;;;;;;;x
-rtl_disable_chronicle_desc;Switch off the 101 yearly Romanian history events of the Romanian Chronicle submod for this game. Only available before 1837.;;;;;;;;;;;;;x
+rtl_disable_chronicle_title;Disable From Principalities to Kingdom;;;;;;;;;;;;;x
+rtl_disable_chronicle_desc;Switch off the 101 yearly Romanian history events of the From Principalities to Kingdom submod (formerly Romanian Chronicle) for this game. Only available before 1837.;;;;;;;;;;;;;x

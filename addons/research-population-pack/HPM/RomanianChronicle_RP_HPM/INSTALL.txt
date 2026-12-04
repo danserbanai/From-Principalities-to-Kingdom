@@ -32,8 +32,8 @@ If it says anything else, open mod\RomanianChronicle_RP_HPM.mod and change the t
 dependencies = { "..." } to exactly the same name.
 
 4. LAUNCH
-Tick "Historical Project Mod 0.4.6" and "Romanian Chronicle - Research & Population Pack (HPM 0.4.6)"
-in the launcher (plus the Romanian Chronicle if you use it). If a tick doesn't stay,
+Tick "Historical Project Mod 0.4.6" and "From Principalities to Kingdom - Research & Population (HPM)"
+in the launcher (plus From Principalities to Kingdom if you use it). If a tick doesn't stay,
 click it again (known launcher quirk). Start a NEW game (1 January 1836).
 
 5. LOAD CHECK (takes ten seconds)

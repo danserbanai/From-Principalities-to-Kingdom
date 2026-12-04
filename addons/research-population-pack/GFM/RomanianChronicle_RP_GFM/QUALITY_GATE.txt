@@ -1,9 +1,6 @@
-Victoria 2 quality gate: /home/user/build/out3/GFM/RomanianChronicle_RP_GFM
-
-== MINOR (1) ==
-  [OPT-HINT] common/triggered_modifiers.txt:649  mentions 'bankrupt' but no 'bankruptcy_events_disabled' gating anywhere in the mod
+Victoria 2 quality gate: addons/research-population-pack/GFM/RomanianChronicle_RP_GFM
 
 == INFO (1) ==
   [OVR-FILE] common/triggered_modifiers.txt  overrides base file (whole-file replacement)
 
-GATE VERDICT: PASS  (BLOCKER 0, MAJOR 0, MINOR 1, INFO 1)
+GATE VERDICT: PASS  (BLOCKER 0, MAJOR 0, MINOR 0, INFO 1)

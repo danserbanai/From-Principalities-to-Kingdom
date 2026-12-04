@@ -1,10 +1,10 @@
-"""Generate the Romanian Chronicle Research & Population Pack for HPM and GFM."""
+"""Generate the From Principalities to Kingdom Research & Population add-on for HPM and GFM."""
 import os, shutil, sys
 
 BASES = {
     "HPM": dict(src="/tmp/bases/Historical-Project-Mod/HPM", folder="RomanianChronicle_RP_HPM",
                 tags=["WAL", "MOL", "ROM"], loc="000_rtl_ck.csv", basename="Historical Project Mod 0.4.6",
-                label="HPM 0.4.6", user_dir="HPM", repo="https://github.com/arkhometha/Historical-Project-Mod"),
+                label="HPM", user_dir="HPM", repo="https://github.com/arkhometha/Historical-Project-Mod"),
     "GFM": dict(src="/tmp/bases/vic2-GFM/GFM", folder="RomanianChronicle_RP_GFM",
                 tags=["WAL", "MOL", "ROM", "URP"], loc="00000_rtl_ck.csv", basename="Greater Flavor Mod",
                 label="GFM", user_dir="GFM", repo="https://github.com/chaotea/vic2-GFM"),
@@ -34,7 +34,7 @@ def num(v):
 def modifiers(tags):
     tagline = "        OR = { " + " ".join("tag = %s" % t for t in tags) + " }"
     out = ["", "", "# ---------------------------------------------------------------",
-           "# Romanian Chronicle - Research & Population Pack (rtl_ck_)",
+           "# From Principalities to Kingdom - Research & Population (rtl_ck_)",
            "# Appended to the base file unchanged above. Off unless a human",
            "# player enables a tier with the rtl_ck_ decisions before 1837.",
            "# ---------------------------------------------------------------", ""]
@@ -84,7 +84,7 @@ NO_SCOPE = ["NOT = { has_global_flag = rtl_ck_human_only }", "NOT = { has_global
 
 
 def decisions():
-    d = ["# Romanian Chronicle - Research & Population Pack: opt-in decisions.",
+    d = ["# From Principalities to Kingdom - Research & Population: opt-in decisions.",
          "# Human players only, before 1837. All flags are global, so any human",
          "# player (whatever tag) can switch the pack on for Romania.",
          "political_decisions = {", ""]
@@ -112,7 +112,7 @@ def loc(tags):
         rows += [
             ("rtl_ck_enable_t%d_title" % t, "Romania Boost: %s" % name),
             ("rtl_ck_enable_t%d_desc" % t,
-             "Optional cheat for %s, from the Romanian Chronicle Research & Population Pack. "
+             "Optional cheat for %s, from the Research & Population add-on of From Principalities to Kingdom. "
              "Gives %s+%d%% research speed, +%d%% education efficiency, +%s population growth and +%d%% immigrant attraction.%s "
              "By default it applies whoever plays Romania, and you can narrow that next. Only one tier can be active.\\n\\n"
              "The bonus is a monthly triggered modifier: it switches on at Romania's next monthly check (up to one month), "
@@ -145,12 +145,12 @@ def loc(tags):
 
 def readme(b):
     tags = ", ".join(b["tags"])
-    return f"""Romanian Chronicle - Research & Population Pack ({b['label']} build)
+    return f"""From Principalities to Kingdom - Research & Population ({b['label']} build)
 =====================================================================
 
 An optional cheat add-on. It gives Romania ({tags}) research and population
 bonuses, in three tiers. Nothing military. It does nothing until a human
-player opts in, and it works with or without the Romanian Chronicle itself.
+player opts in, and it works with or without From Principalities to Kingdom itself.
 
 Target base: {b['basename']} ({b['repo']}, master as of Dec 2026).
 Use the other build for the other base. The two builds are NOT interchangeable.
@@ -158,7 +158,7 @@ Use the other build for the other base. The two builds are NOT interchangeable.
 INSTALL (step by step, with a load check: see INSTALL.txt)
 1. Extract {b['folder']}/ and {b['folder']}.mod into "Victoria 2/mod/".
 2. Launch {b['basename']} alone once (builds caches), then relaunch with both
-   {b['basename']} and "Romanian Chronicle - Research & Population Pack ({b['label']})" ticked.
+   {b['basename']} and "From Principalities to Kingdom - Research & Population ({b['label']})" ticked.
 3. Saves are shared with the base (no own user_dir: Documents/Paradox Interactive/Victoria II/{b['user_dir']}).
 
 HOW TO USE (before 1 Jan 1837, human players only)
@@ -204,7 +204,7 @@ COMPATIBILITY
   overrides the same file conflicts; whichever loads last wins.
 - Multiplayer: the checksum changes, so every player must load the pack.
   Flags are global, so any human can switch it on.
-- This pack adds no events. Ids 880029NNN belong to the Romanian Chronicle (owner-side events).
+- This pack adds no events. Ids 880029NNN belong to From Principalities to Kingdom (owner-side events).
 
 Credits: arkhometha and the HPM team; HFM/GFM teams (chaotea/vic2-GFM).
 """
@@ -247,8 +247,8 @@ If it says anything else, open mod\\{b['folder']}.mod and change the text inside
 dependencies = {{ "..." }} to exactly the same name.
 
 4. LAUNCH
-Tick "{b['basename']}" and "Romanian Chronicle - Research & Population Pack ({b['label']})"
-in the launcher (plus the Romanian Chronicle if you use it). If a tick doesn't stay,
+Tick "{b['basename']}" and "From Principalities to Kingdom - Research & Population ({b['label']})"
+in the launcher (plus From Principalities to Kingdom if you use it). If a tick doesn't stay,
 click it again (known launcher quirk). Start a NEW game (1 January 1836).
 
 5. LOAD CHECK (takes ten seconds)
@@ -276,7 +276,7 @@ def changed(b):
 New files: decisions/rtl_Cheats.txt, localisation/{b['loc']}, README.txt, INSTALL.txt, CHANGED_FILES.md.
 
 To rebase onto a newer {b['label']}: copy the new base file and re-append everything from the
-`# Romanian Chronicle - Research & Population Pack` comment block down.
+`# From Principalities to Kingdom - Research & Population` comment block down.
 """
 
 
@@ -300,7 +300,7 @@ def build(key, outroot):
     for rel, txt in files.items():
         with open(os.path.join(root, rel), "wb") as f:
             f.write(txt.encode("cp1252"))
-    mod = ('name = "Romanian Chronicle - Research & Population Pack (%s)"\n'
+    mod = ('name = "From Principalities to Kingdom - Research & Population (%s)"\n'
            'path = "mod/%s"\n'
            'dependencies = { "%s" }\n') % (b["label"], b["folder"], b["basename"])
     with open(os.path.join(outroot, b["folder"] + ".mod"), "wb") as f:
