@@ -4,7 +4,7 @@ political_decisions = {
 		picture = government_decisions
 		potential = {
 			ai = no
-			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			OR = { tag = WAL tag = MOL tag = ROM }
 			NOT = { year = 1837 }
 			NOT = { has_global_flag = rtl_chronicle_disabled }
 		}

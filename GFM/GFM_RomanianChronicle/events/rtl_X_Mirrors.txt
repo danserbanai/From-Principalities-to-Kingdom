@@ -12,7 +12,6 @@ country_event = {
 	trigger = {
 		tag = WAL
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		year = 1883
 		NOT = { year = 1886 }
 		has_global_flag = rtl_fp_braila
@@ -52,7 +51,6 @@ country_event = {
 	trigger = {
 		tag = MOL
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		year = 1883
 		NOT = { year = 1886 }
 		has_global_flag = rtl_fp_galati
@@ -92,7 +90,6 @@ country_event = {
 	trigger = {
 		tag = WAL
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		year = 1888
 		NOT = { year = 1891 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
@@ -138,7 +135,6 @@ country_event = {
 	trigger = {
 		tag = MOL
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		year = 1888
 		NOT = { year = 1891 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
@@ -184,7 +180,6 @@ country_event = {
 	trigger = {
 		tag = WAL
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		year = 1889
 		NOT = { year = 1892 }
 		has_global_flag = rtl_nx_143_alt
@@ -227,7 +222,6 @@ country_event = {
 	trigger = {
 		tag = MOL
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		year = 1889
 		NOT = { year = 1892 }
 		has_global_flag = rtl_nx_143_alt

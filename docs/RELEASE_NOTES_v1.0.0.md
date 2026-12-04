@@ -26,7 +26,8 @@ It covers Wallachia, Moldavia, the United Principalities and Romania from 1836 t
 
 ## Requirements
 - Victoria 2: Heart of Darkness 3.04
-- HPM 0.4.6 or GFM, installed in the game's `mod` folder
+- HPM 0.4.6, or the current GFM (Historical-Expansion-Mod, December 2026), installed in the game's `mod` folder
+- GFM build: when GFM has already told a Romanian story itself (1848, Balta Liman, the Cuza years, 1866), a short chronicle note replaces the matching yearly event, so nothing shows twice
 
 ## Install (full guide: [INSTALL.md](https://github.com/danserbanai/From-Principalities-to-Kingdom/blob/main/INSTALL.md))
 1. Unzip into the game install folder's `mod\`, for example `...\steamapps\common\Victoria 2\mod\`. Do not use Documents.

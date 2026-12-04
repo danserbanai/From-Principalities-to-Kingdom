@@ -5,7 +5,7 @@ political_decisions = {
 	rtl_dec_secularise_monasteries = {
 		picture = bulgarian_orthodox_church
 		potential = {
-			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			OR = { tag = WAL tag = MOL tag = ROM }
 			year = 1863
 			NOT = { year = 1875 }
 			NOT = { has_global_flag = rtl_dec_secularise_monasteries }
@@ -34,7 +34,7 @@ political_decisions = {
 	rtl_dec_rural_law_1864 = {
 		picture = alexander_emancipating
 		potential = {
-			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			OR = { tag = WAL tag = MOL tag = ROM }
 			year = 1864
 			NOT = { year = 1880 }
 			NOT = { has_global_flag = rtl_dec_rural_law_1864 }
@@ -71,7 +71,7 @@ political_decisions = {
 	rtl_dec_primary_schools_1864 = {
 		picture = indoctrinal_education
 		potential = {
-			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			OR = { tag = WAL tag = MOL tag = ROM }
 			year = 1864
 			NOT = { year = 1900 }
 			NOT = { has_global_flag = rtl_dec_primary_schools_1864 }
@@ -101,7 +101,7 @@ political_decisions = {
 	rtl_dec_universities = {
 		picture = suezcanalcompany
 		potential = {
-			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			OR = { tag = WAL tag = MOL tag = ROM }
 			year = 1860
 			NOT = { year = 1880 }
 			NOT = { has_global_flag = rtl_dec_universities }
@@ -134,7 +134,7 @@ political_decisions = {
 	rtl_dec_romanian_academy = {
 		picture = belgrade_view
 		potential = {
-			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			OR = { tag = WAL tag = MOL tag = ROM }
 			year = 1866
 			NOT = { year = 1890 }
 			NOT = { has_global_flag = rtl_dec_romanian_academy }
@@ -165,7 +165,7 @@ political_decisions = {
 	rtl_dec_adopt_leu = {
 		picture = golden_law
 		potential = {
-			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			OR = { tag = WAL tag = MOL tag = ROM }
 			year = 1867
 			NOT = { year = 1890 }
 			NOT = { has_global_flag = rtl_dec_adopt_leu }
@@ -197,7 +197,7 @@ political_decisions = {
 	rtl_dec_national_bank = {
 		picture = institute_central_bank
 		potential = {
-			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			OR = { tag = WAL tag = MOL tag = ROM }
 			year = 1880
 			NOT = { year = 1900 }
 			NOT = { has_global_flag = rtl_dec_national_bank }
@@ -230,7 +230,7 @@ political_decisions = {
 	rtl_dec_state_railways = {
 		picture = whistlestop_tour
 		potential = {
-			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			OR = { tag = WAL tag = MOL tag = ROM }
 			year = 1880
 			NOT = { year = 1900 }
 			NOT = { has_global_flag = rtl_dec_state_railways }
@@ -264,7 +264,7 @@ political_decisions = {
 	rtl_dec_cernavoda_bridge = {
 		picture = build_gotthard_tunnel
 		potential = {
-			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			OR = { tag = WAL tag = MOL tag = ROM }
 			year = 1890
 			NOT = { year = 1905 }
 			NOT = { has_global_flag = rtl_dec_cernavoda_bridge }
@@ -298,7 +298,7 @@ political_decisions = {
 	rtl_dec_port_of_constanta = {
 		picture = fiume_port
 		potential = {
-			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			OR = { tag = WAL tag = MOL tag = ROM }
 			year = 1896
 			NOT = { year = 1912 }
 			NOT = { has_global_flag = rtl_dec_port_of_constanta }
@@ -331,7 +331,7 @@ political_decisions = {
 	rtl_dec_haret_school_reform = {
 		picture = preacher
 		potential = {
-			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			OR = { tag = WAL tag = MOL tag = ROM }
 			year = 1897
 			NOT = { year = 1912 }
 			NOT = { has_global_flag = rtl_dec_haret_school_reform }
@@ -366,7 +366,7 @@ political_decisions = {
 	rtl_dec_land_reform_1921 = {
 		picture = immigrants_arriving
 		potential = {
-			OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+			OR = { tag = WAL tag = MOL tag = ROM }
 			year = 1921
 			NOT = { year = 1935 }
 			NOT = { has_global_flag = rtl_dec_land_reform_1921 }

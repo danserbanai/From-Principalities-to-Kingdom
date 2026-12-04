@@ -1,9 +1,9 @@
 From Principalities to Kingdom - a Romanian Victoria 2 flavour mod (GFM build, overlay submod)
 Launcher name: "From Principalities to Kingdom (GFM)" (formerly "GFM - Romanian Chronicle 1836-1936")
 ========================================================================
-Target: Greater Flavor Mod (chaotea/vic2-GFM (master, Dec 2022)), Victoria 2: Heart of Darkness 3.04.
+Target: Greater Flavor Mod (Historical-Expansion-Mod/Greater-Flavor-Mod, December 2026), Victoria 2: Heart of Darkness 3.04.
 
-What it adds (521 events in all, of which 207 in the original release and the rest in the expansion below; 12 decisions + 1 option decision; no base file is overridden)
+What it adds (527 events in all, of which 207 in the original release and the rest in the expansion below; 12 decisions + 1 option decision; no base file is overridden)
 1. Yearly chronicle - events/rtl_Chronicle.txt, 101 events, ids 880020001-880020101
    (id = 880020000 + year - 1835). One event per year 1836-1936 for Wallachia (WAL), Moldavia (MOL) or
    Romania (ROM or URP). Each fires once, within five years of its date, for whichever Romanian state exists.
@@ -122,6 +122,15 @@ Not tested in game: event timing, AI choices and on-screen text were checked onl
 5. Console test: press ~ and type  event 880020001 WAL  (or  event 880025002 MOL ). If nothing shows, the files are
    not loaded; if raw keys like EVTNAME880020001 show, the localisation folder is missing.
 6. Logs: Documents/Paradox Interactive/Victoria II/logs/error.log (and the same under the base mod's user folder).
-GFM: every ROM trigger also accepts URP. GFM's own Romania content (FlavourMod_Romania: the 1848 revolution,
-Balta Liman, the Great Fire, Cuza's reforms decision, Become Romania) is left untouched; the expansion adds no
-event about the same moment, and its effects do not repeat those of GFM's decisions.
+
+=== GFM COMPATIBILITY (current GFM: Historical-Expansion-Mod/Greater-Flavor-Mod, December 2026) ===
+- Current GFM has no URP tag: the union goes straight to ROM (GFM event 97513). All URP tests were removed;
+  where this README says "ROM or URP", read ROM.
+- GFM tells several Romanian stories itself (events and decisions FlavourMod_Romania). So that they do not show
+  twice, the yearly events for 1848, 1849, 1858, 1859, 1864 and 1866 check GFM's flags (wallachian_revolution,
+  moldavia_revolution, convention_of_balta_liman, pressuring_ottomans/unionist_momentum, cuza_romania,
+  ioan_cuzas_reforms, carol_i). If GFM's story has happened, a short chronicle note (events/rtl_GFM_Compat.txt,
+  880028113-880028131) fires instead, with the same options and flags; otherwise the original event fires from the
+  following year. The 1848 chains do not start after GFM's own revolution, and the last step of the Cuza chain
+  is skipped once GFM has toppled Cuza.
+- Localisation files are named 0000000_* so they load before GFM's lowest file (000000_*).

@@ -93,7 +93,7 @@ The full year-by-year list, with sources, is in `HPM/HPM_RomanianChronicle/TIMEL
 - **Victoria 2: Heart of Darkness 3.04**
 - **One base mod:**
   - **Historical Project Mod 0.4.6** (HPM) → use the HPM build
-  - **Greater Flavor Mod** (GFM) → use the GFM build
+  - **Greater Flavor Mod** (GFM), current version from December 2026 → use the GFM build
 
   The two builds are not interchangeable.
 
@@ -119,7 +119,7 @@ Each package folder has its own `README.txt`, `CHANGED_FILES.md` and `QUALITY_GA
 
 ## Compatibility
 - **Overlay submod.** It overrides no base-mod file. Folder names, flags (`rtl_*`) and event ids (`8800xxxxx`) are unchanged from the Romanian Chronicle, so old installs upgrade in place.
-- **GFM.** GFM's own Romania content is left untouched, and the mod adds nothing that repeats it. That content covers the 1848 revolution, Balta Liman, Cuza's reforms and Become Romania. In GFM, every Romania trigger also accepts the United Principalities tag (URP).
+- **GFM.** Built for the current GFM ([Historical-Expansion-Mod/Greater-Flavor-Mod](https://github.com/Historical-Expansion-Mod/Greater-Flavor-Mod), December 2026). GFM tells some Romanian stories itself: 1848, Balta Liman, Vogoride's election, Cuza's double election, Cuza's reforms and the fall of Cuza in 1866. The GFM build reads GFM's own flags, so when GFM has told one of those stories, a short chronicle note replaces the matching yearly event and the 1848 chains stay silent. Nothing shows twice. GFM's Romania decisions (Islaz, Roma emancipation, Cuza's reforms, Become Romania) are untouched.
 - **The add-on** overrides `common/triggered_modifiers.txt`: a full copy of the base file with `rtl_ck_` blocks appended. Any other mod that overrides the same file will conflict with it.
 - **Multiplayer:** every player must load the same packages.
 - **Saves:** start a new game. Old saves load, but events whose date has passed will not fire.

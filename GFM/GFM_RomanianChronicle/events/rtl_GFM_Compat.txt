@@ -1,0 +1,221 @@
+# From Principalities to Kingdom - GFM compatibility variants. When GFM's own Romania story has fired
+# (FlavourMod_Romania), these replace the matching yearly event with a short chronicle note; options and flags
+# are the same as the original event, so every follow-up still works.
+
+country_event = {
+	id = 880028113
+	title = "EVTNAME880028113"
+	desc = "EVTDESC880028113"
+	picture = "french_revolution_1848"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1848
+		NOT = { year = 1853 }
+		NOT = { has_global_flag = rtl_1848_done }
+		OR = { has_global_flag = wallachian_revolution MOL = { has_country_flag = moldavia_revolution } }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880028113"
+		set_global_flag = rtl_1848_done
+		set_global_flag = rtl_1848_a
+		add_country_modifier = { name = begin_revolution duration = 365 }
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 2 }
+		plurality = 3
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880028113"
+		set_global_flag = rtl_1848_done
+		set_global_flag = rtl_1848_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 2 }
+		prestige = 2
+		ai_chance = { factor = 25 }
+	}
+}
+
+country_event = {
+	id = 880028114
+	title = "EVTNAME880028114"
+	desc = "EVTDESC880028114"
+	picture = "treaty_of_paris_1856"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1849
+		NOT = { year = 1854 }
+		NOT = { has_global_flag = rtl_1849_done }
+		OR = { WAL = { has_country_flag = convention_of_balta_liman } ROM = { has_country_flag = convention_of_balta_liman } }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880028114"
+		set_global_flag = rtl_1849_done
+		set_global_flag = rtl_1849_a
+		prestige = 1
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880028114"
+		set_global_flag = rtl_1849_done
+		set_global_flag = rtl_1849_b
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		ai_chance = { factor = 25 }
+	}
+}
+
+country_event = {
+	id = 880028123
+	title = "EVTNAME880028123"
+	desc = "EVTDESC880028123"
+	picture = "treaty_of_paris_1856"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1858
+		NOT = { year = 1863 }
+		NOT = { has_global_flag = rtl_1858_done }
+		OR = { MOL = { OR = { has_country_flag = pressuring_ottomans has_country_flag = unionist_momentum } } ROM = { OR = { has_country_flag = pressuring_ottomans has_country_flag = unionist_momentum } } }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880028123"
+		set_global_flag = rtl_1858_done
+		set_global_flag = rtl_1858_a
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		research_points = 100
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880028123"
+		set_global_flag = rtl_1858_done
+		set_global_flag = rtl_1858_b
+		prestige = 2
+		ai_chance = { factor = 25 }
+	}
+}
+
+country_event = {
+	id = 880028124
+	title = "EVTNAME880028124"
+	desc = "EVTDESC880028124"
+	picture = "election"
+
+	trigger = {
+		OR = { tag = WAL tag = MOL tag = ROM }
+		year = 1859
+		NOT = { year = 1864 }
+		NOT = { has_global_flag = rtl_1859_done }
+		OR = { ROM = { has_country_flag = cuza_romania } WAL = { has_country_flag = cuza_romania } MOL = { has_country_flag = cuza_romania } }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880028124"
+		set_global_flag = rtl_1859_done
+		set_global_flag = rtl_1859_a
+		prestige = 5
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 2 }
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880028124"
+		set_global_flag = rtl_1859_done
+		set_global_flag = rtl_1859_b
+		prestige = 2
+		ai_chance = { factor = 25 }
+	}
+}
+
+country_event = {
+	id = 880028129
+	title = "EVTNAME880028129"
+	desc = "EVTDESC880028129"
+	picture = "deliberation"
+
+	trigger = {
+		OR = { tag = ROM }
+		year = 1864
+		NOT = { year = 1869 }
+		NOT = { has_global_flag = rtl_1864_done }
+		NOT = { has_global_flag = rtl_1864_alt }
+		has_global_flag = ioan_cuzas_reforms
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880028129"
+		set_global_flag = rtl_1864_done
+		set_global_flag = rtl_1864_a
+		add_country_modifier = { name = educational_reform duration = 1095 }
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -2 }
+		plurality = 1
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880028129"
+		set_global_flag = rtl_1864_done
+		set_global_flag = rtl_1864_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
+		prestige = 1
+		ai_chance = { factor = 25 }
+	}
+}
+
+country_event = {
+	id = 880028131
+	title = "EVTNAME880028131"
+	desc = "EVTDESC880028131"
+	picture = "regency"
+
+	trigger = {
+		OR = { tag = ROM }
+		year = 1866
+		NOT = { year = 1871 }
+		NOT = { has_global_flag = rtl_1866_done }
+		ROM = { has_country_flag = carol_i }
+		NOT = { has_global_flag = rtl_chronicle_disabled }
+	}
+
+	mean_time_to_happen = { months = 4 }
+	fire_only_once = yes
+
+	option = {
+		name = "EVTOPTA880028131"
+		set_global_flag = rtl_1866_done
+		set_global_flag = rtl_1866_a
+		prestige = 5
+		plurality = 2
+		ai_chance = { factor = 75 }
+	}
+	option = {
+		name = "EVTOPTB880028131"
+		set_global_flag = rtl_1866_done
+		set_global_flag = rtl_1866_b
+		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
+		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
+		ai_chance = { factor = 25 }
+	}
+}

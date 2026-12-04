@@ -13,7 +13,6 @@ country_event = {
 		year = 1863
 		NOT = { year = 1868 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1863_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -52,7 +51,6 @@ country_event = {
 		year = 1863
 		NOT = { year = 1868 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1863_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -91,7 +89,6 @@ country_event = {
 		year = 1864
 		NOT = { year = 1869 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1864_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -130,7 +127,6 @@ country_event = {
 		year = 1864
 		NOT = { year = 1869 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1864_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -169,7 +165,6 @@ country_event = {
 		year = 1865
 		NOT = { year = 1870 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1865_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -206,7 +201,6 @@ country_event = {
 		year = 1869
 		NOT = { year = 1874 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1869_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -243,7 +237,6 @@ country_event = {
 		year = 1870
 		NOT = { year = 1875 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1870_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -281,7 +274,6 @@ country_event = {
 		year = 1872
 		NOT = { year = 1877 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1872_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -318,7 +310,6 @@ country_event = {
 		year = 1874
 		NOT = { year = 1879 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1874_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -355,7 +346,6 @@ country_event = {
 		year = 1874
 		NOT = { year = 1879 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1874_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -392,7 +382,6 @@ country_event = {
 		year = 1880
 		NOT = { year = 1885 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1880_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -428,7 +417,6 @@ country_event = {
 		year = 1880
 		NOT = { year = 1885 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1880_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -464,7 +452,6 @@ country_event = {
 		year = 1882
 		NOT = { year = 1887 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1882_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -500,7 +487,6 @@ country_event = {
 		year = 1884
 		NOT = { year = 1889 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1884_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -536,7 +522,6 @@ country_event = {
 		year = 1884
 		NOT = { year = 1889 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1884_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -572,7 +557,6 @@ country_event = {
 		year = 1886
 		NOT = { year = 1891 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1886_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -609,7 +593,6 @@ country_event = {
 		year = 1887
 		NOT = { year = 1892 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1887_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -645,7 +628,6 @@ country_event = {
 		year = 1888
 		NOT = { year = 1893 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1888_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -682,7 +664,6 @@ country_event = {
 		year = 1889
 		NOT = { year = 1894 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1889_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -719,7 +700,6 @@ country_event = {
 		year = 1890
 		NOT = { year = 1895 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1890_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -756,7 +736,6 @@ country_event = {
 		year = 1890
 		NOT = { year = 1895 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1890_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -793,7 +772,6 @@ country_event = {
 		year = 1893
 		NOT = { year = 1898 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1893_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -830,7 +808,6 @@ country_event = {
 		year = 1893
 		NOT = { year = 1898 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1893_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -867,7 +844,6 @@ country_event = {
 		year = 1894
 		NOT = { year = 1899 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1894_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -904,7 +880,6 @@ country_event = {
 		year = 1896
 		NOT = { year = 1901 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1896_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -941,7 +916,6 @@ country_event = {
 		year = 1897
 		NOT = { year = 1902 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1897_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -977,7 +951,6 @@ country_event = {
 		year = 1897
 		NOT = { year = 1902 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1897_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1013,7 +986,6 @@ country_event = {
 		year = 1899
 		NOT = { year = 1904 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1899_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1051,7 +1023,6 @@ country_event = {
 		year = 1899
 		NOT = { year = 1904 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1899_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1089,7 +1060,6 @@ country_event = {
 		year = 1900
 		NOT = { year = 1905 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1900_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1125,7 +1095,6 @@ country_event = {
 		year = 1900
 		NOT = { year = 1905 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1900_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1162,7 +1131,6 @@ country_event = {
 		year = 1903
 		NOT = { year = 1908 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1903_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1199,7 +1167,6 @@ country_event = {
 		year = 1903
 		NOT = { year = 1908 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1903_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1236,7 +1203,6 @@ country_event = {
 		year = 1904
 		NOT = { year = 1909 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1904_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1274,7 +1240,6 @@ country_event = {
 		year = 1907
 		NOT = { year = 1912 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1907_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1314,7 +1279,6 @@ country_event = {
 		year = 1907
 		NOT = { year = 1912 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1907_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1354,7 +1318,6 @@ country_event = {
 		year = 1908
 		NOT = { year = 1913 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1908_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1390,7 +1353,6 @@ country_event = {
 		year = 1908
 		NOT = { year = 1913 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1908_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1426,7 +1388,6 @@ country_event = {
 		year = 1910
 		NOT = { year = 1915 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1910_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1462,7 +1423,6 @@ country_event = {
 		year = 1910
 		NOT = { year = 1915 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1910_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1498,7 +1458,6 @@ country_event = {
 		year = 1929
 		NOT = { year = 1934 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1929_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1537,7 +1496,6 @@ country_event = {
 		year = 1929
 		NOT = { year = 1934 }
 		NOT = { exists = ROM }
-		NOT = { exists = URP }
 		NOT = { has_global_flag = rtl_1929_done }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}

@@ -10,7 +10,7 @@ country_event = {
 	picture = "senate_debate"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1862
 		NOT = { year = 1868 }
 		NOT = { has_global_flag = rtl_nx_077_done }
@@ -52,7 +52,7 @@ country_event = {
 	picture = "deliberation"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1862
 		NOT = { year = 1865 }
 		NOT = { has_global_flag = rtl_nx_078_done }
@@ -90,7 +90,7 @@ country_event = {
 	picture = "january_uprising"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1863
 		NOT = { year = 1866 }
 		NOT = { has_global_flag = rtl_nx_079_done }
@@ -126,7 +126,7 @@ country_event = {
 	picture = "banquet"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1863
 		NOT = { year = 1866 }
 		NOT = { has_global_flag = rtl_nx_080_done }
@@ -161,7 +161,7 @@ country_event = {
 	picture = "orthodox_priests"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1864
 		NOT = { year = 1870 }
 		NOT = { has_global_flag = rtl_nx_082_done }
@@ -199,7 +199,7 @@ country_event = {
 	picture = "streetriot"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1865
 		NOT = { year = 1866 }
 		NOT = { has_global_flag = rtl_nx_083_done }
@@ -236,7 +236,7 @@ country_event = {
 	picture = "deliberation"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1865
 		NOT = { year = 1868 }
 		NOT = { has_global_flag = rtl_nx_085_done }
@@ -271,7 +271,7 @@ country_event = {
 	picture = "streetriot"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1866
 		NOT = { year = 1868 }
 		NOT = { has_global_flag = rtl_nx_086_done }
@@ -313,7 +313,7 @@ country_event = {
 	picture = "streetriot"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1866
 		NOT = { year = 1869 }
 		NOT = { has_global_flag = rtl_nx_087_done }
@@ -354,7 +354,7 @@ country_event = {
 	picture = "deputation_to_milos"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1866
 		NOT = { year = 1869 }
 		NOT = { has_global_flag = rtl_nx_088_done }
@@ -391,7 +391,7 @@ country_event = {
 	picture = "abolitionist_pamphlets"
 
 	trigger = {
-		OR = { tag = MOL tag = ROM tag = URP }
+		OR = { tag = MOL tag = ROM }
 		year = 1867
 		NOT = { year = 1870 }
 		NOT = { has_global_flag = rtl_nx_089_done }
@@ -426,7 +426,7 @@ country_event = {
 	picture = "deliberation"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1867
 		NOT = { year = 1870 }
 		NOT = { has_global_flag = rtl_nx_090_done }
@@ -465,7 +465,7 @@ country_event = {
 	picture = "messina_earthquake"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1868
 		NOT = { year = 1871 }
 		NOT = { has_global_flag = rtl_nx_092_done }
@@ -499,7 +499,7 @@ country_event = {
 	picture = "failed_revolution"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1868
 		NOT = { year = 1871 }
 		NOT = { has_global_flag = rtl_nx_093_done }
@@ -534,7 +534,7 @@ country_event = {
 	picture = "conscription_marching"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1868
 		NOT = { year = 1871 }
 		NOT = { has_global_flag = rtl_nx_094_done }
@@ -569,7 +569,7 @@ country_event = {
 	picture = "banquet"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1869
 		NOT = { year = 1872 }
 		NOT = { has_global_flag = rtl_nx_095_done }
@@ -604,7 +604,7 @@ country_event = {
 	picture = "streetriot"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1870
 		NOT = { year = 1873 }
 		NOT = { has_global_flag = rtl_nx_097_done }
@@ -640,7 +640,7 @@ country_event = {
 	picture = "banquet"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1870
 		NOT = { year = 1873 }
 		NOT = { has_global_flag = rtl_nx_098_done }
@@ -674,7 +674,7 @@ country_event = {
 	picture = "glasgow_bridge"
 
 	trigger = {
-		OR = { tag = WAL tag = ROM tag = URP }
+		OR = { tag = WAL tag = ROM }
 		year = 1871
 		NOT = { year = 1874 }
 		NOT = { has_global_flag = rtl_nx_100_done }
@@ -709,7 +709,7 @@ country_event = {
 	picture = "streetriot"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1872
 		NOT = { year = 1875 }
 		NOT = { has_global_flag = rtl_nx_102_done }
@@ -747,7 +747,7 @@ country_event = {
 	picture = "orthodox_priests"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1872
 		NOT = { year = 1875 }
 		NOT = { has_global_flag = rtl_nx_103_done }
@@ -783,7 +783,7 @@ country_event = {
 	picture = "stock_crash"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1873
 		NOT = { year = 1876 }
 		NOT = { has_global_flag = rtl_nx_105_done }
@@ -817,7 +817,7 @@ country_event = {
 	picture = "famine"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1874
 		NOT = { year = 1877 }
 		NOT = { has_global_flag = rtl_nx_106_done }
@@ -853,7 +853,7 @@ country_event = {
 	picture = "bosnia_issue"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1875
 		NOT = { year = 1878 }
 		NOT = { has_global_flag = rtl_nx_108_done }
@@ -891,7 +891,7 @@ country_event = {
 	picture = "deliberation"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1875
 		NOT = { year = 1878 }
 		NOT = { has_global_flag = rtl_nx_109_done }
@@ -928,7 +928,7 @@ country_event = {
 	picture = "banquet"
 
 	trigger = {
-		OR = { tag = MOL tag = ROM tag = URP }
+		OR = { tag = MOL tag = ROM }
 		year = 1876
 		NOT = { year = 1879 }
 		NOT = { has_global_flag = rtl_nx_110_done }
@@ -962,7 +962,7 @@ country_event = {
 	picture = "ships_to_bangkok"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1876
 		NOT = { year = 1879 }
 		NOT = { has_global_flag = rtl_nx_112_done }
@@ -998,7 +998,7 @@ country_event = {
 	picture = "romanian_indepence"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1877
 		NOT = { year = 1879 }
 		NOT = { has_global_flag = rtl_nx_113_done }
@@ -1036,7 +1036,7 @@ country_event = {
 	picture = "conscription_marching"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1877
 		NOT = { year = 1879 }
 		NOT = { has_global_flag = rtl_nx_115_done }
@@ -1074,7 +1074,7 @@ country_event = {
 	picture = "romanian_indepence"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1877
 		NOT = { year = 1879 }
 		NOT = { has_global_flag = rtl_nx_116_done }
@@ -1111,7 +1111,7 @@ country_event = {
 	picture = "league_of_three_emperors"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1878
 		NOT = { year = 1880 }
 		NOT = { has_global_flag = rtl_nx_117_done }
@@ -1151,7 +1151,7 @@ country_event = {
 	picture = "big_parade"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1878
 		NOT = { year = 1885 }
 		NOT = { has_global_flag = rtl_nx_118_done }
@@ -1192,7 +1192,7 @@ country_event = {
 	picture = "famine"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1879
 		NOT = { year = 1882 }
 		NOT = { has_global_flag = rtl_nx_120_done }
@@ -1228,7 +1228,7 @@ country_event = {
 	picture = "senate_debate"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1880
 		NOT = { year = 1885 }
 		NOT = { has_global_flag = rtl_nx_121_done }
@@ -1271,7 +1271,7 @@ country_event = {
 	picture = "abolitionist_pamphlets"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1880
 		NOT = { year = 1883 }
 		NOT = { has_global_flag = rtl_nx_122_done }
@@ -1306,7 +1306,7 @@ country_event = {
 	picture = "senate_debate"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1881
 		NOT = { year = 1887 }
 		NOT = { has_global_flag = rtl_nx_123_done }
@@ -1343,7 +1343,7 @@ country_event = {
 	picture = "ships_cross_the_sound_dues"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1881
 		NOT = { year = 1884 }
 		NOT = { has_global_flag = rtl_nx_124_done }
@@ -1385,7 +1385,7 @@ country_event = {
 	picture = "banquet"
 
 	trigger = {
-		OR = { tag = MOL tag = ROM tag = URP }
+		OR = { tag = MOL tag = ROM }
 		year = 1881
 		NOT = { year = 1884 }
 		NOT = { has_global_flag = rtl_nx_125_done }
@@ -1412,7 +1412,7 @@ country_event = {
 	picture = "senate_debate"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1882
 		NOT = { year = 1885 }
 		NOT = { has_global_flag = rtl_nx_127_done }
@@ -1449,7 +1449,7 @@ country_event = {
 	picture = "berlin_congress_htm"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1883
 		NOT = { year = 1887 }
 		NOT = { has_global_flag = rtl_nx_128_done }
@@ -1489,7 +1489,7 @@ country_event = {
 	picture = "big_parade"
 
 	trigger = {
-		OR = { tag = MOL tag = ROM tag = URP }
+		OR = { tag = MOL tag = ROM }
 		year = 1883
 		NOT = { year = 1886 }
 		NOT = { has_global_flag = rtl_nx_129_done }
@@ -1525,7 +1525,7 @@ country_event = {
 	picture = "vittoriano"
 
 	trigger = {
-		OR = { tag = WAL tag = ROM tag = URP }
+		OR = { tag = WAL tag = ROM }
 		year = 1883
 		NOT = { year = 1886 }
 		NOT = { has_global_flag = rtl_nx_130_done }
@@ -1561,7 +1561,7 @@ country_event = {
 	picture = "ships_cross_the_sound_dues"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1883
 		NOT = { year = 1886 }
 		NOT = { has_global_flag = rtl_nx_131_done }
@@ -1600,7 +1600,7 @@ country_event = {
 	picture = "senate_debate"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1884
 		NOT = { year = 1888 }
 		NOT = { has_global_flag = rtl_nx_132_done }
@@ -1638,7 +1638,7 @@ country_event = {
 	picture = "emperor_funeral"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1885
 		NOT = { year = 1888 }
 		NOT = { has_global_flag = rtl_nx_135_done }
@@ -1673,7 +1673,7 @@ country_event = {
 	picture = "conscription_marching"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1885
 		NOT = { year = 1888 }
 		NOT = { has_global_flag = rtl_nx_137_done }
@@ -1710,7 +1710,7 @@ country_event = {
 	picture = "stock_crash"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1886
 		NOT = { year = 1889 }
 		NOT = { has_global_flag = rtl_nx_138_done }
@@ -1750,7 +1750,7 @@ country_event = {
 	picture = "treaty_of_paris_1856"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1886
 		NOT = { year = 1889 }
 		NOT = { has_global_flag = rtl_nx_139_done }
@@ -1787,7 +1787,7 @@ country_event = {
 	picture = "hedeselskabet"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1886
 		NOT = { year = 1889 }
 		NOT = { has_global_flag = rtl_nx_140_done }
@@ -1822,7 +1822,7 @@ country_event = {
 	picture = "glasgow_bridge"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1887
 		NOT = { year = 1890 }
 		NOT = { has_global_flag = rtl_nx_141_done }
@@ -1860,7 +1860,7 @@ country_event = {
 	picture = "streetriot"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1887
 		NOT = { year = 1888 }
 		NOT = { has_global_flag = rtl_nx_142_done }
@@ -1897,7 +1897,7 @@ country_event = {
 	picture = "famine"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1888
 		NOT = { year = 1891 }
 		NOT = { has_global_flag = rtl_nx_143_done }
@@ -1943,7 +1943,7 @@ country_event = {
 	picture = "xrays_discovered"
 
 	trigger = {
-		OR = { tag = WAL tag = ROM tag = URP }
+		OR = { tag = WAL tag = ROM }
 		year = 1888
 		NOT = { year = 1891 }
 		NOT = { has_global_flag = rtl_nx_144_done }
@@ -1978,7 +1978,7 @@ country_event = {
 	picture = "communist_congress"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1888
 		NOT = { year = 1891 }
 		NOT = { has_global_flag = rtl_nx_145_done }
@@ -2014,7 +2014,7 @@ country_event = {
 	picture = "banquet"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1889
 		NOT = { year = 1892 }
 		NOT = { has_global_flag = rtl_nx_146_done }
@@ -2057,7 +2057,7 @@ country_event = {
 	picture = "emperor_funeral"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1889
 		NOT = { year = 1896 }
 		NOT = { has_global_flag = rtl_nx_147_done }
@@ -2093,7 +2093,7 @@ country_event = {
 	picture = "regency"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1889
 		NOT = { year = 1892 }
 		NOT = { has_global_flag = rtl_nx_148_done }
@@ -2129,7 +2129,7 @@ country_event = {
 	picture = "stock_crash"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1890
 		NOT = { year = 1893 }
 		NOT = { has_global_flag = rtl_nx_149_done }
@@ -2166,7 +2166,7 @@ country_event = {
 	picture = "emperor_funeral"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1891
 		NOT = { year = 1894 }
 		NOT = { has_global_flag = rtl_nx_151_done }
@@ -2201,7 +2201,7 @@ country_event = {
 	picture = "national_congress"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1891
 		NOT = { year = 1894 }
 		NOT = { has_global_flag = rtl_nx_152_done }
@@ -2237,7 +2237,7 @@ country_event = {
 	picture = "conscription_marching"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1891
 		NOT = { year = 1894 }
 		NOT = { has_global_flag = rtl_nx_153_done }
@@ -2272,7 +2272,7 @@ country_event = {
 	picture = "deliberation"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1892
 		NOT = { year = 1895 }
 		NOT = { has_global_flag = rtl_nx_155_done }
@@ -2310,7 +2310,7 @@ country_event = {
 	picture = "senate_debate"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1893
 		NOT = { year = 1896 }
 		NOT = { has_global_flag = rtl_nx_157_done }
@@ -2348,7 +2348,7 @@ country_event = {
 	picture = "messina_earthquake"
 
 	trigger = {
-		OR = { tag = MOL tag = ROM tag = URP }
+		OR = { tag = MOL tag = ROM }
 		year = 1894
 		NOT = { year = 1897 }
 		NOT = { has_global_flag = rtl_nx_158_done }
@@ -2382,7 +2382,7 @@ country_event = {
 	picture = "bazaar"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1894
 		NOT = { year = 1897 }
 		NOT = { has_global_flag = rtl_nx_160_done }
@@ -2418,7 +2418,7 @@ country_event = {
 	picture = "senate_debate"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1895
 		NOT = { year = 1898 }
 		NOT = { has_global_flag = rtl_nx_162_done }
@@ -2454,7 +2454,7 @@ country_event = {
 	picture = "famine"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1896
 		NOT = { year = 1900 }
 		NOT = { has_global_flag = rtl_nx_164_done }
@@ -2491,7 +2491,7 @@ country_event = {
 	picture = "explorers"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1897
 		NOT = { year = 1900 }
 		NOT = { has_global_flag = rtl_nx_165_done }
@@ -2526,7 +2526,7 @@ country_event = {
 	picture = "senate_debate"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1897
 		NOT = { year = 1900 }
 		NOT = { has_global_flag = rtl_nx_166_done }
@@ -2561,7 +2561,7 @@ country_event = {
 	picture = "senate_debate"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1898
 		NOT = { year = 1901 }
 		NOT = { has_global_flag = rtl_nx_168_done }
@@ -2599,7 +2599,7 @@ country_event = {
 	picture = "communist_congress"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1899
 		NOT = { year = 1902 }
 		NOT = { has_global_flag = rtl_nx_169_done }
@@ -2635,7 +2635,7 @@ country_event = {
 	picture = "1843_greatmigration"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1899
 		NOT = { year = 1905 }
 		NOT = { has_global_flag = rtl_nx_170_done }
@@ -2672,7 +2672,7 @@ country_event = {
 	picture = "assassination"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1900
 		NOT = { year = 1903 }
 		NOT = { has_global_flag = rtl_nx_171_done }
@@ -2711,7 +2711,7 @@ country_event = {
 	picture = "eiffel_tower_finished"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1900
 		NOT = { year = 1903 }
 		NOT = { has_global_flag = rtl_nx_172_done }
@@ -2746,7 +2746,7 @@ country_event = {
 	picture = "stock_crash"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1900
 		NOT = { year = 1906 }
 		NOT = { has_global_flag = rtl_nx_173_done }
@@ -2784,7 +2784,7 @@ country_event = {
 	picture = "abolitionist_pamphlets"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1901
 		NOT = { year = 1904 }
 		NOT = { has_global_flag = rtl_nx_174_done }
@@ -2818,7 +2818,7 @@ country_event = {
 	picture = "messina_earthquake"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1901
 		NOT = { year = 1904 }
 		NOT = { has_global_flag = rtl_nx_175_done }
@@ -2854,7 +2854,7 @@ country_event = {
 	picture = "abolitionist_pamphlets"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1903
 		NOT = { year = 1906 }
 		NOT = { has_global_flag = rtl_nx_179_done }
@@ -2889,7 +2889,7 @@ country_event = {
 	picture = "bazaar"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1904
 		NOT = { year = 1907 }
 		NOT = { has_global_flag = rtl_nx_180_done }
@@ -2927,7 +2927,7 @@ country_event = {
 	picture = "deliberation"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1904
 		NOT = { year = 1907 }
 		NOT = { has_global_flag = rtl_nx_181_done }
@@ -2972,7 +2972,7 @@ country_event = {
 	picture = "orthodox_priests"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1905
 		NOT = { year = 1908 }
 		NOT = { has_global_flag = rtl_nx_182_done }
@@ -3011,7 +3011,7 @@ country_event = {
 	picture = "stock_crash"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1905
 		NOT = { year = 1908 }
 		NOT = { has_global_flag = rtl_nx_183_done }
@@ -3045,7 +3045,7 @@ country_event = {
 	picture = "streetriot"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1906
 		NOT = { year = 1909 }
 		NOT = { has_global_flag = rtl_nx_186_done }
@@ -3081,7 +3081,7 @@ country_event = {
 	picture = "deliberation"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1907
 		NOT = { year = 1914 }
 		NOT = { has_global_flag = rtl_nx_189_done }
@@ -3117,7 +3117,7 @@ country_event = {
 	picture = "vittoriano"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1907
 		NOT = { year = 1910 }
 		NOT = { has_global_flag = rtl_nx_190_done }
@@ -3151,7 +3151,7 @@ country_event = {
 	picture = "bosnia_issue"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1908
 		NOT = { year = 1911 }
 		NOT = { has_global_flag = rtl_nx_191_done }
@@ -3194,7 +3194,7 @@ country_event = {
 	picture = "deliberation"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1908
 		NOT = { year = 1911 }
 		NOT = { has_global_flag = rtl_nx_192_done }
@@ -3228,7 +3228,7 @@ country_event = {
 	picture = "communist_rally"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1909
 		NOT = { year = 1912 }
 		NOT = { has_global_flag = rtl_nx_193_done }
@@ -3264,7 +3264,7 @@ country_event = {
 	picture = "assassination"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1909
 		NOT = { year = 1912 }
 		NOT = { has_global_flag = rtl_nx_194_done }
@@ -3300,7 +3300,7 @@ country_event = {
 	picture = "explorers"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1910
 		NOT = { year = 1913 }
 		NOT = { has_global_flag = rtl_nx_196_done }
@@ -3336,7 +3336,7 @@ country_event = {
 	picture = "senate_debate"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1911
 		NOT = { year = 1914 }
 		NOT = { has_global_flag = rtl_nx_199_done }
@@ -3372,7 +3372,7 @@ country_event = {
 	picture = "explorers"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1912
 		NOT = { year = 1915 }
 		NOT = { has_global_flag = rtl_nx_201_done }
@@ -3407,7 +3407,7 @@ country_event = {
 	picture = "emperor_funeral"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1913
 		NOT = { year = 1916 }
 		NOT = { has_global_flag = rtl_nx_203_done }
@@ -3443,7 +3443,7 @@ country_event = {
 	picture = "treaty_of_paris_1856"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1913
 		NOT = { year = 1920 }
 		NOT = { has_global_flag = rtl_nx_204_done }
@@ -3485,7 +3485,7 @@ country_event = {
 	picture = "population_exchange"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1913
 		NOT = { year = 1920 }
 		NOT = { has_global_flag = rtl_nx_205_done }

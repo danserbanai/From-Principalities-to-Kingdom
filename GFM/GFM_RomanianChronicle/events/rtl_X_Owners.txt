@@ -27,7 +27,7 @@ country_event = {
 		set_global_flag = rtl_nx_033_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 10 } }
 		prestige = -1
 		ai_chance = { factor = 40 }
 	}
@@ -37,7 +37,7 @@ country_event = {
 		set_global_flag = rtl_nx_033_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = -0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 1
 		ai_chance = { factor = 60 }
 	}
@@ -68,7 +68,7 @@ country_event = {
 		set_global_flag = rtl_nx_034_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 5 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 5 } }
 		prestige = -1
 		ai_chance = { factor = 40 }
 	}
@@ -78,7 +78,7 @@ country_event = {
 		set_global_flag = rtl_nx_034_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = -0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 1
 		ai_chance = { factor = 60 }
 	}
@@ -109,7 +109,7 @@ country_event = {
 		set_global_flag = rtl_nx_041_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 10 } }
 		prestige = -1
 		ai_chance = { factor = 40 }
 	}
@@ -119,7 +119,7 @@ country_event = {
 		set_global_flag = rtl_nx_041_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = -0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 1
 		ai_chance = { factor = 60 }
 	}
@@ -150,7 +150,7 @@ country_event = {
 		set_global_flag = rtl_nx_084_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 10 } }
 		prestige = -1
 		ai_chance = { factor = 40 }
 	}
@@ -160,7 +160,7 @@ country_event = {
 		set_global_flag = rtl_nx_084_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = -0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 1
 		ai_chance = { factor = 60 }
 	}
@@ -191,7 +191,7 @@ country_event = {
 		set_global_flag = rtl_nx_091_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.3 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 5 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 5 } }
 		prestige = -1
 		ai_chance = { factor = 40 }
 	}
@@ -201,7 +201,7 @@ country_event = {
 		set_global_flag = rtl_nx_091_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 1
 		ai_chance = { factor = 60 }
 	}
@@ -232,7 +232,7 @@ country_event = {
 		set_global_flag = rtl_nx_099_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 10 } }
 		prestige = 0
 		ai_chance = { factor = 40 }
 	}
@@ -242,7 +242,7 @@ country_event = {
 		set_global_flag = rtl_nx_099_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = -0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 1
 		ai_chance = { factor = 60 }
 	}
@@ -273,7 +273,7 @@ country_event = {
 		set_global_flag = rtl_nx_119_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 10 } }
 		prestige = 0
 		ai_chance = { factor = 40 }
 	}
@@ -283,7 +283,7 @@ country_event = {
 		set_global_flag = rtl_nx_119_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = -0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 1
 		ai_chance = { factor = 60 }
 	}
@@ -314,7 +314,7 @@ country_event = {
 		set_global_flag = rtl_nx_133_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 5 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 5 } }
 		prestige = -1
 		ai_chance = { factor = 40 }
 	}
@@ -324,7 +324,7 @@ country_event = {
 		set_global_flag = rtl_nx_133_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 1
 		ai_chance = { factor = 60 }
 	}
@@ -355,7 +355,7 @@ country_event = {
 		set_global_flag = rtl_nx_159_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 15 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 15 } }
 		prestige = -2
 		ai_chance = { factor = 40 }
 	}
@@ -365,7 +365,7 @@ country_event = {
 		set_global_flag = rtl_nx_159_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 1
 		ai_chance = { factor = 60 }
 	}
@@ -396,7 +396,7 @@ country_event = {
 		set_global_flag = rtl_nx_161_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 10 } }
 		prestige = -1
 		ai_chance = { factor = 40 }
 	}
@@ -406,7 +406,7 @@ country_event = {
 		set_global_flag = rtl_nx_161_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = -0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 1
 		ai_chance = { factor = 60 }
 	}
@@ -437,7 +437,7 @@ country_event = {
 		set_global_flag = rtl_nx_163_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 10 } }
 		prestige = 0
 		ai_chance = { factor = 40 }
 	}
@@ -447,7 +447,7 @@ country_event = {
 		set_global_flag = rtl_nx_163_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = -0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 2
 		ai_chance = { factor = 60 }
 	}
@@ -478,7 +478,7 @@ country_event = {
 		set_global_flag = rtl_nx_167_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 10 } }
 		prestige = -1
 		ai_chance = { factor = 40 }
 	}
@@ -488,7 +488,7 @@ country_event = {
 		set_global_flag = rtl_nx_167_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = -0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 1
 		ai_chance = { factor = 60 }
 	}
@@ -558,7 +558,7 @@ country_event = {
 		set_global_flag = rtl_nx_185_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 10 } }
 		prestige = -1
 		ai_chance = { factor = 40 }
 	}
@@ -568,7 +568,7 @@ country_event = {
 		set_global_flag = rtl_nx_185_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = -0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 1
 		ai_chance = { factor = 60 }
 	}
@@ -599,7 +599,7 @@ country_event = {
 		set_global_flag = rtl_nx_195_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 10 } }
 		prestige = -1
 		ai_chance = { factor = 40 }
 	}
@@ -609,7 +609,7 @@ country_event = {
 		set_global_flag = rtl_nx_195_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = -0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 1
 		ai_chance = { factor = 60 }
 	}
@@ -640,7 +640,7 @@ country_event = {
 		set_global_flag = rtl_nx_200_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 10 } }
 		prestige = -1
 		ai_chance = { factor = 40 }
 	}
@@ -650,7 +650,7 @@ country_event = {
 		set_global_flag = rtl_nx_200_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = -0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 1
 		ai_chance = { factor = 60 }
 	}
@@ -681,7 +681,7 @@ country_event = {
 		set_global_flag = rtl_nx_202_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 10 } }
 		prestige = 0
 		ai_chance = { factor = 40 }
 	}
@@ -691,7 +691,7 @@ country_event = {
 		set_global_flag = rtl_nx_202_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = -0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 2
 		ai_chance = { factor = 60 }
 	}
@@ -722,7 +722,7 @@ country_event = {
 		set_global_flag = rtl_nx_217_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.5 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 0 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 0 } }
 		prestige = -1
 		ai_chance = { factor = 30 }
 	}
@@ -732,7 +732,7 @@ country_event = {
 		set_global_flag = rtl_nx_217_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = -0.3 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 0 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 0 } }
 		prestige = 1
 		ai_chance = { factor = 70 }
 	}
@@ -763,7 +763,7 @@ country_event = {
 		set_global_flag = rtl_nx_224_own_a
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 0.5 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -1 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = 10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = 10 } }
 		prestige = -3
 		ai_chance = { factor = 40 }
 	}
@@ -773,7 +773,7 @@ country_event = {
 		set_global_flag = rtl_nx_224_own_b
 		any_pop = { limit = { has_pop_culture = romanian } consciousness = 1 }
 		any_pop = { limit = { has_pop_culture = romanian } militancy = 2 }
-		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM tag = URP } } relation = { who = THIS value = -10 } }
+		any_country = { limit = { exists = yes OR = { tag = WAL tag = MOL tag = ROM } } relation = { who = THIS value = -10 } }
 		prestige = 1
 		ai_chance = { factor = 60 }
 	}

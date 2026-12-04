@@ -10,11 +10,12 @@ country_event = {
 	picture = "french_revolution_1848"
 
 	trigger = {
-		OR = { tag = WAL tag = ROM tag = URP }
+		OR = { tag = WAL tag = ROM }
 		year = 1848
 		NOT = { year = 1853 }
 		has_global_flag = rtl_1848_done
 		NOT = { has_global_flag = rtl_ch_1848w_started }
+		NOT = { has_global_flag = wallachian_revolution }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -50,7 +51,7 @@ country_event = {
 	picture = "deliberation"
 
 	trigger = {
-		OR = { tag = WAL tag = ROM tag = URP }
+		OR = { tag = WAL tag = ROM }
 		has_global_flag = rtl_ch_1848w_started
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -85,7 +86,7 @@ country_event = {
 	picture = "crimean_war_defeat"
 
 	trigger = {
-		OR = { tag = WAL tag = ROM tag = URP }
+		OR = { tag = WAL tag = ROM }
 		has_global_flag = rtl_ch_1848w_started
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -120,7 +121,7 @@ country_event = {
 	picture = "failed_revolution"
 
 	trigger = {
-		OR = { tag = WAL tag = ROM tag = URP }
+		OR = { tag = WAL tag = ROM }
 		has_global_flag = rtl_ch_1848w_started
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -160,6 +161,7 @@ country_event = {
 		NOT = { year = 1853 }
 		has_global_flag = rtl_1848_done
 		NOT = { has_global_flag = rtl_ch_1848m_started }
+		NOT = { has_country_flag = moldavia_revolution }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -265,7 +267,7 @@ country_event = {
 	picture = "election_polls"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1857
 		NOT = { year = 1862 }
 		has_global_flag = rtl_1857_done
@@ -304,7 +306,7 @@ country_event = {
 	picture = "national_congress"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		has_global_flag = rtl_ch_union_started
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -340,7 +342,7 @@ country_event = {
 	picture = "senate_debate"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1863
 		NOT = { year = 1868 }
 		has_global_flag = rtl_1863_done
@@ -380,7 +382,7 @@ country_event = {
 	picture = "election_polls"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_ch_cuza_started
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -414,8 +416,9 @@ country_event = {
 	picture = "banquet"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_ch_cuza_started
+		NOT = { has_country_flag = carol_i }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -449,7 +452,7 @@ country_event = {
 	picture = "assault_on_russian_lands"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1877
 		NOT = { year = 1882 }
 		has_global_flag = rtl_1877_done
@@ -488,7 +491,7 @@ country_event = {
 	picture = "conscription_marching"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_ch_indep_started
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -522,7 +525,7 @@ country_event = {
 	picture = "war_ended"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_ch_indep_started
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -558,7 +561,7 @@ country_event = {
 	picture = "famine"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1907
 		NOT = { year = 1912 }
 		has_global_flag = rtl_1907_done
@@ -597,7 +600,7 @@ country_event = {
 	picture = "storming_palace"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_ch_rev1907_started
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -633,7 +636,7 @@ country_event = {
 	picture = "deliberation"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_ch_rev1907_started
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -669,7 +672,7 @@ country_event = {
 	picture = "greatwar"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		year = 1916
 		NOT = { year = 1921 }
 		has_global_flag = rtl_1916_done
@@ -710,7 +713,7 @@ country_event = {
 	picture = "famine"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_ch_ww1_started
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -744,7 +747,7 @@ country_event = {
 	picture = "stock_crash"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_ch_ww1_started
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}

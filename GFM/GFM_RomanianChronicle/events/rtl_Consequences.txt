@@ -10,7 +10,7 @@ country_event = {
 	picture = "failed_revolution"
 
 	trigger = {
-		OR = { tag = WAL tag = ROM tag = URP }
+		OR = { tag = WAL tag = ROM }
 		has_global_flag = rtl_1840_b
 		year = 1846
 		NOT = { year = 1849 }
@@ -45,7 +45,7 @@ country_event = {
 	picture = "anti_slavery_society"
 
 	trigger = {
-		OR = { tag = MOL tag = ROM tag = URP }
+		OR = { tag = MOL tag = ROM }
 		has_global_flag = rtl_1855_b
 		year = 1857
 		NOT = { year = 1860 }
@@ -80,7 +80,7 @@ country_event = {
 	picture = "treaty_of_paris_1856"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		has_global_flag = rtl_1856_b
 		year = 1858
 		NOT = { year = 1861 }
@@ -115,7 +115,7 @@ country_event = {
 	picture = "election"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM tag = URP }
+		OR = { tag = WAL tag = MOL tag = ROM }
 		has_global_flag = rtl_1859_b
 		year = 1860
 		NOT = { year = 1863 }
@@ -150,7 +150,7 @@ country_event = {
 	picture = "demolished_church"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_1863_a
 		year = 1865
 		NOT = { year = 1868 }
@@ -185,7 +185,7 @@ country_event = {
 	picture = "demolished_church"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_1863_b
 		year = 1865
 		NOT = { year = 1868 }
@@ -220,7 +220,7 @@ country_event = {
 	picture = "deliberation"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_1864_b
 		year = 1886
 		NOT = { year = 1889 }
@@ -255,7 +255,7 @@ country_event = {
 	picture = "regency"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_1866_b
 		year = 1867
 		NOT = { year = 1870 }
@@ -290,7 +290,7 @@ country_event = {
 	picture = "romanian_indepence"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_1877_b
 		year = 1879
 		NOT = { year = 1882 }
@@ -325,7 +325,7 @@ country_event = {
 	picture = "berlin_congress_htm"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_1877_a
 		year = 1880
 		NOT = { year = 1883 }
@@ -360,7 +360,7 @@ country_event = {
 	picture = "league_of_three_emperors"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_1883_b
 		year = 1885
 		NOT = { year = 1888 }
@@ -395,7 +395,7 @@ country_event = {
 	picture = "storming_palace"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_1907_b
 		year = 1909
 		NOT = { year = 1912 }
@@ -431,7 +431,7 @@ country_event = {
 	picture = "emperor_funeral"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_1914_b
 		year = 1915
 		NOT = { year = 1917 }
@@ -466,7 +466,7 @@ country_event = {
 	picture = "communist_rally"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_1933_a
 		year = 1935
 		NOT = { year = 1936 }
@@ -501,7 +501,7 @@ country_event = {
 	picture = "communist_rally"
 
 	trigger = {
-		OR = { tag = ROM tag = URP }
+		OR = { tag = ROM }
 		has_global_flag = rtl_1933_b
 		year = 1934
 		NOT = { year = 1936 }
