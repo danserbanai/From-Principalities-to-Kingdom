@@ -86,7 +86,7 @@ Credits: the GFM team (chaotea), HFM and HPM contributors.
 - Phase 3: war and gated rows, chain ww1b, Great War retrofits R1 and R3, the Central Powers pack and branch/glue events.
 - Phase 4: remaining P2/P3 flavour rows and the merges.
 - Phase 5: the 20 sensitive rows (neutral wording, historical option drives AI weights).
-- Phase 6: owner-side events for Austria/Hungary/Russia/the Ottomans, retrofits R4 and R5.
+- Phase 6: owner-side events for the foreign owners of Romanian-inhabited lands, retrofits R4 and R5.
 New event files (313 events in total):
   events/rtl_X_Glue.txt: 9 events
   events/rtl_X_Interwar.txt: 51 events

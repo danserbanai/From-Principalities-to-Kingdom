@@ -9,7 +9,7 @@ It covers Wallachia, Moldavia, the United Principalities and Romania from 1836 t
   - the Great War, including a Central Powers branch
   - Greater Romania and the interwar years
   - news from Transylvania, Bukovina, Bessarabia and the Banat
-  - events for the side that owns those lands (Austria, Hungary, Russia, the Ottomans)
+  - events for whoever owns those lands (usually Austria, Hungary or Russia)
 - **12 decisions**, for example the 1864 rural law, the National Bank, the port of Constanta and the 1921 land reform. There is also one option decision that switches the mod off.
 - **Effects that follow history.** These include reforms, cores, casus belli, the 1921 Polish alliance and the 1918 Bessarabia transfer.
 - **Events that depend on what happens in your game.** An event stays silent if the situation it needs never happens.

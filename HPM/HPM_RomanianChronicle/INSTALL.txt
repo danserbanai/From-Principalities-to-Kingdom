@@ -13,7 +13,7 @@
   The two builds are not interchangeable.
 - Optional: the **Research & Population** add-on for the same base mod.
 
-## Downloads (GitHub release)
+## Downloads ([GitHub release](https://github.com/danserbanai/From-Principalities-to-Kingdom/releases/latest))
 
 | File | What it is | Launcher name |
 |---|---|---|
@@ -58,7 +58,7 @@ Start `victoria2.exe`. In "Select mod to play", tick **all** of these:
 ## Step 4. Start a new game and confirm
 - Start a **new game** on 1 January 1836. Old saves load, but events whose date has passed will not fire.
 - In the first days, a popup **"From Principalities to Kingdom is loaded"** appears, whatever country you play. That confirms the mod is active.
-- Play **Wallachia** or **Moldavia** for the main content. The yearly events fire for Wallachia, Moldavia and later Romania. Players of Austria, Hungary, Russia or the Ottomans see a few owner-side events.
+- Play **Wallachia** or **Moldavia** for the main content. The yearly events fire for Wallachia, Moldavia and later Romania. If you play the country that holds Transylvania, Bukovina, Bessarabia or the Banat (usually Austria, Hungary or Russia), you see a few owner-side events.
 - Before 1837 there is a decision **"Disable From Principalities to Kingdom"**. Do not take it if you want the events.
 - Research & Population add-on: its decisions are offered only before 1 January 1837, and nothing happens until you take one.
 
