@@ -17,6 +17,7 @@ political_decisions = {
         }
         effect = {
             set_global_flag = rtl_ck_t1
+            country_event = 880030001
         }
         ai_will_do = { factor = 0 }
     }
@@ -35,6 +36,7 @@ political_decisions = {
         }
         effect = {
             set_global_flag = rtl_ck_t2
+            country_event = 880030002
         }
         ai_will_do = { factor = 0 }
     }
@@ -53,6 +55,7 @@ political_decisions = {
         }
         effect = {
             set_global_flag = rtl_ck_t3
+            country_event = 880030003
         }
         ai_will_do = { factor = 0 }
     }

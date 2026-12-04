@@ -10,10 +10,16 @@ BASES = {
                 label="GFM", user_dir="GFM", repo="https://github.com/chaotea/vic2-GFM"),
 }
 
+# research_points calibrated on Dan's 1836 test (Wallachia, old Strong = +1.5/day
+# gave 3.83/day in total). Daily RP = (1 + research %) x flat points + pop research,
+# so in 1836 Wallachia lands near 10 / 20 / 30 points a day.
+TARGET = {1: 10, 2: 20, 3: 30}
+EVENT_BASE = 880030000  # 880030001-880030003: confirmation popups (880029NNN is the Chronicle's)
+
 TIERS = {  # tier: (name, research_points, research_pct, edu, growth, immigration, assimilation)
-    1: ("Light", 0, 0.10, 0.10, 0.001, 0.25, 0.25),
-    2: ("Medium", 0.5, 0.25, 0.25, 0.002, 0.50, 0.50),
-    3: ("Strong", 1.5, 0.50, 0.50, 0.004, 1.00, 1.00),
+    1: ("Light", 8, 0.10, 0.10, 0.001, 0.25, 0.25),
+    2: ("Medium", 15, 0.25, 0.25, 0.002, 0.50, 0.50),
+    3: ("Strong", 19, 0.50, 0.50, 0.004, 1.00, 1.00),
 }
 
 SCOPE = """        OR = {
@@ -89,7 +95,8 @@ def decisions():
          "# player (whatever tag) can switch the pack on for Romania.",
          "political_decisions = {", ""]
     for t in TIERS:
-        d.append(decision("rtl_ck_enable_t%d" % t, EARLY + NO_TIER, ["set_global_flag = rtl_ck_t%d" % t]))
+        d.append(decision("rtl_ck_enable_t%d" % t, EARLY + NO_TIER,
+                          ["set_global_flag = rtl_ck_t%d" % t, "country_event = %d" % (EVENT_BASE + t)]))
     d.append(decision("rtl_ck_scope_human", EARLY + ANY_TIER + NO_SCOPE, ["set_global_flag = rtl_ck_human_only"]))
     d.append(decision("rtl_ck_scope_ai", EARLY + ANY_TIER + NO_SCOPE, ["set_global_flag = rtl_ck_ai_only"]))
     d.append(decision("rtl_ck_enable_assimilation",
@@ -103,22 +110,46 @@ def decisions():
     return "\n".join(d) + "\n"
 
 
+def events():
+    out = ["# Research & Population add-on: confirmation popups, fired by the tier decisions.",
+           "# Shown only to the player who took the decision. No effects.", ""]
+    for t in TIERS:
+        i = EVENT_BASE + t
+        out += ["country_event = {", "    id = %d" % i, '    title = "EVTNAME%d"' % i,
+                '    desc = "EVTDESC%d"' % i, '    picture = "deliberation"', "",
+                "    is_triggered_only = yes", "",
+                "    option = {", '        name = "EVTOPTA%d"' % i, "        ai_chance = { factor = 1 }",
+                "    }", "}", ""]
+    return "\n".join(out)
+
+
 def loc(tags):
     who = "Wallachia, Moldavia and Romania" + (" (and the United Principalities)" if "URP" in tags else "")
     rows = []
     for t, (name, rp, rpm, edu, gr, imm, asm) in TIERS.items():
         rp_txt = ("+%s research points per day, " % num(rp)) if rp else ""
         cheat = " Strong makes for a much easier game." if t == 3 else ""
+        i = EVENT_BASE + t
         rows += [
+            ("EVTNAME%d" % i, "Romania Boost: %s is on" % name),
+            ("EVTDESC%d" % i,
+             "The Romania Boost (%s) is now switched on for %s. From Romania's next monthly check, "
+             "expect about %d research points a day in 1836 (%s+%d%% research speed), +%d%% education efficiency, "
+             "+%s population growth and +%d%% immigrant attraction.\\n\\n"
+             "The bonus does not show as an icon. To see it, compare the daily research points in the Technology screen "
+             "now and after the first of next month. Use the decisions to limit it to a human or AI Romania, "
+             "to add faster assimilation, or to turn it off."
+             % (name, who, TARGET[t], rp_txt, rpm * 100, edu * 100, num(gr), imm * 100)),
+            ("EVTOPTA%d" % i, "Good."),
             ("rtl_ck_enable_t%d_title" % t, "Romania Boost: %s" % name),
             ("rtl_ck_enable_t%d_desc" % t,
              "An optional boost for role players who want an easier run with %s, from the Research & Population add-on of From Principalities to Kingdom. "
-             "Gives %s+%d%% research speed, +%d%% education efficiency, +%s population growth and +%d%% immigrant attraction.%s "
+             "Gives %s+%d%% research speed, +%d%% education efficiency, +%s population growth and +%d%% immigrant attraction. For Wallachia in 1836 that is about %d research points a day in total.%s "
              "By default it applies whoever plays Romania, and you can narrow that next. Only one tier can be active.\\n\\n"
              "The bonus is a monthly triggered modifier: it switches on at Romania's next monthly check (up to one month), "
              "and the game does not show it as an icon in the Politics screen. To confirm it, compare Romania's daily research points "
              "in the Technology screen before and after the next month starts."
-             % (who, rp_txt, rpm * 100, edu * 100, num(gr), imm * 100, cheat)),
+             % (who, rp_txt, rpm * 100, edu * 100, num(gr), imm * 100, TARGET[t], cheat)),
             ("rtl_ck_research_t%d" % t, "Romania Boost: Research (%s)" % name),
             ("rtl_ck_research_t%d_desc" % t, "Optional Research & Population Pack bonus to research and education."),
             ("rtl_ck_population_t%d" % t, "Romania Boost: Population (%s)" % name),
@@ -174,7 +205,9 @@ HOW TO USE (before 1 Jan 1837, human players only)
 
 TIER VALUES
                          Light    Medium   Strong
-research points/day      0        +0.5     +1.5
+research points/day      +8       +15      +19
+  (1836 Wallachia total   ~10      ~20      ~30 per day; it grows later as
+   your research % from techs and literacy rises)
 research speed           +10%     +25%     +50%
 education efficiency     +10%     +25%     +50%
 population growth        +0.001   +0.002   +0.004
@@ -191,9 +224,10 @@ click the decision. To check:
 1. New game (1 Jan 1836), play as Wallachia or Moldavia.
 2. Technology screen: note the research points per day (hover it for the
    breakdown).
-3. Take "Romania Boost: Strong" (easiest to see: +1.5 points/day, +50%).
+3. Take "Romania Boost: Strong". A popup "Romania Boost: Strong is on" confirms
+   the choice.
 4. Unpause until the 2nd or 3rd of February 1836, then look again. The daily
-   research points should be clearly higher (roughly +1.5 plus 50%).
+   research points should be about 30 (Medium about 20, Light about 10).
 5. Playing another country? Use the console: "tag WAL", check, "tag" back.
 If nothing changes after a full month, check that this pack is ticked in the
 launcher and that the decision text appeared in English (raw keys like
@@ -205,7 +239,8 @@ COMPATIBILITY
   overrides the same file conflicts; whichever loads last wins.
 - Multiplayer: the checksum changes, so every player must load the pack.
   Flags are global, so any human can switch it on.
-- This pack adds no events. Ids 880029NNN belong to From Principalities to Kingdom (owner-side events).
+- Event ids 880030001-880030003 (confirmation popups). Ids 880029NNN belong to
+  From Principalities to Kingdom (owner-side events).
 
 Credits: arkhometha and the HPM team; HFM/GFM teams (chaotea/vic2-GFM).
 """
@@ -259,7 +294,8 @@ Open the Politics screen > Decisions, before 1 January 1837, as a human player.
 - Raw names such as rtl_ck_enable_t1_title: the decisions loaded but the
   localisation did not; check that localisation\\ was copied too.
 - Nothing at all: the pack is not loaded. Recheck steps 1 to 4.
-The pack adds no events, so there is no console event to fire for it.
+Taking a tier shows a popup "Romania Boost: <tier> is on". From the console,
+"event 880030003" shows the Strong popup (text only, it switches nothing on).
 To check that the bonuses themselves apply, see "HOW TO CONFIRM IT WORKS" in README.txt
 (they show up at the next monthly check, not as an icon).
 If it still fails, send Documents\\Paradox Interactive\\Victoria II\\logs\\error.log and a
@@ -274,7 +310,7 @@ def changed(b):
 |---|---|---|
 | common/triggered_modifiers.txt | {b.get('ver', b['label'])}, {b['repo']} master (Dec 2026) | 9 `rtl_ck_*` blocks appended after the unchanged base content |
 
-New files: decisions/rtl_Cheats.txt, localisation/{b['loc']}, README.txt, INSTALL.txt, CHANGED_FILES.md.
+New files: decisions/rtl_Cheats.txt, events/rtl_ck_Boost.txt, localisation/{b['loc']}, README.txt, INSTALL.txt, CHANGED_FILES.md.
 
 To rebase onto a newer {b.get('ver', b['label'])}: copy the new base file and re-append everything from the
 `# From Principalities to Kingdom - Research & Population` comment block down.
@@ -285,7 +321,7 @@ def build(key, outroot):
     b = BASES[key]
     root = os.path.join(outroot, b["folder"])
     shutil.rmtree(root, ignore_errors=True)
-    for sub in ("common", "decisions", "localisation"):
+    for sub in ("common", "decisions", "events", "localisation"):
         os.makedirs(os.path.join(root, sub))
     base_tm = open(os.path.join(b["src"], "common/triggered_modifiers.txt"), "rb").read().decode("cp1252")
     if not base_tm.endswith("\n"):
@@ -293,6 +329,7 @@ def build(key, outroot):
     files = {
         "common/triggered_modifiers.txt": base_tm + modifiers(b["tags"]),
         "decisions/rtl_Cheats.txt": decisions(),
+        "events/rtl_ck_Boost.txt": events(),
         "localisation/" + b["loc"]: loc(b["tags"]),
         "README.txt": readme(b),
         "INSTALL.txt": install(b),

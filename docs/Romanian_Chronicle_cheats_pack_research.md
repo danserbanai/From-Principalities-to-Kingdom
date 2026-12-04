@@ -4,7 +4,7 @@ Presentation (Dan, 4 Dec 2026): the add-on is an optional boost for role players
 
 Status: **built and pushed, 4 Dec 2026.** This file started as the research and design note; it is now updated to match what was shipped. The builds are `addons/research-population-pack/{HPM,GFM}/` in the HPM-RomanianFlavour repo (zips in `cheats-pack/` here). Both pass the quality gate with 0 blockers and 0 majors. Nothing has been tested in game.
 
-**What was built, in short:** nine `rtl_ck_*` triggered modifiers (research, population and assimilation, three tiers each) appended to a full copy of each base's `common/triggered_modifiers.txt`; the decisions "Romania Boost: Light / Medium / Strong", "Human Romania Only", "AI Romania Only", "Add Faster Assimilation" (off by default) and "Turn Off"; human players only, before 1837 (Turn Off at any time). No events. No literacy grant. Each build ships README.txt (with "How to confirm it works"), INSTALL.txt (with a load check), CHANGED_FILES.md and QUALITY_GATE.txt.
+**What was built, in short:** nine `rtl_ck_*` triggered modifiers (research, population and assimilation, three tiers each) appended to a full copy of each base's `common/triggered_modifiers.txt`; the decisions "Romania Boost: Light / Medium / Strong", "Human Romania Only", "AI Romania Only", "Add Faster Assimilation" (off by default) and "Turn Off"; human players only, before 1837 (Turn Off at any time). Three confirmation popups (events 880030001-880030003, one per tier, no effects). No literacy grant. Each build ships README.txt (with "How to confirm it works"), INSTALL.txt (with a load check), CHANGED_FILES.md and QUALITY_GATE.txt.
 
 Original research scope (4 Dec 2026): Scope is what Dan asked for: research buffs and population buffs for Romania (WAL, MOL, ROM, plus URP in GFM), nothing military. Mobilisation was in the brief, but it is a military buff, so it is left out.
 
@@ -170,7 +170,7 @@ Leave `URP` out of the HPM file, because a tag that doesn't exist in the base is
 
 | | Light (t1) | Medium (t2) | Strong (t3) | What it compares to in the base |
 |---|---|---|---|---|
-| `research_points` (per day) | 0 | +0.5 | +1.5 | `civ_nation` +1, `great_power` +1.5 |
+| `research_points` (per day) | ~~0~~ **+8** | ~~+0.5~~ **+15** | ~~+1.5~~ **+19** | `civ_nation` +1, `great_power` +1.5. **Raised 4 Dec 2026 at Dan's request** after his test (old Strong gave Wallachia 3.83 a day in total); now about 10 / 20 / 30 a day in total for Wallachia in 1836. |
 | `research_points_modifier` | +10% | +25% | +50% | `easy_player` +25%, `very_easy_player` +50% |
 | `education_efficiency_modifier` | +10% | +25% | +50% | `educational_spen` (AI) +30% |
 | `global_population_growth` | +0.001 | +0.002 | +0.004 | Funded health care: trinket +0.001, low +0.002, good +0.004 |

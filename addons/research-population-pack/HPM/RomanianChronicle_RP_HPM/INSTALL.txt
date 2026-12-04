@@ -43,7 +43,8 @@ Open the Politics screen > Decisions, before 1 January 1837, as a human player.
 - Raw names such as rtl_ck_enable_t1_title: the decisions loaded but the
   localisation did not; check that localisation\ was copied too.
 - Nothing at all: the pack is not loaded. Recheck steps 1 to 4.
-The pack adds no events, so there is no console event to fire for it.
+Taking a tier shows a popup "Romania Boost: <tier> is on". From the console,
+"event 880030003" shows the Strong popup (text only, it switches nothing on).
 To check that the bonuses themselves apply, see "HOW TO CONFIRM IT WORKS" in README.txt
 (they show up at the next monthly check, not as an icon).
 If it still fails, send Documents\Paradox Interactive\Victoria II\logs\error.log and a

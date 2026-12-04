@@ -1,0 +1,44 @@
+# Research & Population add-on: confirmation popups, fired by the tier decisions.
+# Shown only to the player who took the decision. No effects.
+
+country_event = {
+    id = 880030001
+    title = "EVTNAME880030001"
+    desc = "EVTDESC880030001"
+    picture = "deliberation"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "EVTOPTA880030001"
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = 880030002
+    title = "EVTNAME880030002"
+    desc = "EVTDESC880030002"
+    picture = "deliberation"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "EVTOPTA880030002"
+        ai_chance = { factor = 1 }
+    }
+}
+
+country_event = {
+    id = 880030003
+    title = "EVTNAME880030003"
+    desc = "EVTDESC880030003"
+    picture = "deliberation"
+
+    is_triggered_only = yes
+
+    option = {
+        name = "EVTOPTA880030003"
+        ai_chance = { factor = 1 }
+    }
+}
