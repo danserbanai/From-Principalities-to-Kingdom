@@ -123,6 +123,15 @@ Not tested in game: event timing, AI choices and on-screen text were checked onl
    not loaded; if raw keys like EVTNAME880020001 show, the localisation folder is missing.
 6. Logs: Documents/Paradox Interactive/Victoria II/logs/error.log (and the same under the base mod's user folder).
 
+=== v1.1.0: HISTORY CAN DIVERGE ===
+- 298 events used to test only the country and the year. Each now also tests the game itself:
+  milestones (union, independence, the kingdom, the Balkan and Great War outcomes, Greater Romania) fire when your
+  game reaches them, up to 10 years early for union, independence and the kingdom and up to 10 years late, and
+  their titles no longer carry a year; context events need the world they describe (Ottoman suzerainty, a
+  parliament, a monarch, the foreign countries involved) within 3 years of their date; flavour events need the
+  place or technology they mention, also within 3 years.
+- An event whose prerequisite never happens stays silent, and so do the events that follow from it.
+
 === GFM COMPATIBILITY (current GFM: Historical-Expansion-Mod/Greater-Flavor-Mod, December 2026) ===
 - Current GFM has no URP tag: the union goes straight to ROM (GFM event 97513). All URP tests were removed;
   where this README says "ROM or URP", read ROM.

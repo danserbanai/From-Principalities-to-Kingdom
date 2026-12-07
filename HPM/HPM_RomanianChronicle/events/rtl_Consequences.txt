@@ -15,6 +15,7 @@ country_event = {
 		year = 1846
 		NOT = { year = 1849 }
 		NOT = { has_global_flag = rtl_cq_1_done }
+		vassal_of = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -50,6 +51,7 @@ country_event = {
 		year = 1857
 		NOT = { year = 1860 }
 		NOT = { has_global_flag = rtl_cq_2_done }
+		vassal_of = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -85,6 +87,7 @@ country_event = {
 		year = 1858
 		NOT = { year = 1861 }
 		NOT = { has_global_flag = rtl_cq_3_done }
+		vassal_of = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -115,7 +118,7 @@ country_event = {
 	picture = "election"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM }
+		tag = ROM
 		has_global_flag = rtl_1859_b
 		year = 1860
 		NOT = { year = 1863 }
@@ -190,6 +193,7 @@ country_event = {
 		year = 1865
 		NOT = { year = 1868 }
 		NOT = { has_global_flag = rtl_cq_6_done }
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -260,6 +264,7 @@ country_event = {
 		year = 1867
 		NOT = { year = 1870 }
 		NOT = { has_global_flag = rtl_cq_8_done }
+		OR = { government = absolute_monarchy government = prussian_constitutionalism government = hms_government }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -295,6 +300,7 @@ country_event = {
 		year = 1879
 		NOT = { year = 1882 }
 		NOT = { has_global_flag = rtl_cq_9_done }
+		is_vassal = no
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -330,6 +336,7 @@ country_event = {
 		year = 1880
 		NOT = { year = 1883 }
 		NOT = { has_global_flag = rtl_cq_10_done }
+		is_vassal = no
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -365,6 +372,7 @@ country_event = {
 		year = 1885
 		NOT = { year = 1888 }
 		NOT = { has_global_flag = rtl_cq_11_done }
+		is_vassal = no
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -400,6 +408,7 @@ country_event = {
 		year = 1909
 		NOT = { year = 1912 }
 		NOT = { has_global_flag = rtl_cq_12_done }
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -471,6 +480,7 @@ country_event = {
 		year = 1935
 		NOT = { year = 1936 }
 		NOT = { has_global_flag = rtl_cq_14_done }
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 

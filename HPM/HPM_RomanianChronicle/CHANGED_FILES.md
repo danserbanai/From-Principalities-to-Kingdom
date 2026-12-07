@@ -27,4 +27,5 @@ Counts: 207 events (rtl_Chronicle.txt 101, rtl_Disunited.txt 42, rtl_Chains.txt 
 - decisions/rtl_Decisions.txt: rtl_dec_land_reform_1921 - R4: costs 12000 instead of 20000 if the King promised land (rtl_land_promise, row 880025218).
 - events/rtl_Extra.txt: 880024020-880024028 (borderland news extras) - R5: tags broadened from ROM to WAL/MOL/ROM.
 - events/rtl_LoadCheck.txt and localisation/000_rtl_loadcheck.csv: new load-check notice (880028099)
+- v1.1.0 divergence: 298 date-only events now gated on the game (milestones 12, context 152, flavour 134); context and flavour windows cut to 3 years, milestones move with the game (Y-10 for union, independence and kingdom, up to Y+10) and lose the year in their titles
 - New files: events/rtl_X_*.txt and localisation/*rtl_x_*.csv.

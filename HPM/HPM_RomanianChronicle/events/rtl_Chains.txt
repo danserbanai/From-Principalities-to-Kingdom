@@ -12,9 +12,10 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = ROM }
 		year = 1848
-		NOT = { year = 1853 }
+		NOT = { year = 1851 }
 		has_global_flag = rtl_1848_done
 		NOT = { has_global_flag = rtl_ch_1848w_started }
+		vassal_of = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -157,9 +158,10 @@ country_event = {
 	trigger = {
 		tag = MOL
 		year = 1848
-		NOT = { year = 1853 }
+		NOT = { year = 1851 }
 		has_global_flag = rtl_1848_done
 		NOT = { has_global_flag = rtl_ch_1848m_started }
+		vassal_of = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -267,9 +269,11 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1857
-		NOT = { year = 1862 }
+		NOT = { year = 1860 }
 		has_global_flag = rtl_1857_done
 		NOT = { has_global_flag = rtl_ch_union_started }
+		vassal_of = TUR
+		has_global_flag = treaty_of_paris_1856
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -342,9 +346,10 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1863
-		NOT = { year = 1868 }
+		NOT = { year = 1866 }
 		has_global_flag = rtl_1863_done
 		NOT = { has_global_flag = rtl_ch_cuza_started }
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -450,10 +455,11 @@ country_event = {
 
 	trigger = {
 		tag = ROM
-		year = 1877
-		NOT = { year = 1882 }
+		year = 1867
+		NOT = { year = 1888 }
 		has_global_flag = rtl_1877_done
 		NOT = { has_global_flag = rtl_ch_indep_started }
+		war_with = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -560,9 +566,10 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1907
-		NOT = { year = 1912 }
+		NOT = { year = 1910 }
 		has_global_flag = rtl_1907_done
 		NOT = { has_global_flag = rtl_ch_rev1907_started }
+		owns = 670
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 

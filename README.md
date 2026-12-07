@@ -13,9 +13,9 @@ A hundred years later there is a **Kingdom of Romania** with a king, a constitut
 - a war of independence and a peasant revolt drowned in blood;
 - a world war that nearly destroyed the country and then doubled it.
 
-**From Principalities to Kingdom** tells that century as you play it. It adds 521 events and 12 decisions for Wallachia, Moldavia, the United Principalities and Romania. Each event checks the state of *your* game, so history can bend, stall or never happen.
+**From Principalities to Kingdom** tells that century as you play it. It adds 521 events and 12 decisions for Wallachia, Moldavia, the United Principalities and Romania. Each event checks the state of *your* game, so history can bend, stall or never happen. Since v1.1.0 no event tests only the date: milestones arrive when your game reaches them, and what never happens stays silent.
 
-**[Download v1.0.0](https://github.com/danserbanai/From-Principalities-to-Kingdom/releases/latest)** · **[Install guide](INSTALL.md)** · Formerly "Romanian Chronicle 1836-1936"
+**[Download the latest release](https://github.com/danserbanai/From-Principalities-to-Kingdom/releases/latest)** · **[Install guide](INSTALL.md)** · Formerly "Romanian Chronicle 1836-1936"
 
 > **Not yet tested in game.** Every package passed a static quality gate: encoding, braces, localisation, event ids, flags and `.mod` files, with no blockers or majors. Nobody has played these yet: event timing, AI choices, on-screen text, the Bessarabia transfer and the Great War branches. Expect rough edges, and please report what you find.
 

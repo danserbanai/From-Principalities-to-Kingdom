@@ -12,9 +12,10 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1862
-		NOT = { year = 1868 }
+		NOT = { year = 1873 }
 		NOT = { has_global_flag = rtl_nx_077_done }
 		has_global_flag = rtl_1861_done
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -56,6 +57,7 @@ country_event = {
 		year = 1862
 		NOT = { year = 1865 }
 		NOT = { has_global_flag = rtl_nx_078_done }
+		exists = SER
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -130,6 +132,7 @@ country_event = {
 		year = 1863
 		NOT = { year = 1866 }
 		NOT = { has_global_flag = rtl_nx_080_done }
+		owns = 664
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -163,7 +166,7 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1864
-		NOT = { year = 1870 }
+		NOT = { year = 1867 }
 		NOT = { has_global_flag = rtl_nx_082_done }
 		has_global_flag = rtl_1863_done
 		NOT = { has_global_flag = rtl_chronicle_disabled }
@@ -204,6 +207,7 @@ country_event = {
 		NOT = { year = 1866 }
 		NOT = { has_global_flag = rtl_nx_083_done }
 		NOT = { has_global_flag = rtl_1866_done }
+		owns = 664
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -275,6 +279,7 @@ country_event = {
 		year = 1866
 		NOT = { year = 1868 }
 		NOT = { has_global_flag = rtl_nx_086_done }
+		owns = 670
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -317,6 +322,8 @@ country_event = {
 		year = 1866
 		NOT = { year = 1869 }
 		NOT = { has_global_flag = rtl_nx_087_done }
+		owns = 664
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -395,6 +402,7 @@ country_event = {
 		year = 1867
 		NOT = { year = 1870 }
 		NOT = { has_global_flag = rtl_nx_089_done }
+		owns = 670
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -469,6 +477,7 @@ country_event = {
 		year = 1868
 		NOT = { year = 1871 }
 		NOT = { has_global_flag = rtl_nx_092_done }
+		OR = { owns = 664 owns = 670 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -503,6 +512,7 @@ country_event = {
 		year = 1868
 		NOT = { year = 1871 }
 		NOT = { has_global_flag = rtl_nx_093_done }
+		NOT = { exists = BUL }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -573,6 +583,8 @@ country_event = {
 		year = 1869
 		NOT = { year = 1872 }
 		NOT = { has_global_flag = rtl_nx_095_done }
+		OR = { government = absolute_monarchy government = prussian_constitutionalism government = hms_government }
+		has_global_flag = rtl_1866_done
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -608,6 +620,7 @@ country_event = {
 		year = 1870
 		NOT = { year = 1873 }
 		NOT = { has_global_flag = rtl_nx_097_done }
+		OR = { FRA = { war_with = PRU } FRA = { war_with = NGF } FRA = { war_with = GER } }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -644,6 +657,7 @@ country_event = {
 		year = 1870
 		NOT = { year = 1873 }
 		NOT = { has_global_flag = rtl_nx_098_done }
+		exists = USA
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -678,6 +692,7 @@ country_event = {
 		year = 1871
 		NOT = { year = 1874 }
 		NOT = { has_global_flag = rtl_nx_100_done }
+		owns = 664
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -932,6 +947,7 @@ country_event = {
 		year = 1876
 		NOT = { year = 1879 }
 		NOT = { has_global_flag = rtl_nx_110_done }
+		owns = 670
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -966,6 +982,7 @@ country_event = {
 		year = 1876
 		NOT = { year = 1879 }
 		NOT = { has_global_flag = rtl_nx_112_done }
+		NOT = { exists = BUL }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1275,6 +1292,7 @@ country_event = {
 		year = 1880
 		NOT = { year = 1883 }
 		NOT = { has_global_flag = rtl_nx_122_done }
+		owns = 664
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1308,9 +1326,10 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1881
-		NOT = { year = 1887 }
+		NOT = { year = 1884 }
 		NOT = { has_global_flag = rtl_nx_123_done }
 		has_global_flag = rtl_1879_done
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1347,6 +1366,7 @@ country_event = {
 		year = 1881
 		NOT = { year = 1884 }
 		NOT = { has_global_flag = rtl_nx_124_done }
+		exists = KUK
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1416,6 +1436,7 @@ country_event = {
 		year = 1882
 		NOT = { year = 1885 }
 		NOT = { has_global_flag = rtl_nx_127_done }
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1451,9 +1472,10 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1883
-		NOT = { year = 1887 }
+		NOT = { year = 1886 }
 		NOT = { has_global_flag = rtl_nx_128_done }
 		has_global_flag = rtl_nx_124_done
+		is_vassal = no
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1493,6 +1515,8 @@ country_event = {
 		year = 1883
 		NOT = { year = 1886 }
 		NOT = { has_global_flag = rtl_nx_129_done }
+		owns = 670
+		OR = { government = absolute_monarchy government = prussian_constitutionalism government = hms_government }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1529,6 +1553,7 @@ country_event = {
 		year = 1883
 		NOT = { year = 1886 }
 		NOT = { has_global_flag = rtl_nx_130_done }
+		OR = { government = absolute_monarchy government = prussian_constitutionalism government = hms_government }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1602,9 +1627,10 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1884
-		NOT = { year = 1888 }
+		NOT = { year = 1887 }
 		NOT = { has_global_flag = rtl_nx_132_done }
 		has_global_flag = rtl_nx_127_done
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1714,6 +1740,7 @@ country_event = {
 		year = 1886
 		NOT = { year = 1889 }
 		NOT = { has_global_flag = rtl_nx_138_done }
+		exists = KUK
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1755,6 +1782,8 @@ country_event = {
 		NOT = { year = 1889 }
 		NOT = { has_global_flag = rtl_nx_139_done }
 		has_global_flag = rtl_nx_137_done
+		exists = SER
+		exists = BUL
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1865,6 +1894,7 @@ country_event = {
 		NOT = { year = 1888 }
 		NOT = { has_global_flag = rtl_nx_142_done }
 		NOT = { has_global_flag = rtl_1888_done }
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1902,6 +1932,7 @@ country_event = {
 		NOT = { year = 1891 }
 		NOT = { has_global_flag = rtl_nx_143_done }
 		NOT = { has_global_flag = rtl_nx_143_alt }
+		owns = 664
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1982,6 +2013,8 @@ country_event = {
 		year = 1888
 		NOT = { year = 1891 }
 		NOT = { has_global_flag = rtl_nx_145_done }
+		NOT = { vote_franschise = none_voting }
+		NOT = { political_parties = underground_parties }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -2059,7 +2092,7 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1889
-		NOT = { year = 1896 }
+		NOT = { year = 1892 }
 		NOT = { has_global_flag = rtl_nx_147_done }
 		has_global_flag = rtl_1889_done
 		NOT = { has_global_flag = rtl_chronicle_disabled }
@@ -2097,6 +2130,7 @@ country_event = {
 		year = 1889
 		NOT = { year = 1892 }
 		NOT = { has_global_flag = rtl_nx_148_done }
+		OR = { government = absolute_monarchy government = prussian_constitutionalism government = hms_government }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -2205,6 +2239,7 @@ country_event = {
 		year = 1891
 		NOT = { year = 1894 }
 		NOT = { has_global_flag = rtl_nx_152_done }
+		NOT = { owns = 654 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -2352,6 +2387,7 @@ country_event = {
 		year = 1894
 		NOT = { year = 1897 }
 		NOT = { has_global_flag = rtl_nx_158_done }
+		OR = { owns = 664 owns = 670 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -2422,6 +2458,8 @@ country_event = {
 		year = 1895
 		NOT = { year = 1898 }
 		NOT = { has_global_flag = rtl_nx_162_done }
+		NOT = { owns = 654 }
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -2456,7 +2494,7 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1896
-		NOT = { year = 1900 }
+		NOT = { year = 1899 }
 		NOT = { has_global_flag = rtl_nx_164_done }
 		has_global_flag = rtl_nx_146_done
 		has_global_flag = rtl_pq_land_sold
@@ -2530,6 +2568,7 @@ country_event = {
 		year = 1897
 		NOT = { year = 1900 }
 		NOT = { has_global_flag = rtl_nx_166_done }
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -2603,6 +2642,8 @@ country_event = {
 		year = 1899
 		NOT = { year = 1902 }
 		NOT = { has_global_flag = rtl_nx_169_done }
+		NOT = { vote_franschise = none_voting }
+		NOT = { political_parties = underground_parties }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -2637,7 +2678,7 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1899
-		NOT = { year = 1905 }
+		NOT = { year = 1902 }
 		NOT = { has_global_flag = rtl_nx_170_done }
 		has_global_flag = rtl_1899_done
 		NOT = { has_global_flag = rtl_chronicle_disabled }
@@ -2748,9 +2789,10 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1900
-		NOT = { year = 1906 }
+		NOT = { year = 1903 }
 		NOT = { has_global_flag = rtl_nx_173_done }
 		has_global_flag = rtl_1899_done
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -3049,6 +3091,7 @@ country_event = {
 		year = 1906
 		NOT = { year = 1909 }
 		NOT = { has_global_flag = rtl_nx_186_done }
+		owns = 664
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -3083,8 +3126,9 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1907
-		NOT = { year = 1914 }
+		NOT = { year = 1910 }
 		NOT = { has_global_flag = rtl_nx_189_done }
+		has_global_flag = rtl_1907_done
 		has_global_flag = rtl_1907_done
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -3198,6 +3242,8 @@ country_event = {
 		year = 1908
 		NOT = { year = 1911 }
 		NOT = { has_global_flag = rtl_nx_192_done }
+		exists = KUK
+		NOT = { owns = 654 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -3232,6 +3278,7 @@ country_event = {
 		year = 1909
 		NOT = { year = 1912 }
 		NOT = { has_global_flag = rtl_nx_193_done }
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -3304,6 +3351,7 @@ country_event = {
 		year = 1910
 		NOT = { year = 1913 }
 		NOT = { has_global_flag = rtl_nx_196_done }
+		invention = wright_n_langleys_aeroplanes
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -3340,6 +3388,7 @@ country_event = {
 		year = 1911
 		NOT = { year = 1914 }
 		NOT = { has_global_flag = rtl_nx_199_done }
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -3377,6 +3426,7 @@ country_event = {
 		NOT = { year = 1915 }
 		NOT = { has_global_flag = rtl_nx_201_done }
 		has_global_flag = rtl_aviation
+		invention = wright_n_langleys_aeroplanes
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -3412,6 +3462,7 @@ country_event = {
 		NOT = { year = 1916 }
 		NOT = { has_global_flag = rtl_nx_203_done }
 		has_global_flag = rtl_aviation
+		invention = wright_n_langleys_aeroplanes
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -3445,10 +3496,11 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1913
-		NOT = { year = 1920 }
+		NOT = { year = 1916 }
 		NOT = { has_global_flag = rtl_nx_204_done }
 		has_global_flag = rtl_1913_done
 		has_global_flag = rtl_nx_182_done
+		has_global_flag = rtl_1913_done
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 

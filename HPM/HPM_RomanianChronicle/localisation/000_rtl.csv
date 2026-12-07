@@ -78,8 +78,8 @@ EVTNAME880020020;The End of Slavery in Moldavia (1855);;;;;;;;;;;;;x
 EVTDESC880020020;On 22 December the Moldavian Divan unanimously votes the abolition of Roma slavery, drafted by Mihail Kogalniceanu and Petre Mavrogheni.;;;;;;;;;;;;;x
 EVTOPTA880020020;Freedom for all;;;;;;;;;;;;;x
 EVTOPTB880020020;Free them gradually;;;;;;;;;;;;;x
-EVTNAME880020021;The Treaty of Paris (1856);;;;;;;;;;;;;x
-EVTDESC880020021;Wallachia frees its remaining slaves in February. The Crimean War ends Russia's dominance: the Powers take the principalities under collective guarantee and southern Bessarabia returns to Moldavia. Their future is to be decided by consulting the people.;;;;;;;;;;;;;x
+EVTNAME880020021;The Treaty of Paris;;;;;;;;;;;;;x
+EVTDESC880020021;Wallachia frees its remaining slaves. The Crimean War ends Russia's dominance: the Powers take the principalities under collective guarantee and southern Bessarabia returns to Moldavia. Their future is to be decided by consulting the people.;;;;;;;;;;;;;x
 EVTOPTA880020021;A new era;;;;;;;;;;;;;x
 EVTOPTB880020021;Distrust the Powers;;;;;;;;;;;;;x
 EVTNAME880020022;The Ad Hoc Divans (1857);;;;;;;;;;;;;x
@@ -90,16 +90,16 @@ EVTNAME880020023;The Paris Convention (1858);;;;;;;;;;;;;x
 EVTDESC880020023;On 19 August the Powers create the 'United Principalities of Moldavia and Wallachia' with common institutions but separate princes. Romanian politicians look for a loophole.;;;;;;;;;;;;;x
 EVTOPTA880020023;Read the small print;;;;;;;;;;;;;x
 EVTOPTB880020023;Accept the compromise;;;;;;;;;;;;;x
-EVTNAME880020024;Cuza Elected Twice (1859);;;;;;;;;;;;;x
-EVTDESC880020024;Alexandru Ioan Cuza is elected Prince of Moldavia on 5 January and, three weeks later, Prince of Wallachia. The double election creates a de facto union under one ruler.;;;;;;;;;;;;;x
+EVTNAME880020024;Cuza Elected Twice;;;;;;;;;;;;;x
+EVTDESC880020024;Alexandru Ioan Cuza is elected Prince of Moldavia and, three weeks later, Prince of Wallachia. The double election creates a de facto union under one ruler.;;;;;;;;;;;;;x
 EVTOPTA880020024;Long live the Union!;;;;;;;;;;;;;x
 EVTOPTB880020024;Proceed carefully;;;;;;;;;;;;;x
 EVTNAME880020025;University, Army and Alphabet (1860);;;;;;;;;;;;;x
 EVTDESC880020025;The University of Iasi is founded and a unified army is organised. The Latin alphabet replaces Cyrillic for Romanian.;;;;;;;;;;;;;x
 EVTOPTA880020025;Reform the army;;;;;;;;;;;;;x
 EVTOPTB880020025;Invest in learning;;;;;;;;;;;;;x
-EVTNAME880020026;The Union Recognised (1861);;;;;;;;;;;;;x
-EVTDESC880020026;The Sultan recognises the union in December, for the duration of Cuza's reign. Bucharest becomes the capital. In Sibiu, Transylvanian Romanians found ASTRA, their association for literature and culture.;;;;;;;;;;;;;x
+EVTNAME880020026;The Union Recognised;;;;;;;;;;;;;x
+EVTDESC880020026;The Sultan recognises the union for the duration of Cuza's reign. Bucharest becomes the capital. In Sibiu, Transylvanian Romanians found ASTRA, their association for literature and culture.;;;;;;;;;;;;;x
 EVTOPTA880020026;Bucharest the capital;;;;;;;;;;;;;x
 EVTOPTB880020026;Honour Iasi's sacrifice;;;;;;;;;;;;;x
 EVTNAME880020027;Murder on Metropolis Hill (1862);;;;;;;;;;;;;x
@@ -118,8 +118,8 @@ EVTNAME880020030;Savings Bank and Abolition (1865);;;;;;;;;;;;;x
 EVTDESC880020030;The Casa de Economii si Consemnatiuni, the country's first state savings bank, is founded, and the new penal code abolishes the death penalty. Bucharest suffers severe floods.;;;;;;;;;;;;;x
 EVTOPTA880020030;Encourage thrift;;;;;;;;;;;;;x
 EVTOPTB880020030;Relieve the flooded districts;;;;;;;;;;;;;x
-EVTNAME880020031;A Foreign Prince (1866);;;;;;;;;;;;;x
-EVTDESC880020031;In the night of 22-23 February (10-11 February Old Style) a 'monstrous coalition' of conservatives and liberals forces Cuza to abdicate. Karl of Hohenzollern-Sigmaringen accepts the throne as Carol I, the Romanian Academy is founded and a liberal constitution modelled on Belgium's is adopted.;;;;;;;;;;;;;x
+EVTNAME880020031;A Foreign Prince;;;;;;;;;;;;;x
+EVTDESC880020031;One night a 'monstrous coalition' of conservatives and liberals forces Cuza to abdicate. Karl of Hohenzollern-Sigmaringen accepts the throne as Carol I, the Romanian Academy is founded and a liberal constitution modelled on Belgium's is adopted.;;;;;;;;;;;;;x
 EVTOPTA880020031;Welcome Prince Carol;;;;;;;;;;;;;x
 EVTOPTB880020031;Regret Cuza;;;;;;;;;;;;;x
 EVTNAME880020032;The Leu and the Dual Monarchy (1867);;;;;;;;;;;;;x
@@ -162,24 +162,24 @@ EVTNAME880020041;Bratianu in Power (1876);;;;;;;;;;;;;x
 EVTDESC880020041;Ion C. Bratianu forms a Liberal cabinet in July. The new Ottoman constitution calls Romania a 'privileged province', and Bucharest takes it as an insult.;;;;;;;;;;;;;x
 EVTOPTA880020041;Prepare for war;;;;;;;;;;;;;x
 EVTOPTB880020041;Protest diplomatically;;;;;;;;;;;;;x
-EVTNAME880020042;Independence! (1877);;;;;;;;;;;;;x
-EVTDESC880020042;Romania lets Russian troops through in April, and on 21 May parliament declares independence. Romanian troops cross the Danube and fight at Plevna until the Ottomans ask for an armistice.;;;;;;;;;;;;;x
+EVTNAME880020042;Independence!;;;;;;;;;;;;;x
+EVTDESC880020042;Romania lets Russian troops through, and parliament declares independence. Romanian troops cross the Danube and fight at Plevna until the Ottomans ask for an armistice.;;;;;;;;;;;;;x
 EVTOPTA880020042;Proclaim independence;;;;;;;;;;;;;x
 EVTOPTB880020042;Wait for the Congress;;;;;;;;;;;;;x
 EVTNAME880020043;The Congress of Berlin (1878);;;;;;;;;;;;;x
 EVTDESC880020043;The Powers recognise independence, but on conditions. Romania gains Northern Dobruja and the Danube Delta and must return southern Bessarabia to Russia.;;;;;;;;;;;;;x
 EVTOPTA880020043;Accept Dobruja;;;;;;;;;;;;;x
 EVTOPTB880020043;Mourn Bessarabia;;;;;;;;;;;;;x
-EVTNAME880020044;Article Seven (1879);;;;;;;;;;;;;x
-EVTDESC880020044;Under pressure from the Berlin treaty, parliament revises Article 7 of the constitution in October, so non-Christians can be naturalised. In practice it is case by case, by individual vote.;;;;;;;;;;;;;x
+EVTNAME880020044;Article Seven;;;;;;;;;;;;;x
+EVTDESC880020044;Under pressure from the Berlin treaty, parliament revises Article 7 of the constitution, so non-Christians can be naturalised. In practice it is case by case, by individual vote.;;;;;;;;;;;;;x
 EVTOPTA880020044;Comply with the Powers;;;;;;;;;;;;;x
 EVTOPTB880020044;Comply in name only;;;;;;;;;;;;;x
 EVTNAME880020045;The National Bank (1880);;;;;;;;;;;;;x
 EVTDESC880020045;The National Bank of Romania opens in April under Eugeniu Carada, and the state railway company CFR begins operations.;;;;;;;;;;;;;x
 EVTOPTA880020045;Found the bank;;;;;;;;;;;;;x
 EVTOPTB880020045;Nationalise the railways;;;;;;;;;;;;;x
-EVTNAME880020046;The Kingdom of Romania (1881);;;;;;;;;;;;;x
-EVTDESC880020046;On 26 March Romania becomes a kingdom, and Carol I is crowned with a crown of steel cast from a cannon captured at Plevna. In Transylvania, the Romanian National Party is founded.;;;;;;;;;;;;;x
+EVTNAME880020046;The Kingdom of Romania;;;;;;;;;;;;;x
+EVTDESC880020046;Romania becomes a kingdom, and Carol I is crowned with a crown of steel cast from a cannon captured at Plevna. In Transylvania, the Romanian National Party is founded.;;;;;;;;;;;;;x
 EVTOPTA880020046;Long live the King!;;;;;;;;;;;;;x
 EVTOPTB880020046;Support the Transylvanians;;;;;;;;;;;;;x
 EVTNAME880020047;The Bucharest Exchange (1882);;;;;;;;;;;;;x
@@ -306,8 +306,8 @@ EVTNAME880020077;War in the Balkans (1912);;;;;;;;;;;;;x
 EVTDESC880020077;The First Balkan War breaks out. Romania stays neutral but looks at Southern Dobruja. Bucharest finishes its Military Circle, and another earthquake strikes in May.;;;;;;;;;;;;;x
 EVTOPTA880020077;Demand compensation;;;;;;;;;;;;;x
 EVTOPTB880020077;Stay out;;;;;;;;;;;;;x
-EVTNAME880020078;The Peace of Bucharest (1913);;;;;;;;;;;;;x
-EVTDESC880020078;Romania enters the Second Balkan War against Bulgaria on 10 July and marches almost unopposed. The Treaty of Bucharest gives it Southern Dobruja. Parliament passes a military aviation law.;;;;;;;;;;;;;x
+EVTNAME880020078;The Peace of Bucharest;;;;;;;;;;;;;x
+EVTDESC880020078;Romania enters the Second Balkan War against Bulgaria and marches almost unopposed. The Treaty of Bucharest gives it Southern Dobruja. Parliament passes a military aviation law.;;;;;;;;;;;;;x
 EVTOPTA880020078;Host the peace;;;;;;;;;;;;;x
 EVTOPTB880020078;Build an air force;;;;;;;;;;;;;x
 EVTNAME880020079;Neutrality and a New King (1914);;;;;;;;;;;;;x
@@ -342,12 +342,12 @@ EVTNAME880020086;Land Reform and the Little Entente (1921);;;;;;;;;;;;;x
 EVTDESC880020086;A sweeping land reform rewards the soldier-peasants. Treaties with Czechoslovakia and Yugoslavia lay the foundations of the Little Entente.;;;;;;;;;;;;;x
 EVTOPTA880020086;Distribute the land;;;;;;;;;;;;;x
 EVTOPTB880020086;Secure the alliances;;;;;;;;;;;;;x
-EVTNAME880020087;Coronation at Alba Iulia (1922);;;;;;;;;;;;;x
+EVTNAME880020087;Coronation at Alba Iulia;;;;;;;;;;;;;x
 EVTDESC880020087;Ferdinand and Marie are crowned King and Queen of all Romanians in Alba Iulia.;;;;;;;;;;;;;x
 EVTOPTA880020087;A union crowned;;;;;;;;;;;;;x
 EVTOPTB880020087;A modest ceremony;;;;;;;;;;;;;x
-EVTNAME880020088;The Constitution of the Union (1923);;;;;;;;;;;;;x
-EVTDESC880020088;A new constitution, adopted on 29 March, declares Romania a national, unitary and indivisible state with universal male suffrage, though it was the Liberals' own draft.;;;;;;;;;;;;;x
+EVTNAME880020088;The Constitution of the Union;;;;;;;;;;;;;x
+EVTDESC880020088;A new constitution declares Romania a national, unitary and indivisible state with universal male suffrage, though it was the Liberals' own draft.;;;;;;;;;;;;;x
 EVTOPTA880020088;Promulgate it;;;;;;;;;;;;;x
 EVTOPTB880020088;Hear the opposition;;;;;;;;;;;;;x
 EVTNAME880020089;Tatarbunary and the Mining Law (1924);;;;;;;;;;;;;x

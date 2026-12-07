@@ -11,8 +11,9 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1848
-		NOT = { year = 1853 }
+		NOT = { year = 1851 }
 		NOT = { has_global_flag = rtl_1848_done }
+		vassal_of = TUR
 		OR = { has_global_flag = wallachian_revolution MOL = { has_country_flag = moldavia_revolution } }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -48,8 +49,9 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1849
-		NOT = { year = 1854 }
+		NOT = { year = 1852 }
 		NOT = { has_global_flag = rtl_1849_done }
+		vassal_of = TUR
 		OR = { WAL = { has_country_flag = convention_of_balta_liman } ROM = { has_country_flag = convention_of_balta_liman } }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -84,8 +86,10 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1858
-		NOT = { year = 1863 }
+		NOT = { year = 1861 }
 		NOT = { has_global_flag = rtl_1858_done }
+		vassal_of = TUR
+		has_global_flag = treaty_of_paris_1856
 		OR = { MOL = { OR = { has_country_flag = pressuring_ottomans has_country_flag = unionist_momentum } } ROM = { OR = { has_country_flag = pressuring_ottomans has_country_flag = unionist_momentum } } }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -117,9 +121,9 @@ country_event = {
 	picture = "election"
 
 	trigger = {
-		OR = { tag = WAL tag = MOL tag = ROM }
-		year = 1859
-		NOT = { year = 1864 }
+		tag = ROM
+		year = 1849
+		NOT = { year = 1870 }
 		NOT = { has_global_flag = rtl_1859_done }
 		OR = { ROM = { has_country_flag = cuza_romania } WAL = { has_country_flag = cuza_romania } MOL = { has_country_flag = cuza_romania } }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
@@ -155,7 +159,7 @@ country_event = {
 	trigger = {
 		OR = { tag = ROM }
 		year = 1864
-		NOT = { year = 1869 }
+		NOT = { year = 1867 }
 		NOT = { has_global_flag = rtl_1864_done }
 		NOT = { has_global_flag = rtl_1864_alt }
 		has_global_flag = ioan_cuzas_reforms
@@ -193,8 +197,9 @@ country_event = {
 	trigger = {
 		OR = { tag = ROM }
 		year = 1866
-		NOT = { year = 1871 }
+		NOT = { year = 1877 }
 		NOT = { has_global_flag = rtl_1866_done }
+		OR = { government = absolute_monarchy government = prussian_constitutionalism government = hms_government government = absolute_empire government = semi_constitutional_empire government = constitutional_empire }
 		ROM = { has_country_flag = carol_i }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}

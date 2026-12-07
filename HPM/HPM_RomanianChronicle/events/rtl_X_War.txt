@@ -137,6 +137,7 @@ country_event = {
 		year = 1916
 		NOT = { year = 1918 }
 		NOT = { has_global_flag = rtl_nx_211_done }
+		owns = 673
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -766,6 +767,7 @@ country_event = {
 		year = 1918
 		NOT = { year = 1921 }
 		NOT = { has_global_flag = rtl_nx_228_done }
+		owns = 664
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 

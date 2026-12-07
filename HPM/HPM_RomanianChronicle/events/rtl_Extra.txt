@@ -12,8 +12,9 @@ country_event = {
 	trigger = {
 		OR = { tag = MOL tag = ROM }
 		year = 1840
-		NOT = { year = 1845 }
+		NOT = { year = 1843 }
 		NOT = { has_global_flag = rtl_ex_dacia }
+		owns = 670
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -45,8 +46,9 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1871
-		NOT = { year = 1876 }
+		NOT = { year = 1874 }
 		NOT = { has_global_flag = rtl_ex_strousberg }
+		has_global_flag = rtl_1868_done
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -79,8 +81,9 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1888
-		NOT = { year = 1893 }
+		NOT = { year = 1891 }
 		NOT = { has_global_flag = rtl_ex_strikes88 }
+		owns = 673
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -113,8 +116,9 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1913
-		NOT = { year = 1918 }
+		NOT = { year = 1916 }
 		NOT = { has_global_flag = rtl_ex_cholera13 }
+		has_global_flag = rtl_1913_done
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -146,8 +150,9 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1919
-		NOT = { year = 1924 }
+		NOT = { year = 1922 }
 		NOT = { has_global_flag = rtl_ex_minorities19 }
+		OR = { owns = 654 owns = 662 owns = 676 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -180,8 +185,9 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1919
-		NOT = { year = 1924 }
+		NOT = { year = 1922 }
 		NOT = { has_global_flag = rtl_ex_cluj19 }
+		owns = 654
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -214,8 +220,9 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1920
-		NOT = { year = 1925 }
+		NOT = { year = 1923 }
 		NOT = { has_global_flag = rtl_ex_strike20 }
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -248,8 +255,9 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1921
-		NOT = { year = 1926 }
+		NOT = { year = 1924 }
 		NOT = { has_global_flag = rtl_ex_pcr21 }
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -281,8 +289,9 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1925
-		NOT = { year = 1930 }
+		NOT = { year = 1928 }
 		NOT = { has_global_flag = rtl_ex_carolrenounce }
+		OR = { government = absolute_monarchy government = prussian_constitutionalism government = hms_government }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -314,8 +323,10 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1928
-		NOT = { year = 1933 }
+		NOT = { year = 1931 }
 		NOT = { has_global_flag = rtl_ex_albaiulia28 }
+		owns = 654
+		NOT = { vote_franschise = none_voting }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -348,8 +359,11 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1930
-		NOT = { year = 1935 }
+		NOT = { year = 1933 }
 		NOT = { has_global_flag = rtl_ex_maniuquits }
+		OR = { government = absolute_monarchy government = prussian_constitutionalism government = hms_government }
+		NOT = { vote_franschise = none_voting }
+		has_global_flag = rtl_1930_done
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -382,8 +396,10 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1932
-		NOT = { year = 1937 }
+		NOT = { year = 1935 }
 		NOT = { has_global_flag = rtl_ex_guard32 }
+		NOT = { vote_franschise = none_voting }
+		NOT = { political_parties = underground_parties }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -415,8 +431,10 @@ country_event = {
 	trigger = {
 		tag = ROM
 		year = 1936
-		NOT = { year = 1941 }
+		NOT = { year = 1939 }
 		NOT = { has_global_flag = rtl_ex_montreux36 }
+		owns = 674
+		exists = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -448,8 +466,9 @@ country_event = {
 	trigger = {
 		OR = { tag = MOL tag = ROM }
 		year = 1836
-		NOT = { year = 1841 }
+		NOT = { year = 1839 }
 		NOT = { has_global_flag = rtl_ex_bukovina1775 }
+		NOT = { owns = 662 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -480,8 +499,9 @@ country_event = {
 	trigger = {
 		OR = { tag = MOL tag = ROM }
 		year = 1836
-		NOT = { year = 1841 }
+		NOT = { year = 1839 }
 		NOT = { has_global_flag = rtl_ex_bessarabia1812 }
+		NOT = { owns = 676 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -512,8 +532,9 @@ country_event = {
 	trigger = {
 		OR = { tag = MOL tag = ROM }
 		year = 1849
-		NOT = { year = 1854 }
+		NOT = { year = 1852 }
 		NOT = { has_global_flag = rtl_ex_bukovina49 }
+		NOT = { owns = 662 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -545,8 +566,9 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1861
-		NOT = { year = 1866 }
+		NOT = { year = 1864 }
 		NOT = { has_global_flag = rtl_ex_bukdiet61 }
+		NOT = { owns = 662 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -577,8 +599,9 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1863
-		NOT = { year = 1868 }
+		NOT = { year = 1866 }
 		NOT = { has_global_flag = rtl_ex_sibiudiet63 }
+		NOT = { owns = 657 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -610,8 +633,9 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1866
-		NOT = { year = 1871 }
+		NOT = { year = 1869 }
 		NOT = { has_global_flag = rtl_ex_pumnul66 }
+		NOT = { owns = 662 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -643,8 +667,9 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1868
-		NOT = { year = 1873 }
+		NOT = { year = 1871 }
 		NOT = { has_global_flag = rtl_ex_natlaw68 }
+		NOT = { owns = 654 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -676,8 +701,9 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1869
-		NOT = { year = 1874 }
+		NOT = { year = 1872 }
 		NOT = { has_global_flag = rtl_ex_miercurea69 }
+		NOT = { owns = 654 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -708,8 +734,9 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1875
-		NOT = { year = 1880 }
+		NOT = { year = 1878 }
 		NOT = { has_global_flag = rtl_ex_czernowitz75 }
+		NOT = { owns = 662 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -741,8 +768,10 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1895
-		NOT = { year = 1900 }
+		NOT = { year = 1898 }
 		NOT = { has_global_flag = rtl_ex_pardon95 }
+		NOT = { owns = 654 }
+		has_global_flag = rtl_1894_done
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -774,8 +803,9 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1905
-		NOT = { year = 1910 }
+		NOT = { year = 1908 }
 		NOT = { has_global_flag = rtl_ex_pnr05 }
+		NOT = { owns = 654 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -806,8 +836,9 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1905
-		NOT = { year = 1910 }
+		NOT = { year = 1908 }
 		NOT = { has_global_flag = rtl_ex_bessmove05 }
+		NOT = { owns = 676 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -839,8 +870,9 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1909
-		NOT = { year = 1914 }
+		NOT = { year = 1912 }
 		NOT = { has_global_flag = rtl_ex_apponyi07 }
+		NOT = { owns = 654 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -872,8 +904,9 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1910
-		NOT = { year = 1915 }
+		NOT = { year = 1913 }
 		NOT = { has_global_flag = rtl_ex_tisza10 }
+		NOT = { owns = 654 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -905,8 +938,9 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1917
-		NOT = { year = 1922 }
+		NOT = { year = 1920 }
 		NOT = { has_global_flag = rtl_ex_sfatul17 }
+		NOT = { owns = 676 }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 

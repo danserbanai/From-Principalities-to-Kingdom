@@ -14,6 +14,8 @@ country_event = {
 		year = 1836
 		NOT = { year = 1839 }
 		NOT = { has_global_flag = rtl_nx_001_done }
+		vassal_of = TUR
+		owns = 668
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -53,6 +55,7 @@ country_event = {
 		year = 1836
 		NOT = { year = 1839 }
 		NOT = { has_global_flag = rtl_nx_002_done }
+		owns = 670
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -90,6 +93,8 @@ country_event = {
 		year = 1837
 		NOT = { year = 1840 }
 		NOT = { has_global_flag = rtl_nx_004_done }
+		vassal_of = TUR
+		owns = 673
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -165,6 +170,7 @@ country_event = {
 		year = 1838
 		NOT = { year = 1841 }
 		NOT = { has_global_flag = rtl_nx_008_done }
+		vassal_of = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -239,6 +245,7 @@ country_event = {
 		year = 1839
 		NOT = { year = 1842 }
 		NOT = { has_global_flag = rtl_nx_010_done }
+		vassal_of = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -276,6 +283,7 @@ country_event = {
 		year = 1839
 		NOT = { year = 1842 }
 		NOT = { has_global_flag = rtl_nx_011_done }
+		vassal_of = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -350,6 +358,7 @@ country_event = {
 		year = 1841
 		NOT = { year = 1844 }
 		NOT = { has_global_flag = rtl_nx_015_done }
+		owns = 670
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -384,9 +393,10 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = ROM }
 		year = 1842
-		NOT = { year = 1849 }
+		NOT = { year = 1845 }
 		NOT = { has_global_flag = rtl_nx_017_done }
 		has_global_flag = rtl_1842_done
+		vassal_of = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -422,6 +432,7 @@ country_event = {
 		year = 1843
 		NOT = { year = 1846 }
 		NOT = { has_global_flag = rtl_nx_018_done }
+		owns = 670
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -460,6 +471,7 @@ country_event = {
 		year = 1844
 		NOT = { year = 1847 }
 		NOT = { has_global_flag = rtl_nx_020_done }
+		vassal_of = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -498,6 +510,7 @@ country_event = {
 		year = 1844
 		NOT = { year = 1847 }
 		NOT = { has_global_flag = rtl_nx_021_done }
+		owns = 670
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -568,7 +581,7 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = ROM }
 		year = 1845
-		NOT = { year = 1852 }
+		NOT = { year = 1848 }
 		NOT = { has_global_flag = rtl_nx_025_done }
 		has_global_flag = rtl_1845_done
 		NOT = { has_global_flag = rtl_chronicle_disabled }
@@ -606,6 +619,7 @@ country_event = {
 		year = 1846
 		NOT = { year = 1849 }
 		NOT = { has_global_flag = rtl_nx_026_done }
+		vassal_of = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -642,6 +656,7 @@ country_event = {
 		year = 1846
 		NOT = { year = 1849 }
 		NOT = { has_global_flag = rtl_nx_027_done }
+		owns = 670
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -679,6 +694,7 @@ country_event = {
 		NOT = { year = 1850 }
 		NOT = { has_global_flag = rtl_nx_029_done }
 		has_global_flag = rtl_1843_done
+		slavery = yes_slavery
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -750,8 +766,10 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = ROM }
 		year = 1847
-		NOT = { year = 1854 }
+		NOT = { year = 1850 }
 		NOT = { has_global_flag = rtl_nx_032_done }
+		has_global_flag = rtl_1847_done
+		owns = 664
 		has_global_flag = rtl_1847_done
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -787,8 +805,9 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = ROM }
 		year = 1848
-		NOT = { year = 1855 }
+		NOT = { year = 1851 }
 		NOT = { has_global_flag = rtl_nx_037_done }
+		has_global_flag = rtl_1848_done
 		has_global_flag = rtl_1848_done
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -861,6 +880,7 @@ country_event = {
 		year = 1850
 		NOT = { year = 1853 }
 		NOT = { has_global_flag = rtl_nx_046_done }
+		vassal_of = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -896,6 +916,7 @@ country_event = {
 		year = 1850
 		NOT = { year = 1853 }
 		NOT = { has_global_flag = rtl_nx_047_done }
+		vassal_of = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -929,9 +950,10 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = ROM }
 		year = 1851
-		NOT = { year = 1855 }
+		NOT = { year = 1854 }
 		NOT = { has_global_flag = rtl_nx_049_done }
 		has_global_flag = rtl_1848_done
+		vassal_of = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1038,6 +1060,8 @@ country_event = {
 		year = 1852
 		NOT = { year = 1855 }
 		NOT = { has_global_flag = rtl_nx_053_done }
+		vassal_of = TUR
+		exists = RUS
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1072,9 +1096,10 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = ROM }
 		year = 1853
-		NOT = { year = 1860 }
+		NOT = { year = 1856 }
 		NOT = { has_global_flag = rtl_nx_054_done }
 		has_global_flag = rtl_1853_done
+		RUS = { war_with = TUR }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1108,9 +1133,10 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = ROM }
 		year = 1854
-		NOT = { year = 1860 }
+		NOT = { year = 1857 }
 		NOT = { has_global_flag = rtl_nx_056_done }
 		has_global_flag = rtl_1853_done
+		RUS = { war_with = TUR }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1145,9 +1171,10 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1854
-		NOT = { year = 1861 }
+		NOT = { year = 1857 }
 		NOT = { has_global_flag = rtl_nx_057_done }
 		has_global_flag = rtl_1854_done
+		OR = { RUS = { war_with = TUR } RUS = { truce_with = TUR } }
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1218,6 +1245,7 @@ country_event = {
 		year = 1855
 		NOT = { year = 1858 }
 		NOT = { has_global_flag = rtl_nx_060_done }
+		owns = 670
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1251,9 +1279,10 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1856
-		NOT = { year = 1863 }
+		NOT = { year = 1859 }
 		NOT = { has_global_flag = rtl_nx_062_done }
 		has_global_flag = rtl_1856_done
+		has_global_flag = treaty_of_paris_1856
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1296,6 +1325,7 @@ country_event = {
 		year = 1856
 		NOT = { year = 1859 }
 		NOT = { has_global_flag = rtl_nx_063_done }
+		vassal_of = TUR
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1330,9 +1360,11 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1856
-		NOT = { year = 1863 }
+		NOT = { year = 1859 }
 		NOT = { has_global_flag = rtl_nx_064_done }
 		has_global_flag = rtl_1856_done
+		vassal_of = TUR
+		has_global_flag = treaty_of_paris_1856
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1403,6 +1435,7 @@ country_event = {
 		year = 1857
 		NOT = { year = 1860 }
 		NOT = { has_global_flag = rtl_nx_066_done }
+		owns = 664
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1474,9 +1507,11 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1858
-		NOT = { year = 1864 }
+		NOT = { year = 1861 }
 		NOT = { has_global_flag = rtl_nx_068_done }
 		has_global_flag = rtl_1857_done
+		vassal_of = TUR
+		has_global_flag = treaty_of_paris_1856
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1515,6 +1550,8 @@ country_event = {
 		NOT = { year = 1859 }
 		NOT = { has_global_flag = rtl_nx_069_done }
 		NOT = { has_global_flag = rtl_1859_done }
+		vassal_of = TUR
+		has_global_flag = treaty_of_paris_1856
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1548,9 +1585,11 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1859
-		NOT = { year = 1866 }
+		NOT = { year = 1862 }
 		NOT = { has_global_flag = rtl_nx_070_done }
 		has_global_flag = rtl_1859_done
+		vassal_of = TUR
+		has_global_flag = treaty_of_paris_1856
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1584,8 +1623,9 @@ country_event = {
 	trigger = {
 		OR = { tag = WAL tag = MOL tag = ROM }
 		year = 1859
-		NOT = { year = 1866 }
+		NOT = { year = 1862 }
 		NOT = { has_global_flag = rtl_nx_071_done }
+		has_global_flag = rtl_1859_done
 		has_global_flag = rtl_1859_done
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
@@ -1624,6 +1664,7 @@ country_event = {
 		year = 1859
 		NOT = { year = 1862 }
 		NOT = { has_global_flag = rtl_nx_072_done }
+		owns = 673
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 
@@ -1662,6 +1703,7 @@ country_event = {
 		year = 1860
 		NOT = { year = 1863 }
 		NOT = { has_global_flag = rtl_nx_074_done }
+		owns = 670
 		NOT = { has_global_flag = rtl_chronicle_disabled }
 	}
 

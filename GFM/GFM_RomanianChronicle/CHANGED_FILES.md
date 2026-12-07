@@ -27,6 +27,7 @@ Counts: 207 events (rtl_Chronicle.txt 101, rtl_Disunited.txt 42, rtl_Chains.txt 
 - decisions/rtl_Decisions.txt: rtl_dec_land_reform_1921 - R4: costs 12000 instead of 20000 if the King promised land (rtl_land_promise, row 880025218).
 - events/rtl_Extra.txt: 880024020-880024028 (borderland news extras) - R5: tags broadened from ROM to WAL/MOL/ROM.
 - events/rtl_LoadCheck.txt and localisation/0000000_rtl_loadcheck.csv: new load-check notice (880028099)
+- v1.1.0 divergence: 298 date-only events now gated on the game (milestones 12, context 152, flavour 134); context and flavour windows cut to 3 years, milestones move with the game (Y-10 for union, independence and kingdom, up to Y+10) and lose the year in their titles
 - GFM: URP tests removed from 15 files (current GFM has no URP tag; the union goes straight to ROM)
 - GFM: events/rtl_Chronicle.txt: yearly 1848, 1849, 1858, 1859, 1864, 1866 fire only if GFM's own story has not (and from the following year); new events/rtl_GFM_Compat.txt (880028113, 114, 123, 124, 129, 131) are short chronicle notes with the same options and flags for when it has
 - GFM: events/rtl_Chains.txt: the 1848 chains (880022000, 880022100) do not start when GFM's own revolution has fired for that principality; the last step of the Cuza chain (880022302) is skipped once GFM has toppled Cuza (carol_i)
