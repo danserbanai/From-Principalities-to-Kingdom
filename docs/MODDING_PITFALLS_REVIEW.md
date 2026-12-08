@@ -1,15 +1,15 @@
 # Victoria 2 modding pitfalls: review for From Principalities to Kingdom
 
-Review date: 8 December 2026. Covers v1.1.0.
+Review date: 8 December 2026. Covers v1.1.0; the province-effect fix shipped in v1.1.1.
 
 ## Summary
 
 From Principalities to Kingdom already avoids most of the classic Victoria 2 modding traps: it is a purely additive submod, its text is plain ASCII, every event checks its tag first and fires only once, and every flag it reads is also set. The biggest remaining risk is that nothing has been played in game yet, so event timing, AI choices and the war branches are only checked on paper.
 
-Three smaller issues stand out from a scan of the GFM build (527 events, 12 decisions):
+Three smaller issues stood out from a scan of the v1.1.0 GFM build (527 events, 12 decisions):
 
 - **68 events are still gated only by date** ("none (date only)" in the v1.1.0 gate table). Most are harmless flavour, but they are where anachronism can still creep in.
-- **About 20 events change a hard-coded province without checking that Romania owns it.** If Bucharest, Iasi or Cluj belong to someone else at that moment, the modifier lands on the other country's province.
+- **28 events changed a hard-coded province without checking that Romania owns it.** If Bucharest, Iasi or Cluj belonged to someone else at that moment, the modifier or unrest landed on the other country's province. Fixed in v1.1.1.
 - **Updating mid-campaign changes the checksum** and can shift how existing saves behave. This is expected, but players are not told.
 
 ## Pitfalls at a glance
@@ -20,7 +20,7 @@ Sorted with the open and partly handled items first.
 | --- | --- | --- | --- | --- |
 | No in-game testing | Static checks cannot see timing, AI picks, popup text or war outcomes | Nothing played yet; release notes say so | Open | Run the test plan in Next steps |
 | Date-only gates (anachronism) | Events fire on the calendar even when the game has gone another way | 68 events still test only the date, mostly flavour | Partly handled | Add one game test to each Context or news event in that list |
-| Province effects on foreign land | A hard-coded province id hits whoever owns it, not Romania | About 20 events add modifiers to Bucharest, Iasi, Cluj, Budapest and others without an ownership check | Open | Use `random_owned = { limit = { province_id = N } ... }` or add `owns = N` to the trigger |
+| Province effects on foreign land | A hard-coded province id hits whoever owns it, not Romania | 67 effects in 28 events hit Bucharest, Iasi, Cluj, Sibiu, Chisinau and others without an ownership check | Handled | Fixed in v1.1.1 with `random_owned = { limit = { province_id = N } ... }` |
 | AI behaviour | AI picks options by `ai_chance` and decisions by `ai_will_do`; cores and casus belli can start wars | Weights favour the historical option; owner-side events touch AI Austria, Hungary, Russia | Partly handled | Watch two observer runs to 1920 |
 | Save compatibility | Renumbered events or renamed flags break running campaigns; any change alters the checksum | Ids and flags kept stable since v1.0.0 | Partly handled | Say in release notes whether an update is safe mid-campaign |
 | Base-mod drift | A GFM or HPM update can rename tags, provinces, modifiers, pictures or its own flags | Extra checks pass against the bases used at build time | Partly handled | Re-run the extra checks on every new GFM release |
@@ -47,13 +47,13 @@ v1.1.0 fixed the main complaint: Context and Milestone events now need a game si
 
 ### Scope errors and province effects
 
-In Victoria 2, `664 = { ... }` acts on province 664 whoever owns it. About 20 events add modifiers such as `war_torn` or `rebuilding_city` to Bucharest (664), Iasi (670), Cluj (654), Budapest (641) and others, and their triggers check the tag but not ownership. In a game where Romania lost Iasi or never took Cluj, the modifier lands on a foreign province. Examples: 880025054, 880025215, 880028002, 880025009. Cores and casus belli on Bessarabia (676-678) are meant to target foreign land, so those are correct. The fix is small:
+In Victoria 2, `664 = { ... }` acts on province 664 whoever owns it. In v1.1.0, 28 events added modifiers such as `war_torn` or `rebuilding_city`, or changed pop militancy, in Bucharest (664), Iasi (670), Cluj (654), Sibiu (657), Chisinau (676) and others without checking ownership. In a game where Romania lost Iasi or never took Sibiu, the effect landed on a foreign province. Examples: 880025054, 880025215, 880028002, 880025009. Relations with the owner of Budapest (641) or Cluj, cores and casus belli on Bessarabia (676-678) are meant to target foreign land, so those stay as they are. v1.1.1 wraps every such effect like this:
 
 ```
 random_owned = { limit = { province_id = 664 } add_province_modifier = { name = war_torn duration = 1825 } }
 ```
 
-`random_owned` only looks at provinces the country owns, so the effect is skipped when Romania does not hold the city. Event 880025077 already uses this pattern. Adding `owns = 664` to the trigger also works, but then the whole event waits for ownership.
+`random_owned` only looks at provinces the country owns, so the effect is skipped when Romania does not hold the city, and the rest of the event still fires.
 
 ### Trigger cost and MTTH
 
@@ -89,7 +89,6 @@ In order of value for v1.1.x:
 
 - [ ] Play or observe one campaign as Wallachia to about 1880 and note every event that fires early, late or not at all.
 - [ ] Run two observer games (AI Romania) to 1920 on GFM and HPM, checking wars started by the mod's casus belli, the Bessarabia transfer and the Great War branches.
-- [ ] Guard the roughly 20 province effects on Bucharest, Iasi, Cluj, Budapest and others with an ownership check.
 - [ ] Go through the 68 date-only events and add a game test to any that names a political outcome.
 - [ ] Add a province-ownership check to the quality gate, so new events cannot reintroduce the foreign-province problem.
 - [ ] Add one line to each release note on whether the update is safe for a running campaign.

@@ -1,6 +1,13 @@
 Victoria 2 quality gate: GFM_RomanianChronicle
 
-GATE VERDICT: PASS  (BLOCKER 0, MAJOR 0, MINOR 0, INFO 0)
+== MINOR (5) ==
+  [OPT-NONE] -  no base game-option flag referenced; confirm nothing needs gating (bankruptcy_events_disabled, battle_royale_set, colonial_armies, country_looking_through_options, disable_microstates, dissolving_parliament, early_israel, easter_eggs_enabled, exempt_from_vassal_contribution, fantasy_countries_enabled, government_decisions_on, grants_shown, israel_has_her_cores, israel_in_palestine, israel_palestine, literally_cheating, localized_province_names, minorities_simplified, one_point_five_infamy_reduction, party_loyalty_eliminated, propaganda_program, revolution_n_counter_researched, spectator, trade_policy_globally_disabled, unlock_crisis_in_1870, vassals_dont_need_to_pay, viewing_disunited_kingdom, will_give_grants, workplace_events_disabled)
+  [OPT-HINT] README.txt:77  mentions 'joke' but no 'easter_eggs_enabled' gating anywhere in the mod
+  [OPT-HINT] README.txt:78  mentions 'fantasy' but no 'fantasy_countries_enabled' gating anywhere in the mod
+  [OPT-HINT] README.txt:78  mentions 'bankrupt' but no 'bankruptcy_events_disabled' gating anywhere in the mod
+  [OPT-HINT] README.txt:78  mentions 'workplace' but no 'workplace_events_disabled' gating anywhere in the mod
+
+GATE VERDICT: PASS  (BLOCKER 0, MAJOR 0, MINOR 5, INFO 0)
 
 
 Extra checks (pictures, modifiers, reforms, CB types, tags, flags, callers) against GFM:

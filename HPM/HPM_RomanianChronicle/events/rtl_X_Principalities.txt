@@ -26,8 +26,8 @@ country_event = {
 		name = "EVTOPTA880025001"
 		set_global_flag = rtl_nx_001_done
 		set_global_flag = rtl_nx_001_a
-		668 = { add_province_modifier = { name = local_stock_exchange duration = 17000 } }
-		668 = { add_province_modifier = { name = gateway_to_harbor duration = 3650 } }
+		random_owned = { limit = { province_id = 668 } add_province_modifier = { name = local_stock_exchange duration = 17000 } }
+		random_owned = { limit = { province_id = 668 } add_province_modifier = { name = gateway_to_harbor duration = 3650 } }
 		treasury = -1000
 		set_global_flag = rtl_fp_braila
 		ai_chance = { factor = 75 }
@@ -105,8 +105,8 @@ country_event = {
 		name = "EVTOPTA880025004"
 		set_global_flag = rtl_nx_004_done
 		set_global_flag = rtl_nx_004_a
-		673 = { add_province_modifier = { name = local_stock_exchange duration = 16800 } }
-		673 = { add_province_modifier = { name = gateway_to_harbor duration = 3650 } }
+		random_owned = { limit = { province_id = 673 } add_province_modifier = { name = local_stock_exchange duration = 16800 } }
+		random_owned = { limit = { province_id = 673 } add_province_modifier = { name = gateway_to_harbor duration = 3650 } }
 		treasury = -1000
 		set_global_flag = rtl_fp_galati
 		ai_chance = { factor = 75 }
@@ -219,7 +219,7 @@ country_event = {
 		name = "EVTOPTA880025009"
 		set_global_flag = rtl_nx_009_done
 		set_global_flag = rtl_nx_009_a
-		670 = { add_province_modifier = { name = province_small_immigration_boom duration = 1825 } }
+		random_owned = { limit = { province_id = 670 } add_province_modifier = { name = province_small_immigration_boom duration = 1825 } }
 		treasury = 500
 		ai_chance = { factor = 65 }
 	}
@@ -790,7 +790,7 @@ country_event = {
 		set_global_flag = rtl_nx_032_done
 		set_global_flag = rtl_nx_032_b
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.3 }
-		664 = { add_province_modifier = { name = rebuilding_city duration = 730 } }
+		random_owned = { limit = { province_id = 664 } add_province_modifier = { name = rebuilding_city duration = 730 } }
 		ai_chance = { factor = 25 }
 	}
 }
@@ -1111,14 +1111,14 @@ country_event = {
 		set_global_flag = rtl_nx_054_done
 		set_global_flag = rtl_nx_054_a
 		random_country = { limit = { tag = TUR exists = yes } relation = { who = THIS value = 10 } }
-		669 = { add_province_modifier = { name = war_torn duration = 365 } }
+		random_owned = { limit = { province_id = 669 } add_province_modifier = { name = war_torn duration = 365 } }
 		ai_chance = { factor = 75 }
 	}
 	option = {
 		name = "EVTOPTB880025054"
 		set_global_flag = rtl_nx_054_done
 		set_global_flag = rtl_nx_054_b
-		669 = { add_province_modifier = { name = war_torn duration = 365 } }
+		random_owned = { limit = { province_id = 669 } add_province_modifier = { name = war_torn duration = 365 } }
 		ai_chance = { factor = 25 }
 	}
 }
@@ -1149,14 +1149,14 @@ country_event = {
 		set_global_flag = rtl_nx_056_a
 		treasury = -1000
 		any_pop = { limit = { has_pop_culture = romanian } militancy = -0.3 }
-		666 = { add_province_modifier = { name = war_torn duration = 365 } }
+		random_owned = { limit = { province_id = 666 } add_province_modifier = { name = war_torn duration = 365 } }
 		ai_chance = { factor = 75 }
 	}
 	option = {
 		name = "EVTOPTB880025056"
 		set_global_flag = rtl_nx_056_done
 		set_global_flag = rtl_nx_056_b
-		666 = { add_province_modifier = { name = war_torn duration = 730 } }
+		random_owned = { limit = { province_id = 666 } add_province_modifier = { name = war_torn duration = 730 } }
 		ai_chance = { factor = 25 }
 	}
 }
@@ -1296,7 +1296,7 @@ country_event = {
 		random_country = { limit = { tag = ENG exists = yes } relation = { who = THIS value = 10 } }
 		random_country = { limit = { tag = FRA exists = yes } relation = { who = THIS value = 10 } }
 		random_country = { limit = { tag = AUS exists = yes } relation = { who = THIS value = 5 } }
-		673 = { add_province_modifier = { name = local_stock_exchange duration = 3650 } }
+		random_owned = { limit = { province_id = 673 } add_province_modifier = { name = local_stock_exchange duration = 3650 } }
 		random_owned = { limit = { owner = { OR = { has_global_flag = rtl_fp_galati has_global_flag = rtl_fp_braila } } } owner = { treasury = 2000 } }
 		set_global_flag = rtl_dq_commission_coop
 		ai_chance = { factor = 75 }
@@ -1448,7 +1448,7 @@ country_event = {
 		set_global_flag = rtl_nx_066_a
 		treasury = -1000
 		prestige = 1
-		664 = { add_province_modifier = { name = recently_built_city duration = 1825 } }
+		random_owned = { limit = { province_id = 664 } add_province_modifier = { name = recently_built_city duration = 1825 } }
 		ai_chance = { factor = 75 }
 	}
 	option = {
@@ -1483,7 +1483,7 @@ country_event = {
 		name = "EVTOPTA880025067"
 		set_global_flag = rtl_nx_067_done
 		set_global_flag = rtl_nx_067_a
-		667 = { add_province_modifier = { name = strike_solution duration = 3650 } }
+		random_owned = { limit = { province_id = 667 } add_province_modifier = { name = strike_solution duration = 3650 } }
 		treasury = -1000
 		set_global_flag = rtl_oil_early
 		ai_chance = { factor = 75 }

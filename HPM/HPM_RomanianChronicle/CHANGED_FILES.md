@@ -29,3 +29,4 @@ Counts: 207 events (rtl_Chronicle.txt 101, rtl_Disunited.txt 42, rtl_Chains.txt 
 - events/rtl_LoadCheck.txt and localisation/000_rtl_loadcheck.csv: new load-check notice (880028099)
 - v1.1.0 divergence: 298 date-only events now gated on the game (milestones 12, context 152, flavour 134); context and flavour windows cut to 3 years, milestones move with the game (Y-10 for union, independence and kingdom, up to Y+10) and lose the year in their titles
 - New files: events/rtl_X_*.txt and localisation/*rtl_x_*.csv.
+- v1.1.1 ownership guard: every effect on a fixed province (any_pop, add_province_modifier) in events/rtl_X_Glue.txt, rtl_X_Interwar.txt, rtl_X_Kingdom.txt, rtl_X_Principalities.txt and rtl_X_War.txt is wrapped in random_owned = { limit = { province_id = N } ... }, so it applies only to a province the country owns (67 effects in 28 events)

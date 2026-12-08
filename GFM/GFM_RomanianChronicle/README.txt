@@ -123,6 +123,12 @@ Not tested in game: event timing, AI choices and on-screen text were checked onl
    not loaded; if raw keys like EVTNAME880020001 show, the localisation folder is missing.
 6. Logs: Documents/Paradox Interactive/Victoria II/logs/error.log (and the same under the base mod's user folder).
 
+=== v1.1.1: EFFECTS STAY ON ROMANIAN LAND ===
+- Province effects (war damage, rebuilding, immigration, pop militancy) on Bucharest, Iasi, Galati, Cluj, Sibiu,
+  Chisinau, Balti, Cernauti and other cities now apply only while Romania owns that province. Before, they hit
+  the province whoever owned it. Relations with the owner of Budapest or Cluj, cores and casus belli are unchanged.
+- Safe to update a running v1.1.0 campaign: no event ids, flags or localisation changed.
+
 === v1.1.0: HISTORY CAN DIVERGE ===
 - 298 events used to test only the country and the year. Each now also tests the game itself:
   milestones (union, independence, the kingdom, the Balkan and Great War outcomes, Greater Romania) fire when your

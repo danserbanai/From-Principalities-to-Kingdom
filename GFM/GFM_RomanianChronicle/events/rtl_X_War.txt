@@ -312,7 +312,7 @@ country_event = {
 		set_global_flag = rtl_nx_215_a
 		war_exhaustion = 3
 		prestige = -5
-		664 = { add_province_modifier = { name = war_torn duration = 1825 } }
+		random_owned = { limit = { province_id = 664 } add_province_modifier = { name = war_torn duration = 1825 } }
 		set_global_flag = rtl_ww_capital_lost
 		ai_chance = { factor = 75 }
 	}
@@ -322,7 +322,7 @@ country_event = {
 		set_global_flag = rtl_nx_215_b
 		war_exhaustion = 5
 		prestige = -2
-		664 = { add_province_modifier = { name = war_torn duration = 1825 } }
+		random_owned = { limit = { province_id = 664 } add_province_modifier = { name = war_torn duration = 1825 } }
 		leadership = 5
 		set_global_flag = rtl_ww_capital_lost
 		ai_chance = { factor = 25 }
@@ -354,7 +354,7 @@ country_event = {
 		name = "EVTOPTA880025216"
 		set_global_flag = rtl_nx_216_done
 		set_global_flag = rtl_nx_216_a
-		667 = { add_province_modifier = { name = local_economic_downturn duration = 3650 } }
+		random_owned = { limit = { province_id = 667 } add_province_modifier = { name = local_economic_downturn duration = 3650 } }
 		random_country = { limit = { tag = ENG exists = yes } relation = { who = THIS value = 20 } }
 		random_country = { limit = { tag = FRA exists = yes } relation = { who = THIS value = 10 } }
 		random_owned = { limit = { owner = { has_global_flag = rtl_oil_early } } owner = { random_country = { limit = { tag = ENG exists = yes } relation = { who = THIS value = 10 } } } }
@@ -735,8 +735,8 @@ country_event = {
 		name = "EVTOPTA880025227"
 		set_global_flag = rtl_nx_227_done
 		set_global_flag = rtl_nx_227_a
-		654 = { any_pop = { militancy = -1 } } 657 = { any_pop = { militancy = -1 } }
-		random_owned = { limit = { owner = { has_global_flag = rtl_tr_autonomy } } owner = { 654 = { any_pop = { militancy = -0.5 } } 657 = { any_pop = { militancy = -0.5 } } } }
+		random_owned = { limit = { province_id = 654 } any_pop = { militancy = -1 } } random_owned = { limit = { province_id = 657 } any_pop = { militancy = -1 } }
+		random_owned = { limit = { owner = { has_global_flag = rtl_tr_autonomy } } owner = { random_owned = { limit = { province_id = 654 } any_pop = { militancy = -0.5 } } random_owned = { limit = { province_id = 657 } any_pop = { militancy = -0.5 } } } }
 		set_global_flag = rtl_tr_council
 		ai_chance = { factor = 75 }
 	}
@@ -745,8 +745,8 @@ country_event = {
 		set_global_flag = rtl_nx_227_done
 		set_global_flag = rtl_nx_227_b
 		treasury = 2000
-		654 = { any_pop = { militancy = 1 } } 657 = { any_pop = { militancy = 1 } }
-		random_owned = { limit = { owner = { has_global_flag = rtl_tr_autonomy } } owner = { prestige = -5 654 = { any_pop = { militancy = 1 } } 657 = { any_pop = { militancy = 1 } } } }
+		random_owned = { limit = { province_id = 654 } any_pop = { militancy = 1 } } random_owned = { limit = { province_id = 657 } any_pop = { militancy = 1 } }
+		random_owned = { limit = { owner = { has_global_flag = rtl_tr_autonomy } } owner = { prestige = -5 654 = { any_pop = { militancy = 1 } } random_owned = { limit = { province_id = 657 } any_pop = { militancy = 1 } } } }
 		set_global_flag = rtl_tr_centralised
 		ai_chance = {
 			factor = 25
@@ -851,14 +851,14 @@ country_event = {
 		set_global_flag = rtl_nx_230_done
 		set_global_flag = rtl_nx_230_a
 		war_exhaustion = 1
-		654 = { any_pop = { militancy = -0.5 } }
+		random_owned = { limit = { province_id = 654 } any_pop = { militancy = -0.5 } }
 		ai_chance = { factor = 60 }
 	}
 	option = {
 		name = "EVTOPTB880025230"
 		set_global_flag = rtl_nx_230_done
 		set_global_flag = rtl_nx_230_b
-		654 = { any_pop = { militancy = 0.5 } }
+		random_owned = { limit = { province_id = 654 } any_pop = { militancy = 0.5 } }
 		ai_chance = { factor = 40 }
 	}
 }

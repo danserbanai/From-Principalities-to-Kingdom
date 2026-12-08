@@ -183,7 +183,7 @@ country_event = {
 		name = "EVTOPTB880028002"
 		set_global_flag = rtl_gl_2
 		set_global_flag = rtl_gl_2_b
-		664 = { add_province_modifier = { name = rebuilding_city duration = 1825 } }
+		random_owned = { limit = { province_id = 664 } add_province_modifier = { name = rebuilding_city duration = 1825 } }
 		treasury = -3000
 		ai_chance = { factor = 25 }
 	}
@@ -222,7 +222,7 @@ country_event = {
 		name = "EVTOPTB880028003"
 		set_global_flag = rtl_gl_3
 		set_global_flag = rtl_gl_3_b
-		654 = { any_pop = { militancy = -0.5 } } 657 = { any_pop = { militancy = -0.5 } }
+		random_owned = { limit = { province_id = 654 } any_pop = { militancy = -0.5 } } random_owned = { limit = { province_id = 657 } any_pop = { militancy = -0.5 } }
 		ai_chance = { factor = 25 }
 	}
 }
